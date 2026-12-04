@@ -1,0 +1,120 @@
+================================================================================================================
+BAĞIMSIZ EŞLEŞTİRİLMİŞ GÜVEN ARALIĞI, MCNEMAR / FISHER VE İDDİA DENETİMİ (@verifier-2)
+================================================================================================================
+
+[BÖLÜM 1] 21 Finalist Adayın Ham Deneme Vektörlerinden (N=200) Oran ve Wilson %95 GA Denetimi
+----------------------------------------------------------------------------------------------------------------
+[PASS] pent10_perfboard                   (band_3_10) | S1=0.42° | S2=0.58° | S3= 18/200 (%  9.0 [ 5.8,13.8]) | S4=188/200 (% 94.0 [89.8,96.5]) | S8=0.59°
+[PASS] pent10_perfboard                   (band_3_14) | S1=0.23° | S2=0.32° | S3=111/200 (% 55.5 [48.6,62.2]) | S4=189/200 (% 94.5 [90.4,96.9]) | S8=0.40°
+[PASS] tur1_pareto_perfboard              (band_3_10) | S1=0.33° | S2=0.42° | S3= 30/200 (% 15.0 [10.7,20.6]) | S4=196/200 (% 98.0 [95.0,99.2]) | S8=0.47°
+[PASS] pent8_perfboard                    (band_3_10) | S1=0.63° | S2=0.79° | S3=  0/200 (%  0.0 [ 0.0, 1.9]) | S4=197/200 (% 98.5 [95.7,99.5]) | S8=0.75°
+[PASS] tri8_perfboard                     (band_3_10) | S1=0.78° | S2=1.10° | S3= 20/200 (% 10.0 [ 6.6,14.9]) | S4=129/200 (% 64.5 [57.6,70.8]) | S8=2.47°
+[PASS] fam_31_r10_center_yuksek_yapim     (band_3_10) | S1=0.33° | S2=0.43° | S3= 25/200 (% 12.5 [ 8.6,17.8]) | S4=186/200 (% 93.0 [88.6,95.8]) | S8=0.48°
+[PASS] fam_31_r10_center_yuksek_yapim     (band_3_14) | S1=0.19° | S2=0.30° | S3=148/200 (% 74.0 [67.5,79.6]) | S4=196/200 (% 98.0 [95.0,99.2]) | S8=0.35°
+[PASS] fam_31_r10_center_en_iyi           (band_3_10) | S1=0.31° | S2=0.46° | S3= 56/200 (% 28.0 [22.2,34.6]) | S4=185/200 (% 92.5 [88.0,95.4]) | S8=0.45°
+[PASS] fam_32_r8_top_kompakt              (band_3_10) | S1=0.56° | S2=0.71° | S3=  0/200 (%  0.0 [ 0.0, 1.9]) | S4=196/200 (% 98.0 [95.0,99.2]) | S8=0.78°
+[PASS] fam_32_r8_center_kompakt           (band_3_10) | S1=0.43° | S2=0.58° | S3= 32/200 (% 16.0 [11.6,21.7]) | S4=177/200 (% 88.5 [83.3,92.2]) | S8=0.62°
+[PASS] fam_33_r7_top_3_14khz              (band_3_10) | S1=0.54° | S2=0.68° | S3=  2/200 (%  1.0 [ 0.3, 3.6]) | S4=177/200 (% 88.5 [83.3,92.2]) | S8=0.70°
+[PASS] fam_33_r7_top_3_14khz              (band_3_14) | S1=0.29° | S2=0.41° | S3= 54/200 (% 27.0 [21.3,33.5]) | S4=194/200 (% 97.0 [93.6,98.6]) | S8=0.39°
+[PASS] fam_33_r7_center_3_14khz           (band_3_10) | S1=0.76° | S2=1.03° | S3=  6/200 (%  3.0 [ 1.4, 6.4]) | S4=189/200 (% 94.5 [90.4,96.9]) | S8=0.90°
+[PASS] fam_33_r7_center_3_14khz           (band_3_14) | S1=0.38° | S2=0.55° | S3= 78/200 (% 39.0 [32.5,45.9]) | S4=200/200 (%100.0 [98.1,100.0]) | S8=0.47°
+[PASS] fam_34_m4_r8_center_yedek          (band_3_10) | S1=0.49° | S2=0.66° | S3= 28/200 (% 14.0 [ 9.9,19.5]) | S4=107/200 (% 53.5 [46.6,60.3]) | S8=1.10°
+[PASS] opt_3_1_r10_top_strict_pareto      (band_3_10) | S1=0.34° | S2=0.46° | S3=103/200 (% 51.5 [44.6,58.3]) | S4=193/200 (% 96.5 [93.0,98.3]) | S8=0.51°
+[PASS] opt_3_1_r10_center_strict_pareto   (band_3_10) | S1=0.31° | S2=0.39° | S3= 85/200 (% 42.5 [35.9,49.4]) | S4=190/200 (% 95.0 [91.0,97.3]) | S8=0.61°
+[PASS] opt_3_2_r7_top_w16                 (band_3_10) | S1=0.48° | S2=0.60° | S3= 38/200 (% 19.0 [14.2,25.0]) | S4=165/200 (% 82.5 [76.6,87.1]) | S8=0.58°
+[PASS] opt_3_2_r7p5_center_w16            (band_3_10) | S1=0.47° | S2=0.62° | S3= 19/200 (%  9.5 [ 6.2,14.4]) | S4=177/200 (% 88.5 [83.3,92.2]) | S8=0.68°
+[PASS] opt_3_2_r8_top_w16                 (band_3_10) | S1=0.58° | S2=0.76° | S3= 15/200 (%  7.5 [ 4.6,12.0]) | S4=182/200 (% 91.0 [86.2,94.2]) | S8=0.84°
+[PASS] opt_3_2_r8_center_w16              (band_3_10) | S1=0.41° | S2=0.57° | S3= 27/200 (% 13.5 [ 9.4,18.9]) | S4=175/200 (% 87.5 [82.2,91.4]) | S8=0.67°
+[PASS] opt_3_3_r7_top_3_14_sharp          (band_3_10) | S1=0.36° | S2=0.53° | S3= 16/200 (%  8.0 [ 5.0,12.6]) | S4=179/200 (% 89.5 [84.5,93.0]) | S8=0.47°
+[PASS] opt_3_3_r7_top_3_14_sharp          (band_3_14) | S1=0.25° | S2=0.37° | S3= 93/200 (% 46.5 [39.7,53.4]) | S4=196/200 (% 98.0 [95.0,99.2]) | S8=0.35°
+[PASS] opt_3_3_r7_center_3_14_sharp       (band_3_10) | S1=0.70° | S2=0.84° | S3=  6/200 (%  3.0 [ 1.4, 6.4]) | S4=177/200 (% 88.5 [83.3,92.2]) | S8=0.92°
+[PASS] opt_3_3_r7_center_3_14_sharp       (band_3_14) | S1=0.36° | S2=0.52° | S3= 61/200 (% 30.5 [24.5,37.2]) | S4=194/200 (% 97.0 [93.6,98.6]) | S8=0.53°
+[PASS] opt_3_4_m4_r8_top                  (band_3_10) | S1=0.55° | S2=0.74° | S3=  8/200 (%  4.0 [ 2.0, 7.7]) | S4= 54/200 (% 27.0 [21.3,33.5]) | S8=1.48°
+[PASS] opt_3_4_m4_r8_center               (band_3_10) | S1=0.82° | S2=1.04° | S3=  9/200 (%  4.5 [ 2.4, 8.3]) | S4= 92/200 (% 46.0 [39.2,52.9]) | S8=3.17°
+
+[BÖLÜM 2] Eşleştirilmiş McNemar p-Değerleri ve Bootstrap %95 Fark GA Yeniden Hesaplaması
+----------------------------------------------------------------------------------------------------------------
+[PASS] pent10_perfboard                 (cross 3-14v3-10) S3: kc=111 vs kr= 18 | Δ=+46.5p | Fisher p=0.000000 | Newcombe GA=[+38.09,+53.96]p
+[PASS] pent10_perfboard                 (cross 3-14v3-10) S4: kc=189 vs kr=188 | Δ= +0.5p | Fisher p=1.000000 | Newcombe GA=[-4.30,+5.33]p
+[PASS] tur1_pareto_perfboard            (3-10k vs pent10) S3: Δ= +6.0p boot=[ +0.5,+11.5]p | n10/n01=21/ 9 | McNemar p=0.042774
+[PASS] tur1_pareto_perfboard            (3-10k vs pent10) S4: Δ= +4.0p boot=[ +0.5, +8.0]p | n10/n01=11/ 3 | McNemar p=0.057373
+[PASS] pent8_perfboard                  (3-10k vs pent10) S3: Δ= -9.0p boot=[-13.0, -5.0]p | n10/n01= 0/18 | McNemar p=0.000008
+[PASS] pent8_perfboard                  (3-10k vs pent10) S4: Δ= +4.5p boot=[ +1.0, +8.0]p | n10/n01=11/ 2 | McNemar p=0.022461
+[PASS] fam_31_r10_center_yuksek_yapim   (3-10k vs pent10) S3: Δ= +3.5p boot=[ -1.5, +8.5]p | n10/n01=17/10 | McNemar p=0.247789
+[PASS] fam_31_r10_center_yuksek_yapim   (3-10k vs pent10) S4: Δ= -1.0p boot=[ -5.5, +3.5]p | n10/n01=10/12 | McNemar p=0.831812
+[PASS] fam_31_r10_center_yuksek_yapim   (3-14k vs pent10) S3: Δ=+18.5p boot=[ +9.5,+27.5]p | n10/n01=65/28 | McNemar p=0.000158
+[PASS] fam_31_r10_center_yuksek_yapim   (3-14k vs pent10) S4: Δ= +3.5p boot=[ +0.0, +7.0]p | n10/n01=10/ 3 | McNemar p=0.092285
+[PASS] fam_31_r10_center_yuksek_yapim   (cross 3-14v3-10) S3: kc=148 vs kr= 18 | Δ=+65.0p | Fisher p=0.000000 | Newcombe GA=[+56.94,+71.45]p
+[PASS] fam_31_r10_center_yuksek_yapim   (cross 3-14v3-10) S4: kc=196 vs kr=188 | Δ= +4.0p | Fisher p=0.070990 | Newcombe GA=[+0.05,+8.37]p
+[PASS] fam_31_r10_center_en_iyi         (3-10k vs pent10) S3: Δ=+19.0p boot=[+12.0,+26.0]p | n10/n01=49/11 | McNemar p=0.000001
+[PASS] fam_31_r10_center_en_iyi         (3-10k vs pent10) S4: Δ= -1.5p boot=[ -6.0, +3.0]p | n10/n01= 9/12 | McNemar p=0.663624
+[PASS] fam_32_r8_top_kompakt            (3-10k vs pent10) S3: Δ= -9.0p boot=[-13.0, -5.0]p | n10/n01= 0/18 | McNemar p=0.000008
+[PASS] fam_32_r8_top_kompakt            (3-10k vs pent10) S4: Δ= +4.0p boot=[ +0.0, +8.0]p | n10/n01=12/ 4 | McNemar p=0.076813
+[PASS] fam_32_r8_center_kompakt         (3-10k vs pent10) S3: Δ= +7.0p boot=[ +1.0,+13.0]p | n10/n01=27/13 | McNemar p=0.038477
+[PASS] fam_32_r8_center_kompakt         (3-10k vs pent10) S4: Δ= -5.5p boot=[-11.0, -0.5]p | n10/n01= 9/20 | McNemar p=0.061428
+[PASS] fam_33_r7_top_3_14khz            (3-10k vs pent10) S3: Δ= -8.0p boot=[-12.5, -4.0]p | n10/n01= 2/18 | McNemar p=0.000402
+[PASS] fam_33_r7_top_3_14khz            (3-10k vs pent10) S4: Δ= -5.5p boot=[-11.0, +0.0]p | n10/n01=10/21 | McNemar p=0.070756
+[PASS] fam_33_r7_top_3_14khz            (3-14k vs pent10) S3: Δ=-28.5p boot=[-37.0,-19.5]p | n10/n01=20/77 | McNemar p=0.000000
+[PASS] fam_33_r7_top_3_14khz            (3-14k vs pent10) S4: Δ= +2.5p boot=[ -1.5, +6.5]p | n10/n01=11/ 6 | McNemar p=0.332306
+[PASS] fam_33_r7_top_3_14khz            (cross 3-14v3-10) S3: kc= 54 vs kr= 18 | Δ=+18.0p | Fisher p=0.000004 | Newcombe GA=[+10.58,+25.30]p
+[PASS] fam_33_r7_top_3_14khz            (cross 3-14v3-10) S4: kc=194 vs kr=188 | Δ= +3.0p | Fisher p=0.227074 | Newcombe GA=[-1.23,+7.49]p
+[PASS] fam_33_r7_center_3_14khz         (3-10k vs pent10) S3: Δ= -6.0p boot=[-10.5, -2.0]p | n10/n01= 4/16 | McNemar p=0.011818
+[PASS] fam_33_r7_center_3_14khz         (3-10k vs pent10) S4: Δ= +0.5p boot=[ -3.5, +5.0]p | n10/n01=10/ 9 | McNemar p=1.000000
+[PASS] fam_33_r7_center_3_14khz         (3-14k vs pent10) S3: Δ=-16.5p boot=[-25.5, -7.5]p | n10/n01=28/61 | McNemar p=0.000610
+[PASS] fam_33_r7_center_3_14khz         (3-14k vs pent10) S4: Δ= +5.5p boot=[ +2.5, +9.0]p | n10/n01=11/ 0 | McNemar p=0.000977
+[PASS] fam_33_r7_center_3_14khz         (cross 3-14v3-10) S3: kc= 78 vs kr= 18 | Δ=+30.0p | Fisher p=0.000000 | Newcombe GA=[+21.94,+37.62]p
+[PASS] fam_33_r7_center_3_14khz         (cross 3-14v3-10) S4: kc=200 vs kr=188 | Δ= +6.0p | Fisher p=0.000412 | Newcombe GA=[+2.84,+10.19]p
+[PASS] fam_34_m4_r8_center_yedek        (3-10k vs tri8  ) S3: Δ= +4.0p boot=[ -2.0,+10.0]p | n10/n01=24/16 | McNemar p=0.268187
+[PASS] fam_34_m4_r8_center_yedek        (3-10k vs tri8  ) S4: Δ=-11.0p boot=[-18.5, -3.5]p | n10/n01=18/40 | McNemar p=0.005355
+[PASS] opt_3_1_r10_top_strict_pareto    (3-10k vs pent10) S3: Δ=+42.5p boot=[+34.5,+51.0]p | n10/n01=96/11 | McNemar p=0.000000
+[PASS] opt_3_1_r10_top_strict_pareto    (3-10k vs pent10) S4: Δ= +2.5p boot=[ -1.5, +6.5]p | n10/n01=11/ 6 | McNemar p=0.332306
+[PASS] opt_3_1_r10_center_strict_pareto (3-10k vs pent10) S3: Δ=+33.5p boot=[+25.5,+41.0]p | n10/n01=75/ 8 | McNemar p=0.000000
+[PASS] opt_3_1_r10_center_strict_pareto (3-10k vs pent10) S4: Δ= +1.0p boot=[ -3.0, +5.0]p | n10/n01= 9/ 7 | McNemar p=0.803619
+[PASS] opt_3_2_r7_top_w16               (3-10k vs pent10) S3: Δ=+10.0p boot=[ +3.0,+16.5]p | n10/n01=35/15 | McNemar p=0.006600
+[PASS] opt_3_2_r7_top_w16               (3-10k vs pent10) S4: Δ=-11.5p boot=[-17.5, -5.5]p | n10/n01=10/33 | McNemar p=0.000606
+[PASS] opt_3_2_r7p5_center_w16          (3-10k vs pent10) S3: Δ= +0.5p boot=[ -4.5, +6.0]p | n10/n01=15/14 | McNemar p=1.000000
+[PASS] opt_3_2_r7p5_center_w16          (3-10k vs pent10) S4: Δ= -5.5p boot=[-10.5, -0.5]p | n10/n01= 8/19 | McNemar p=0.052239
+[PASS] opt_3_2_r8_top_w16               (3-10k vs pent10) S3: Δ= -1.5p boot=[ -7.0, +4.0]p | n10/n01=13/16 | McNemar p=0.711071
+[PASS] opt_3_2_r8_top_w16               (3-10k vs pent10) S4: Δ= -3.0p boot=[ -8.0, +2.5]p | n10/n01=11/17 | McNemar p=0.344928
+[PASS] opt_3_2_r8_center_w16            (3-10k vs pent10) S3: Δ= +4.5p boot=[ -2.0,+11.0]p | n10/n01=26/17 | McNemar p=0.222053
+[PASS] opt_3_2_r8_center_w16            (3-10k vs pent10) S4: Δ= -6.5p boot=[-12.0, -1.0]p | n10/n01= 9/22 | McNemar p=0.029449
+[PASS] opt_3_3_r7_top_3_14_sharp        (3-10k vs pent10) S3: Δ= -1.0p boot=[ -6.5, +4.5]p | n10/n01=15/17 | McNemar p=0.860050
+[PASS] opt_3_3_r7_top_3_14_sharp        (3-10k vs pent10) S4: Δ= -4.5p boot=[ -9.5, +1.0]p | n10/n01=10/19 | McNemar p=0.136046
+[PASS] opt_3_3_r7_top_3_14_sharp        (3-14k vs pent10) S3: Δ= -9.0p boot=[-18.5, +0.5]p | n10/n01=40/58 | McNemar p=0.085411
+[PASS] opt_3_3_r7_top_3_14_sharp        (3-14k vs pent10) S4: Δ= +3.5p boot=[ +0.0, +7.5]p | n10/n01=11/ 4 | McNemar p=0.118469
+[PASS] opt_3_3_r7_top_3_14_sharp        (cross 3-14v3-10) S3: kc= 93 vs kr= 18 | Δ=+37.5p | Fisher p=0.000000 | Newcombe GA=[+29.21,+45.13]p
+[PASS] opt_3_3_r7_top_3_14_sharp        (cross 3-14v3-10) S4: kc=196 vs kr=188 | Δ= +4.0p | Fisher p=0.070990 | Newcombe GA=[+0.05,+8.37]p
+[PASS] opt_3_3_r7_center_3_14_sharp     (3-10k vs pent10) S3: Δ= -6.0p boot=[-11.0, -1.5]p | n10/n01= 6/18 | McNemar p=0.022656
+[PASS] opt_3_3_r7_center_3_14_sharp     (3-10k vs pent10) S4: Δ= -5.5p boot=[-11.0, +0.0]p | n10/n01=10/21 | McNemar p=0.070756
+[PASS] opt_3_3_r7_center_3_14_sharp     (3-14k vs pent10) S3: Δ=-25.0p boot=[-34.0,-16.0]p | n10/n01=23/73 | McNemar p=0.000000
+[PASS] opt_3_3_r7_center_3_14_sharp     (3-14k vs pent10) S4: Δ= +2.5p boot=[ -1.0, +6.5]p | n10/n01=10/ 5 | McNemar p=0.301758
+[PASS] opt_3_3_r7_center_3_14_sharp     (cross 3-14v3-10) S3: kc= 61 vs kr= 18 | Δ=+21.5p | Fisher p=0.000000 | Newcombe GA=[+13.86,+28.94]p
+[PASS] opt_3_3_r7_center_3_14_sharp     (cross 3-14v3-10) S4: kc=194 vs kr=188 | Δ= +3.0p | Fisher p=0.227074 | Newcombe GA=[-1.23,+7.49]p
+[PASS] opt_3_4_m4_r8_top                (3-10k vs tri8  ) S3: Δ= -6.0p boot=[-11.0, -1.5]p | n10/n01= 6/18 | McNemar p=0.022656
+[PASS] opt_3_4_m4_r8_top                (3-10k vs tri8  ) S4: Δ=-37.5p boot=[-47.5,-27.5]p | n10/n01=27/102 | McNemar p=0.000000
+[PASS] opt_3_4_m4_r8_center             (3-10k vs tri8  ) S3: Δ= -5.5p boot=[-10.5, -0.5]p | n10/n01= 9/20 | McNemar p=0.061428
+[PASS] opt_3_4_m4_r8_center             (3-10k vs tri8  ) S4: Δ=-18.5p boot=[-29.5, -7.5]p | n10/n01=48/85 | McNemar p=0.001694
+
+[BÖLÜM 3] layout_search/algo/logs/scenarios_n200.json Wilson %95 GA kontrolü: 420 kayıt DOĞRULANDI.
+
+[BÖLÜM 4] Dört Başarı Tanımı (3.1 – 3.4) Hükümlerinin Bağımsız Denetimi
+----------------------------------------------------------------------------------------------------------------
+  3.1 (R<=10, 4/4 PSF + çakışmasız Wilson GA / >=1dB PSL): BULUNDU -> ['opt_3_1_r10_top_strict_pareto', 'opt_3_1_r10_center_strict_pareto']
+  3.2 (R<=8, w<=16°, S1<=1°, S4 >= pent10 alt sınırı %89,79): BULUNDU -> ['pent8_perfboard', 'opt_3_2_r8_top_w16']
+  3.3 (R<=7 @ 3-14k vs pent10 @ 3-10k denk/iyi): BULUNDU -> ['fam_33_r7_top_3_14khz', 'fam_33_r7_center_3_14khz', 'opt_3_3_r7_top_3_14_sharp', 'opt_3_3_r7_center_3_14_sharp']
+  3.4 (M=4, R<=8 vs tri8_perfboard): BULUNAMADI -> [] (3/3 adayda S4 p<=0.0054 ile anlamlı düştü!)
+
+[BÖLÜM 5] Sınırda Güven Aralığı / İddia Denetim Notları (REPORT.md Aşama 2 Kontrolü İçin İşaretlenenler)
+----------------------------------------------------------------------------------------------------------------
+  ! [SINIRDA / ÇELİŞKİLİ EŞLEŞTİRİLMİŞ TEST] tur1_pareto_perfboard (3-10k vs pent10) S4 (DAHA İYİ): yüzdelik bootstrap GA=[+0.5p, +8.0p] (Agresti-Min=[+0.24p, +7.68p], 0-içerir=False) sıfırı sınırda dışlasa da (n10=11, n01=3), kesin iki-yönlü McNemar p=0.0574 >= 0,05 (ve tekil Wilson GA'lar çakışıyor)! Bu fark α=0,05 düzeyinde kesin 'daha iyi/kötü' ilan EDİLMEMELİDİR.
+  ! [SINIRDA / ÇELİŞKİLİ ÇAPRAZ-BANT TEST] fam_31_r10_center_yuksek_yapim (3–14k vs pent10@3–10k) S4: kc=196/200 (%98.0 [95.0,99.2]) vs kr=188/200 (%94.0 [89.8,96.5]); yüzdelik bootstrap GA=[0.005, 0.075] (Newcombe=[+0.05p, +8.37p]), ANCAK Fisher kesin p=0.0710 >= 0,05 ve tekil Wilson GA'lar çakışıyor! S4'te α=0,05 düzeyinde 'anlamlı daha iyi' yerine 'denk / sınırda (p=0,071)' denmelidir!
+  ! [SINIRDA / ÇELİŞKİLİ EŞLEŞTİRİLMİŞ TEST] fam_32_r8_center_kompakt (3-10k vs pent10) S4 (DAHA KÖTÜ): yüzdelik bootstrap GA=[-11.0p, -0.5p] (Agresti-Min=[-10.71p, -0.18p], 0-içerir=False) sıfırı sınırda dışlasa da (n10=9, n01=20), kesin iki-yönlü McNemar p=0.0614 >= 0,05 (ve tekil Wilson GA'lar çakışıyor)! Bu fark α=0,05 düzeyinde kesin 'daha iyi/kötü' ilan EDİLMEMELİDİR.
+  ! [SINIRDA BOOTSTRAP GA] fam_33_r7_top_3_14khz (3-14k vs pent10) S1: diff=+0.0524°, tam GA=[+0.00281°, +0.07883°] (2 ondalıkta 0,00° sınırına çok yakın; 'daha iyi' iddiası için tek başına kullanılmamalı).
+  ! [SINIRDA BOOTSTRAP GA] opt_3_2_r7_top_w16 (3-10k vs pent10) S1: diff=+0.0567°, tam GA=[+0.00438°, +0.10582°] (2 ondalıkta 0,00° sınırına çok yakın; 'daha iyi' iddiası için tek başına kullanılmamalı).
+  ! [SINIRDA / ÇELİŞKİLİ EŞLEŞTİRİLMİŞ TEST] opt_3_2_r7p5_center_w16 (3-10k vs pent10) S4 (DAHA KÖTÜ): yüzdelik bootstrap GA=[-10.5p, -0.5p] (Agresti-Min=[-10.52p, -0.37p], 0-içerir=False) sıfırı sınırda dışlasa da (n10=8, n01=19), kesin iki-yönlü McNemar p=0.0522 >= 0,05 (ve tekil Wilson GA'lar çakışıyor)! Bu fark α=0,05 düzeyinde kesin 'daha iyi/kötü' ilan EDİLMEMELİDİR.
+  ! [SINIRDA / ÇELİŞKİLİ ÇAPRAZ-BANT TEST] opt_3_3_r7_top_3_14_sharp (3–14k vs pent10@3–10k) S4: kc=196/200 (%98.0 [95.0,99.2]) vs kr=188/200 (%94.0 [89.8,96.5]); yüzdelik bootstrap GA=[0.005, 0.08] (Newcombe=[+0.05p, +8.37p]), ANCAK Fisher kesin p=0.0710 >= 0,05 ve tekil Wilson GA'lar çakışıyor! S4'te α=0,05 düzeyinde 'anlamlı daha iyi' yerine 'denk / sınırda (p=0,071)' denmelidir!
+  ! [SINIRDA / ÇELİŞKİLİ EŞLEŞTİRİLMİŞ TEST] opt_3_4_m4_r8_center (3-10k vs tri8) S3 (DAHA KÖTÜ): yüzdelik bootstrap GA=[-10.5p, -0.5p] (Agresti-Min=[-10.71p, -0.18p], 0-içerir=False) sıfırı sınırda dışlasa da (n10=9, n01=20), kesin iki-yönlü McNemar p=0.0614 >= 0,05 (ve tekil Wilson GA'lar çakışıyor)! Bu fark α=0,05 düzeyinde kesin 'daha iyi/kötü' ilan EDİLMEMELİDİR.
+
+================================================================================================================
+ÖZET: Sayısal Hata = 0 | Kontrol Edilen Wilson GA = 636 (maks fark=4.96e-05) | Eşleştirilmiş/Çapraz Test = 108 (maks p farkı=4.94e-07, maks boot farkı=4.96e-05) | Sınırda İddia Uyarısı = 8
+================================================================================================================

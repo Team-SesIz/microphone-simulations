@@ -1,0 +1,6 @@
+[exp_unmodeled_d_e_f_g] quick=True, workers=10
+  1(d) moving source done (1.6s)
+  1(e) RT60 sweep done (34.7s)
+  1(g) diffuse/colored noise done (44.9s)
+  1(f) camera parallax done (51.7s)
+Saved /tmp/verifier-simgaps-run/research/sim-gaps/logs/unmodeled_d_e_f_g.json and /tmp/verifier-simgaps-run/research/sim-gaps/logs/unmodeled_d_e_f_g.txt

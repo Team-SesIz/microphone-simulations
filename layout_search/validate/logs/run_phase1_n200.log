@@ -1,0 +1,74 @@
+================================================================================================
+ADAY DOĞRULAMA LOGU (n_trials=200, seed=2026, quick=False)
+================================================================================================
+[PASS] pent10_perfboard                   | src=reference | hedef=ref    | M=6 | R=99.06/ 100mm | d_min=98.64mm | cam=top   (22.0mm) | yapim=Yüksek(8/10) | pos_diff=0.00e+00m | met_diff=0.00e+00 | 3-10k: w=12.71° PSL= -6.04dB | 3-14k: w= 9.68° PSL= -5.63dB
+[PASS] tur1_pareto_perfboard              | src=reference | hedef=ref    | M=6 | R=99.35/ 100mm | d_min=86.81mm | cam=top   (19.2mm) | yapim=Orta(5/10) | pos_diff=0.00e+00m | met_diff=0.00e+00 | 3-10k: w=12.70° PSL= -6.17dB | 3-14k: w= 9.59° PSL= -5.69dB
+[PASS] pent8_perfboard                    | src=reference | hedef=3.2    | M=6 | R=79.76/  80mm | d_min=78.74mm | cam=top   (22.0mm) | yapim=Yüksek(8/10) | pos_diff=6.94e-18m | met_diff=0.00e+00 | 3-10k: w=15.50° PSL= -6.05dB | 3-14k: w=12.03° PSL= -5.69dB
+[PASS] tri8_perfboard                     | src=reference | hedef=ref_m4 | M=4 | R=79.72/  80mm | d_min=78.74mm | cam=top   (22.0mm) | yapim=Yüksek(8/10) | pos_diff=0.00e+00m | met_diff=0.00e+00 | 3-10k: w=16.35° PSL= -3.86dB | 3-14k: w=12.95° PSL= -3.82dB
+[PASS] fam_31_r10_center_yuksek_yapim     | src=families  | hedef=3.1    | M=6 | R=99.06/ 100mm | d_min=79.76mm | cam=center( 0.0mm) | yapim=Yüksek(7/10) | pos_diff=1.39e-17m | met_diff=0.00e+00 | 3-10k: w=12.64° PSL= -5.70dB | 3-14k: w= 9.61° PSL= -6.09dB
+[PASS] fam_31_r10_center_en_iyi           | src=families  | hedef=3.1    | M=6 | R=99.19/ 100mm | d_min=59.08mm | cam=center( 0.0mm) | yapim=Düşük(3/10) | pos_diff=1.39e-17m | met_diff=0.00e+00 | 3-10k: w=12.00° PSL= -5.83dB | 3-14k: w= 9.16° PSL= -5.63dB
+[PASS] fam_32_r8_top_kompakt              | src=families  | hedef=3.2    | M=6 | R=79.72/  80mm | d_min=69.00mm | cam=top   (22.0mm) | yapim=Orta(4/10) | pos_diff=6.94e-18m | met_diff=0.00e+00 | 3-10k: w=16.19° PSL= -6.14dB | 3-14k: w=12.82° PSL= -6.34dB
+[PASS] fam_32_r8_center_kompakt           | src=families  | hedef=3.2    | M=6 | R=78.90/  80mm | d_min=47.72mm | cam=center( 0.0mm) | yapim=Düşük(3/10) | pos_diff=6.94e-18m | met_diff=0.00e+00 | 3-10k: w=14.86° PSL= -5.81dB | 3-14k: w=11.63° PSL= -5.84dB
+[PASS] fam_33_r7_top_3_14khz              | src=families  | hedef=3.3    | M=6 | R=69.38/  70mm | d_min=55.94mm | cam=top   (15.0mm) | yapim=Orta(6/10) | pos_diff=6.94e-18m | met_diff=0.00e+00 | 3-10k: w=17.15° PSL= -5.71dB | 3-14k: w=13.66° PSL= -6.15dB
+[PASS] fam_33_r7_center_3_14khz           | src=families  | hedef=3.3    | M=6 | R=69.88/  70mm | d_min=43.11mm | cam=center( 0.0mm) | yapim=Düşük(2/10) | pos_diff=6.94e-18m | met_diff=0.00e+00 | 3-10k: w=16.50° PSL= -5.90dB | 3-14k: w=13.18° PSL= -6.15dB
+[PASS] fam_34_m4_r8_center_yedek          | src=families  | hedef=3.4    | M=4 | R=79.76/  80mm | d_min=70.44mm | cam=center( 0.0mm) | yapim=Orta(4/10) | pos_diff=6.94e-18m | met_diff=0.00e+00 | 3-10k: w=14.84° PSL= -3.75dB | 3-14k: w=11.60° PSL= -3.87dB
+
+>>> Eşleştirilmiş oda değerlendirmesi başlıyor: 15 iş (n_trials=200, seed=2026, workers=6)...
+  [01/15] pent10_perfboard                   | band_3_14 | CACHE | S1=0.23° | S3=%55.5 | S4=%94.5
+  [02/15] fam_31_r10_center_yuksek_yapim     | band_3_10 | CACHE | S1=0.33° | S3=%12.5 | S4=%93.0
+  [03/15] pent10_perfboard                   | band_3_10 | CACHE | S1=0.42° | S3=%9.0 | S4=%94.0
+  [04/15] pent8_perfboard                    | band_3_10 | CACHE | S1=0.63° | S3=%0.0 | S4=%98.5
+  [05/15] tri8_perfboard                     | band_3_10 | CACHE | S1=0.78° | S3=%10.0 | S4=%64.5
+  [06/15] tur1_pareto_perfboard              | band_3_10 | CACHE | S1=0.33° | S3=%15.0 | S4=%98.0
+  [07/15] fam_31_r10_center_yuksek_yapim     | band_3_14 | 859.8s | S1=0.19° | S3=%74.0 | S4=%98.0
+  [08/15] fam_33_r7_top_3_14khz              | band_3_14 | 880.2s | S1=0.29° | S3=%27.0 | S4=%97.0
+  [09/15] fam_33_r7_top_3_14khz              | band_3_10 | 928.8s | S1=0.54° | S3=%1.0 | S4=%88.5
+  [10/15] fam_31_r10_center_en_iyi           | band_3_10 | 943.7s | S1=0.31° | S3=%28.0 | S4=%92.5
+  [11/15] fam_32_r8_center_kompakt           | band_3_10 | 944.1s | S1=0.43° | S3=%16.0 | S4=%88.5
+  [12/15] fam_32_r8_top_kompakt              | band_3_10 | 961.3s | S1=0.56° | S3=%0.0 | S4=%98.0
+  [13/15] fam_34_m4_r8_center_yedek          | band_3_10 | 334.4s | S1=0.49° | S3=%14.0 | S4=%53.5
+  [14/15] fam_33_r7_center_3_14khz           | band_3_14 | 468.4s | S1=0.38° | S3=%39.0 | S4=%100.0
+  [15/15] fam_33_r7_center_3_14khz           | band_3_10 | 500.8s | S1=0.76° | S3=%3.0 | S4=%94.5
+
+>>> Maliyet ölçümü (1T sıralı, gcc_ifft L=8 + UNO Q tahmin)...
+
+========================================================================================================================
+EŞLEŞTİRİLMİŞ DOĞRULAMA ÖZETİ (N=200, seed=2026, bant=3–10 kHz @ 48 kHz + 3–14 kHz @ 32 kHz)
+========================================================================================================================
+
+[A] 3–10 kHz @ 48 kHz — S1–S8 & Dayanıklılık & Başarı Tanımı
+------------------------------------------------------------------------------------------------------------------------
+pent10_perfboard                   | R= 99.1mm | Yapım=Yüksek(8) | PSF w=12.71° PSL= -6.04dB | S1=0.42°(p90 0.86°) | S2=0.58° | S3=% 9.0[%5.8–%13.8] | S4=%94.0[%89.8–%96.5] | S5=0.24°/0.13° | S8(ch5)=0.59° | z±1/±2=0.46°/0.64° | I2S(en iyi/kötü bölme)=1.68°/2.84° | UNOQ(tahmin)=10.2ms | Başarı=[REF]
+tur1_pareto_perfboard              | R= 99.4mm | Yapım=Orta(5) | PSF w=12.70° PSL= -6.17dB | S1=0.33°(p90 0.63°) | S2=0.42° | S3=%15.0[%10.7–%20.6] | S4=%98.0[%95.0–%99.2] | S5=0.25°/0.11° | S8(ch1)=0.47° | z±1/±2=0.39°/0.59° | I2S(en iyi/kötü bölme)=1.66°/2.87° | UNOQ(tahmin)=5.8ms | Başarı=[3.1:HAYIR]
+pent8_perfboard                    | R= 79.8mm | Yapım=Yüksek(8) | PSF w=15.50° PSL= -6.05dB | S1=0.63°(p90 1.10°) | S2=0.79° | S3=% 0.0[%0.0–%1.9] | S4=%98.5[%95.7–%99.5] | S5=0.21°/0.15° | S8(ch0)=0.75° | z±1/±2=0.67°/0.89° | I2S(en iyi/kötü bölme)=2.08°/3.59° | UNOQ(tahmin)=5.8ms | Başarı=[3.1:HAYIR, 3.2:EVET]
+tri8_perfboard                     | R= 79.7mm | Yapım=Yüksek(8) | PSF w=16.35° PSL= -3.86dB | S1=0.78°(p90 1.51°) | S2=1.10° | S3=%10.0[%6.6–%14.9] | S4=%64.5[%57.6–%70.8] | S5=0.30°/0.22° | S8(ch1)=2.47° | z±1/±2=0.90°/1.15° | I2S(en iyi/kötü bölme)=3.46°/3.66° | UNOQ(tahmin)=3.2ms | Başarı=[REF]
+fam_31_r10_center_yuksek_yapim     | R= 99.1mm | Yapım=Yüksek(7) | PSF w=12.64° PSL= -5.70dB | S1=0.33°(p90 0.68°) | S2=0.43° | S3=%12.5[%8.6–%17.8] | S4=%93.0[%88.6–%95.8] | S5=0.20°/0.12° | S8(ch1)=0.48° | z±1/±2=0.38°/0.60° | I2S(en iyi/kötü bölme)=0.51°/2.82° | UNOQ(tahmin)=5.8ms | Başarı=[3.1:HAYIR]
+fam_31_r10_center_en_iyi           | R= 99.2mm | Yapım=Düşük(3) | PSF w=12.00° PSL= -5.83dB | S1=0.31°(p90 0.73°) | S2=0.46° | S3=%28.0[%22.2–%34.6] | S4=%92.5[%88.0–%95.4] | S5=0.21°/0.12° | S8(ch0)=0.45° | z±1/±2=0.37°/0.58° | I2S(en iyi/kötü bölme)=0.64°/2.75° | UNOQ(tahmin)=5.8ms | Başarı=[3.1:HAYIR]
+fam_32_r8_top_kompakt              | R= 79.7mm | Yapım=Orta(4) | PSF w=16.19° PSL= -6.14dB | S1=0.56°(p90 0.89°) | S2=0.71° | S3=% 0.0[%0.0–%1.9] | S4=%98.0[%95.0–%99.2] | S5=0.61°/0.15° | S8(ch5)=0.78° | z±1/±2=0.65°/0.89° | I2S(en iyi/kötü bölme)=2.06°/3.90° | UNOQ(tahmin)=5.8ms | Başarı=[3.1:HAYIR, 3.2:HAYIR]
+fam_32_r8_center_kompakt           | R= 78.9mm | Yapım=Düşük(3) | PSF w=14.86° PSL= -5.81dB | S1=0.43°(p90 0.79°) | S2=0.58° | S3=%16.0[%11.6–%21.7] | S4=%88.5[%83.3–%92.2] | S5=0.20°/0.16° | S8(ch0)=0.62° | z±1/±2=0.50°/0.78° | I2S(en iyi/kötü bölme)=0.82°/3.49° | UNOQ(tahmin)=5.8ms | Başarı=[3.1:HAYIR, 3.2:HAYIR]
+fam_33_r7_top_3_14khz              | R= 69.4mm | Yapım=Orta(6) | PSF w=17.15° PSL= -5.71dB | S1=0.54°(p90 0.83°) | S2=0.68° | S3=% 1.0[%0.3–%3.6] | S4=%88.5[%83.3–%92.2] | S5=0.17°/0.15° | S8(ch1)=0.70° | z±1/±2=0.67°/0.93° | I2S(en iyi/kötü bölme)=0.82°/4.08° | UNOQ(tahmin)=5.8ms | Başarı=[3.1:HAYIR, 3.2:HAYIR, 3.3:EVET]
+fam_33_r7_center_3_14khz           | R= 69.9mm | Yapım=Düşük(2) | PSF w=16.50° PSL= -5.90dB | S1=0.76°(p90 1.19°) | S2=1.03° | S3=% 3.0[%1.4–%6.4] | S4=%94.5[%90.4–%96.9] | S5=0.21°/0.17° | S8(ch4)=0.90° | z±1/±2=0.84°/1.03° | I2S(en iyi/kötü bölme)=1.26°/3.95° | UNOQ(tahmin)=10.4ms | Başarı=[3.1:HAYIR, 3.2:HAYIR, 3.3:EVET]
+fam_34_m4_r8_center_yedek          | R= 79.8mm | Yapım=Orta(4) | PSF w=14.84° PSL= -3.75dB | S1=0.49°(p90 0.83°) | S2=0.66° | S3=%14.0[%9.9–%19.5] | S4=%53.5[%46.6–%60.3] | S5=0.22°/0.17° | S8(ch2)=1.10° | z±1/±2=0.54°/0.87° | I2S(en iyi/kötü bölme)=1.44°/4.10° | UNOQ(tahmin)=3.2ms | Başarı=[3.4:HAYIR]
+
+[B] Eşleştirilmiş İstatistikler (3–10 kHz @ 48 kHz; * = %95 GA sıfırı içermiyor)
+------------------------------------------------------------------------------------------------------------------------
+tur1_pareto_perfboard              vs pent10_perfboard | dS1=-0.09° [-0.13, -0.05]* | dS2=-0.16° [-0.21, -0.11]* | dS3=+6.0p [+0.5, +11.5] p=0.0428* (n10=21,n01=9) | dS4=+4.0p [+0.5, +8.0] p=0.0574* (n10=11,n01=3)
+pent8_perfboard                    vs pent10_perfboard | dS1=+0.21° [+0.15, +0.25]* | dS2=+0.21° [+0.15, +0.31]* | dS3=-9.0p [-13.0, -5.0] p=0.0000* (n10=0,n01=18) | dS4=+4.5p [+1.0, +8.0] p=0.0225* (n10=11,n01=2)
+fam_31_r10_center_yuksek_yapim     vs pent10_perfboard | dS1=-0.09° [-0.14, -0.04]* | dS2=-0.15° [-0.19, -0.09]* | dS3=+3.5p [-1.5, +8.5] p=0.2478 (n10=17,n01=10) | dS4=-1.0p [-5.5, +3.5] p=0.8318 (n10=10,n01=12)
+fam_31_r10_center_en_iyi           vs pent10_perfboard | dS1=-0.11° [-0.17, -0.06]* | dS2=-0.13° [-0.19, -0.05]* | dS3=+19.0p [+12.0, +26.0] p=0.0000* (n10=49,n01=11) | dS4=-1.5p [-6.0, +3.0] p=0.6636 (n10=9,n01=12)
+fam_32_r8_top_kompakt              vs pent10_perfboard | dS1=+0.14° [+0.08, +0.20]* | dS2=+0.13° [+0.06, +0.21]* | dS3=-9.0p [-13.0, -5.0] p=0.0000* (n10=0,n01=18) | dS4=+4.0p [+0.0, +8.0] p=0.0768 (n10=12,n01=4)
+fam_32_r8_center_kompakt           vs pent10_perfboard | dS1=+0.01° [-0.04, +0.07] | dS2=-0.00° [-0.06, +0.08] | dS3=+7.0p [+1.0, +13.0] p=0.0385* (n10=27,n01=13) | dS4=-5.5p [-11.0, -0.5] p=0.0614* (n10=9,n01=20)
+fam_33_r7_top_3_14khz              vs pent10_perfboard | dS1=+0.12° [+0.05, +0.17]* | dS2=+0.10° [+0.02, +0.18]* | dS3=-8.0p [-12.5, -4.0] p=0.0004* (n10=2,n01=18) | dS4=-5.5p [-11.0, +0.0] p=0.0708 (n10=10,n01=21)
+fam_33_r7_center_3_14khz           vs pent10_perfboard | dS1=+0.34° [+0.27, +0.42]* | dS2=+0.45° [+0.36, +0.53]* | dS3=-6.0p [-10.5, -2.0] p=0.0118* (n10=4,n01=16) | dS4=+0.5p [-3.5, +5.0] p=1.0000 (n10=10,n01=9)
+fam_34_m4_r8_center_yedek          vs tri8_perfboard   | dS1=-0.29° [-0.43, -0.19]* | dS2=-0.44° [-0.55, -0.33]* | dS3=+4.0p [-2.0, +10.0] p=0.2682 (n10=24,n01=16) | dS4=-11.0p [-18.5, -3.5] p=0.0054* (n10=18,n01=40)
+
+[C] 3–14 kHz @ 32 kHz Yüksek Bant (vs pent10_perfboard @ 3–10 kHz @ 48 kHz)
+------------------------------------------------------------------------------------------------------------------------
+pent10_perfboard                   @3-14k | PSF w= 9.68° PSL= -5.63dB | S1=0.23° | S2=0.32° | S3=%55.5[%48.6–%62.2] | S4=%94.5[%90.4–%96.9] | vs pent10@3-10k: dS3=+46.5p [+38.0, +54.5] p=0.0000* | dS4=+0.5p [-4.0, +5.0] p=1.0000 | 3.3=—
+fam_31_r10_center_yuksek_yapim     @3-14k | PSF w= 9.61° PSL= -6.09dB | S1=0.19° | S2=0.30° | S3=%74.0[%67.5–%79.6] | S4=%98.0[%95.0–%99.2] | vs pent10@3-10k: dS3=+65.0p [+57.5, +72.0] p=0.0000* | dS4=+4.0p [+0.5, +7.5] p=0.0710* | 3.3=—
+fam_33_r7_top_3_14khz              @3-14k | PSF w=13.66° PSL= -6.15dB | S1=0.29° | S2=0.41° | S3=%27.0[%21.3–%33.5] | S4=%97.0[%93.6–%98.6] | vs pent10@3-10k: dS3=+18.0p [+11.0, +25.5] p=0.0000* | dS4=+3.0p [-1.0, +7.0] p=0.2271 | 3.3=EVET
+fam_33_r7_center_3_14khz           @3-14k | PSF w=13.18° PSL= -6.15dB | S1=0.38° | S2=0.55° | S3=%39.0[%32.5–%45.9] | S4=%100.0[%98.1–%100.0] | vs pent10@3-10k: dS3=+30.0p [+22.0, +37.5] p=0.0000* | dS4=+6.0p [+3.0, +9.5] p=0.0004* | 3.3=EVET
+
+Toplam süre: 1367.3 s
+
+>>> Sonuçlar yazıldı: /home/sierra/Desktop/Codes/Robotistan/dsp/layout_search/validate/results.json

@@ -1,0 +1,982 @@
+{
+  "note": "TAHMİN — Fiziksel Arduino UNO Q üzerinde doğrudan ölçülmemiştir; QRB2210 (4× Cortex-A53 @ 2.0 GHz, 512 KB L2, LPDDR4X) vekil benchmark + roofline modelidir.",
+  "system_overhead_ms": {
+    "iyimser": 20.0,
+    "beklenen": 35.0,
+    "kotumser": 50.0
+  },
+  "projections": [
+    {
+      "grid": "32x24",
+      "nfft": 256,
+      "F": 38,
+      "frame_ms": 100,
+      "variant": "orig",
+      "host_1t_ms": 1.057,
+      "precomp_kb": 1368.0,
+      "unoq_1c_ms": {
+        "iyimser": 12.7,
+        "beklenen": 19.0,
+        "kotumser": 29.6
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 78.9,
+        "beklenen": 52.6,
+        "kotumser": 33.8
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 30.6,
+        "beklenen": 18.5,
+        "kotumser": 12.6
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "32x24",
+      "nfft": 256,
+      "F": 38,
+      "frame_ms": 100,
+      "variant": "blas_complex",
+      "host_1t_ms": 0.585,
+      "precomp_kb": 2736.0,
+      "unoq_1c_ms": {
+        "iyimser": 7.0,
+        "beklenen": 10.5,
+        "kotumser": 16.4
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 142.4,
+        "beklenen": 95.0,
+        "kotumser": 61.0
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 37.0,
+        "beklenen": 22.0,
+        "kotumser": 15.1
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "32x24",
+      "nfft": 256,
+      "F": 38,
+      "frame_ms": 100,
+      "variant": "hermitian_gemv",
+      "host_1t_ms": 0.168,
+      "precomp_kb": 3420.0,
+      "unoq_1c_ms": {
+        "iyimser": 1.9,
+        "beklenen": 2.8,
+        "kotumser": 4.3
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 513.8,
+        "beklenen": 355.8,
+        "kotumser": 234.1
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 45.6,
+        "beklenen": 26.4,
+        "kotumser": 18.4
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Hibrit roofline: STFT+CSM (10-20x) + SGEMV 3.5 MB @ LPDDR4X 2.8-7.0 GB/s"
+    },
+    {
+      "grid": "32x24",
+      "nfft": 256,
+      "F": 38,
+      "frame_ms": 100,
+      "variant": "gcc_ifft_L8",
+      "host_1t_ms": 0.244,
+      "precomp_kb": 465.3,
+      "unoq_1c_ms": {
+        "iyimser": 2.4,
+        "beklenen": 3.5,
+        "kotumser": 5.1
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 409.7,
+        "beklenen": 282.3,
+        "kotumser": 194.8
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 44.6,
+        "beklenen": 25.9,
+        "kotumser": 18.1
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "L2-ici islem: STFT+CSM (10-20x) + 15x irfft + kubik interpolasyon (10-22x)"
+    },
+    {
+      "grid": "48x36",
+      "nfft": 256,
+      "F": 38,
+      "frame_ms": 100,
+      "variant": "orig",
+      "host_1t_ms": 1.294,
+      "precomp_kb": 3078.0,
+      "unoq_1c_ms": {
+        "iyimser": 15.5,
+        "beklenen": 23.3,
+        "kotumser": 36.2
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 64.4,
+        "beklenen": 42.9,
+        "kotumser": 27.6
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 28.1,
+        "beklenen": 17.2,
+        "kotumser": 11.6
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "48x36",
+      "nfft": 256,
+      "F": 38,
+      "frame_ms": 100,
+      "variant": "blas_complex",
+      "host_1t_ms": 1.202,
+      "precomp_kb": 6156.0,
+      "unoq_1c_ms": {
+        "iyimser": 14.4,
+        "beklenen": 21.6,
+        "kotumser": 33.7
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 69.3,
+        "beklenen": 46.2,
+        "kotumser": 29.7
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 29.0,
+        "beklenen": 17.7,
+        "kotumser": 12.0
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "48x36",
+      "nfft": 256,
+      "F": 38,
+      "frame_ms": 100,
+      "variant": "hermitian_gemv",
+      "host_1t_ms": 0.206,
+      "precomp_kb": 7695.0,
+      "unoq_1c_ms": {
+        "iyimser": 2.9,
+        "beklenen": 4.2,
+        "kotumser": 6.6
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 345.5,
+        "beklenen": 235.6,
+        "kotumser": 150.5
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 43.7,
+        "beklenen": 25.5,
+        "kotumser": 17.7
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Hibrit roofline: STFT+CSM (10-20x) + SGEMV 7.9 MB @ LPDDR4X 2.8-7.0 GB/s"
+    },
+    {
+      "grid": "48x36",
+      "nfft": 256,
+      "F": 38,
+      "frame_ms": 100,
+      "variant": "gcc_ifft_L8",
+      "host_1t_ms": 0.317,
+      "precomp_kb": 746.5,
+      "unoq_1c_ms": {
+        "iyimser": 3.2,
+        "beklenen": 4.6,
+        "kotumser": 6.7
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 315.9,
+        "beklenen": 216.0,
+        "kotumser": 148.6
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 43.2,
+        "beklenen": 25.2,
+        "kotumser": 17.6
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "L2-ici islem: STFT+CSM (10-20x) + 15x irfft + kubik interpolasyon (10-22x)"
+    },
+    {
+      "grid": "64x48",
+      "nfft": 256,
+      "F": 38,
+      "frame_ms": 100,
+      "variant": "orig",
+      "host_1t_ms": 4.553,
+      "precomp_kb": 5472.0,
+      "unoq_1c_ms": {
+        "iyimser": 54.6,
+        "beklenen": 81.9,
+        "kotumser": 127.5
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 18.3,
+        "beklenen": 12.2,
+        "kotumser": 7.8
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 13.4,
+        "beklenen": 8.6,
+        "kotumser": 5.6
+      },
+      "meets_10fps_expected_with_sys": false,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "64x48",
+      "nfft": 256,
+      "F": 38,
+      "frame_ms": 100,
+      "variant": "blas_complex",
+      "host_1t_ms": 2.221,
+      "precomp_kb": 10944.0,
+      "unoq_1c_ms": {
+        "iyimser": 26.6,
+        "beklenen": 40.0,
+        "kotumser": 62.2
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 37.5,
+        "beklenen": 25.0,
+        "kotumser": 16.1
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 21.4,
+        "beklenen": 13.3,
+        "kotumser": 8.9
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "64x48",
+      "nfft": 256,
+      "F": 38,
+      "frame_ms": 100,
+      "variant": "hermitian_gemv",
+      "host_1t_ms": 0.262,
+      "precomp_kb": 13680.0,
+      "unoq_1c_ms": {
+        "iyimser": 4.2,
+        "beklenen": 6.3,
+        "kotumser": 10.0
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 236.8,
+        "beklenen": 159.9,
+        "kotumser": 100.4
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 41.3,
+        "beklenen": 24.2,
+        "kotumser": 16.7
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Hibrit roofline: STFT+CSM (10-20x) + SGEMV 14.0 MB @ LPDDR4X 2.8-7.0 GB/s"
+    },
+    {
+      "grid": "64x48",
+      "nfft": 256,
+      "F": 38,
+      "frame_ms": 100,
+      "variant": "gcc_ifft_L8",
+      "host_1t_ms": 0.42,
+      "precomp_kb": 1140.3,
+      "unoq_1c_ms": {
+        "iyimser": 4.2,
+        "beklenen": 6.2,
+        "kotumser": 9.0
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 238.1,
+        "beklenen": 161.8,
+        "kotumser": 111.1
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 41.3,
+        "beklenen": 24.3,
+        "kotumser": 16.9
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "L2-ici islem: STFT+CSM (10-20x) + 15x irfft + kubik interpolasyon (10-22x)"
+    },
+    {
+      "grid": "32x24",
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100,
+      "variant": "orig",
+      "host_1t_ms": 1.907,
+      "precomp_kb": 2700.0,
+      "unoq_1c_ms": {
+        "iyimser": 22.9,
+        "beklenen": 34.3,
+        "kotumser": 53.4
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 43.7,
+        "beklenen": 29.1,
+        "kotumser": 18.7
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 23.3,
+        "beklenen": 14.4,
+        "kotumser": 9.7
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "32x24",
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100,
+      "variant": "blas_complex",
+      "host_1t_ms": 1.078,
+      "precomp_kb": 5400.0,
+      "unoq_1c_ms": {
+        "iyimser": 12.9,
+        "beklenen": 19.4,
+        "kotumser": 30.2
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 77.3,
+        "beklenen": 51.5,
+        "kotumser": 33.1
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 30.4,
+        "beklenen": 18.4,
+        "kotumser": 12.5
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "32x24",
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100,
+      "variant": "hermitian_gemv",
+      "host_1t_ms": 0.195,
+      "precomp_kb": 6750.0,
+      "unoq_1c_ms": {
+        "iyimser": 2.7,
+        "beklenen": 4.0,
+        "kotumser": 6.2
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 364.0,
+        "beklenen": 249.0,
+        "kotumser": 160.2
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 44.0,
+        "beklenen": 25.6,
+        "kotumser": 17.8
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Hibrit roofline: STFT+CSM (10-20x) + SGEMV 6.9 MB @ LPDDR4X 2.8-7.0 GB/s"
+    },
+    {
+      "grid": "32x24",
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100,
+      "variant": "gcc_ifft_L8",
+      "host_1t_ms": 0.279,
+      "precomp_kb": 705.3,
+      "unoq_1c_ms": {
+        "iyimser": 2.8,
+        "beklenen": 4.1,
+        "kotumser": 5.9
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 359.1,
+        "beklenen": 246.8,
+        "kotumser": 170.2
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 43.9,
+        "beklenen": 25.6,
+        "kotumser": 17.9
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "L2-ici islem: STFT+CSM (10-20x) + 15x irfft + kubik interpolasyon (10-22x)"
+    },
+    {
+      "grid": "48x36",
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100,
+      "variant": "orig",
+      "host_1t_ms": 2.665,
+      "precomp_kb": 6075.0,
+      "unoq_1c_ms": {
+        "iyimser": 32.0,
+        "beklenen": 48.0,
+        "kotumser": 74.6
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 31.3,
+        "beklenen": 20.8,
+        "kotumser": 13.4
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 19.2,
+        "beklenen": 12.1,
+        "kotumser": 8.0
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "48x36",
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100,
+      "variant": "blas_complex",
+      "host_1t_ms": 2.496,
+      "precomp_kb": 12150.0,
+      "unoq_1c_ms": {
+        "iyimser": 30.0,
+        "beklenen": 44.9,
+        "kotumser": 69.9
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 33.4,
+        "beklenen": 22.3,
+        "kotumser": 14.3
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 20.0,
+        "beklenen": 12.5,
+        "kotumser": 8.3
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "48x36",
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100,
+      "variant": "hermitian_gemv",
+      "host_1t_ms": 0.321,
+      "precomp_kb": 15187.5,
+      "unoq_1c_ms": {
+        "iyimser": 4.6,
+        "beklenen": 6.8,
+        "kotumser": 10.9
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 216.5,
+        "beklenen": 146.0,
+        "kotumser": 91.5
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 40.6,
+        "beklenen": 23.9,
+        "kotumser": 16.4
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Hibrit roofline: STFT+CSM (10-20x) + SGEMV 15.6 MB @ LPDDR4X 2.8-7.0 GB/s"
+    },
+    {
+      "grid": "48x36",
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100,
+      "variant": "gcc_ifft_L8",
+      "host_1t_ms": 0.346,
+      "precomp_kb": 986.5,
+      "unoq_1c_ms": {
+        "iyimser": 3.5,
+        "beklenen": 5.1,
+        "kotumser": 7.4
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 288.9,
+        "beklenen": 197.3,
+        "kotumser": 135.8
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 42.6,
+        "beklenen": 25.0,
+        "kotumser": 17.4
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "L2-ici islem: STFT+CSM (10-20x) + 15x irfft + kubik interpolasyon (10-22x)"
+    },
+    {
+      "grid": "64x48",
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100,
+      "variant": "orig",
+      "host_1t_ms": 10.915,
+      "precomp_kb": 10800.0,
+      "unoq_1c_ms": {
+        "iyimser": 131.0,
+        "beklenen": 196.5,
+        "kotumser": 305.6
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 7.6,
+        "beklenen": 5.1,
+        "kotumser": 3.3
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 6.6,
+        "beklenen": 4.3,
+        "kotumser": 2.8
+      },
+      "meets_10fps_expected_with_sys": false,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "64x48",
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100,
+      "variant": "blas_complex",
+      "host_1t_ms": 4.549,
+      "precomp_kb": 21600.0,
+      "unoq_1c_ms": {
+        "iyimser": 54.6,
+        "beklenen": 81.9,
+        "kotumser": 127.4
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 18.3,
+        "beklenen": 12.2,
+        "kotumser": 7.9
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 13.4,
+        "beklenen": 8.6,
+        "kotumser": 5.6
+      },
+      "meets_10fps_expected_with_sys": false,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "64x48",
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100,
+      "variant": "hermitian_gemv",
+      "host_1t_ms": 0.737,
+      "precomp_kb": 27000.0,
+      "unoq_1c_ms": {
+        "iyimser": 7.2,
+        "beklenen": 10.8,
+        "kotumser": 17.5
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 138.1,
+        "beklenen": 92.5,
+        "kotumser": 57.2
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 36.7,
+        "beklenen": 21.8,
+        "kotumser": 14.8
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Hibrit roofline: STFT+CSM (10-20x) + SGEMV 27.6 MB @ LPDDR4X 2.8-7.0 GB/s"
+    },
+    {
+      "grid": "64x48",
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100,
+      "variant": "gcc_ifft_L8",
+      "host_1t_ms": 0.451,
+      "precomp_kb": 1380.3,
+      "unoq_1c_ms": {
+        "iyimser": 4.5,
+        "beklenen": 6.6,
+        "kotumser": 9.7
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 221.9,
+        "beklenen": 150.7,
+        "kotumser": 103.5
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 40.8,
+        "beklenen": 24.0,
+        "kotumser": 16.8
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "L2-ici islem: STFT+CSM (10-20x) + 15x irfft + kubik interpolasyon (10-22x)"
+    },
+    {
+      "grid": "32x24",
+      "nfft": 1024,
+      "F": 150,
+      "frame_ms": 100,
+      "variant": "orig",
+      "host_1t_ms": 4.123,
+      "precomp_kb": 5400.0,
+      "unoq_1c_ms": {
+        "iyimser": 49.5,
+        "beklenen": 74.2,
+        "kotumser": 115.4
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 20.2,
+        "beklenen": 13.5,
+        "kotumser": 8.7
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 14.4,
+        "beklenen": 9.2,
+        "kotumser": 6.0
+      },
+      "meets_10fps_expected_with_sys": false,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "32x24",
+      "nfft": 1024,
+      "F": 150,
+      "frame_ms": 100,
+      "variant": "blas_complex",
+      "host_1t_ms": 2.292,
+      "precomp_kb": 10800.0,
+      "unoq_1c_ms": {
+        "iyimser": 27.5,
+        "beklenen": 41.3,
+        "kotumser": 64.2
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 36.4,
+        "beklenen": 24.2,
+        "kotumser": 15.6
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 21.0,
+        "beklenen": 13.1,
+        "kotumser": 8.8
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "32x24",
+      "nfft": 1024,
+      "F": 150,
+      "frame_ms": 100,
+      "variant": "hermitian_gemv",
+      "host_1t_ms": 0.271,
+      "precomp_kb": 13500.0,
+      "unoq_1c_ms": {
+        "iyimser": 4.4,
+        "beklenen": 6.5,
+        "kotumser": 10.4
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 225.6,
+        "beklenen": 152.8,
+        "kotumser": 96.5
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 40.9,
+        "beklenen": 24.1,
+        "kotumser": 16.6
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Hibrit roofline: STFT+CSM (10-20x) + SGEMV 13.8 MB @ LPDDR4X 2.8-7.0 GB/s"
+    },
+    {
+      "grid": "32x24",
+      "nfft": 1024,
+      "F": 150,
+      "frame_ms": 100,
+      "variant": "gcc_ifft_L8",
+      "host_1t_ms": 0.36,
+      "precomp_kb": 1185.3,
+      "unoq_1c_ms": {
+        "iyimser": 3.6,
+        "beklenen": 5.3,
+        "kotumser": 7.6
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 277.5,
+        "beklenen": 190.1,
+        "kotumser": 130.9
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 42.4,
+        "beklenen": 24.8,
+        "kotumser": 17.3
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "L2-ici islem: STFT+CSM (10-20x) + 15x irfft + kubik interpolasyon (10-22x)"
+    },
+    {
+      "grid": "48x36",
+      "nfft": 1024,
+      "F": 150,
+      "frame_ms": 100,
+      "variant": "orig",
+      "host_1t_ms": 7.023,
+      "precomp_kb": 12150.0,
+      "unoq_1c_ms": {
+        "iyimser": 84.3,
+        "beklenen": 126.4,
+        "kotumser": 196.6
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 11.9,
+        "beklenen": 7.9,
+        "kotumser": 5.1
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 9.6,
+        "beklenen": 6.2,
+        "kotumser": 4.1
+      },
+      "meets_10fps_expected_with_sys": false,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "48x36",
+      "nfft": 1024,
+      "F": 150,
+      "frame_ms": 100,
+      "variant": "blas_complex",
+      "host_1t_ms": 5.034,
+      "precomp_kb": 24300.0,
+      "unoq_1c_ms": {
+        "iyimser": 60.4,
+        "beklenen": 90.6,
+        "kotumser": 140.9
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 16.6,
+        "beklenen": 11.0,
+        "kotumser": 7.1
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 12.4,
+        "beklenen": 8.0,
+        "kotumser": 5.2
+      },
+      "meets_10fps_expected_with_sys": false,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "48x36",
+      "nfft": 1024,
+      "F": 150,
+      "frame_ms": 100,
+      "variant": "hermitian_gemv",
+      "host_1t_ms": 0.831,
+      "precomp_kb": 30375.0,
+      "unoq_1c_ms": {
+        "iyimser": 8.2,
+        "beklenen": 12.2,
+        "kotumser": 19.7
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 122.3,
+        "beklenen": 81.9,
+        "kotumser": 50.7
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 35.5,
+        "beklenen": 21.2,
+        "kotumser": 14.3
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Hibrit roofline: STFT+CSM (10-20x) + SGEMV 31.1 MB @ LPDDR4X 2.8-7.0 GB/s"
+    },
+    {
+      "grid": "48x36",
+      "nfft": 1024,
+      "F": 150,
+      "frame_ms": 100,
+      "variant": "gcc_ifft_L8",
+      "host_1t_ms": 0.434,
+      "precomp_kb": 1466.5,
+      "unoq_1c_ms": {
+        "iyimser": 4.3,
+        "beklenen": 6.4,
+        "kotumser": 9.3
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 230.4,
+        "beklenen": 157.1,
+        "kotumser": 108.0
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 41.1,
+        "beklenen": 24.2,
+        "kotumser": 16.9
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "L2-ici islem: STFT+CSM (10-20x) + 15x irfft + kubik interpolasyon (10-22x)"
+    },
+    {
+      "grid": "64x48",
+      "nfft": 1024,
+      "F": 150,
+      "frame_ms": 100,
+      "variant": "orig",
+      "host_1t_ms": 28.19,
+      "precomp_kb": 21600.0,
+      "unoq_1c_ms": {
+        "iyimser": 338.3,
+        "beklenen": 507.4,
+        "kotumser": 789.3
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 3.0,
+        "beklenen": 2.0,
+        "kotumser": 1.3
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 2.8,
+        "beklenen": 1.8,
+        "kotumser": 1.2
+      },
+      "meets_10fps_expected_with_sys": false,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "64x48",
+      "nfft": 1024,
+      "F": 150,
+      "frame_ms": 100,
+      "variant": "blas_complex",
+      "host_1t_ms": 8.75,
+      "precomp_kb": 43200.0,
+      "unoq_1c_ms": {
+        "iyimser": 105.0,
+        "beklenen": 157.5,
+        "kotumser": 245.0
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 9.5,
+        "beklenen": 6.3,
+        "kotumser": 4.1
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 8.0,
+        "beklenen": 5.2,
+        "kotumser": 3.4
+      },
+      "meets_10fps_expected_with_sys": false,
+      "meets_10fps_pessimistic_with_sys": false,
+      "basis": "Ryzen 1T -> A53 1T kompleks einsum/CGEMM + L2 tasma olceklemesi (12x/18x/28x)"
+    },
+    {
+      "grid": "64x48",
+      "nfft": 1024,
+      "F": 150,
+      "frame_ms": 100,
+      "variant": "hermitian_gemv",
+      "host_1t_ms": 1.855,
+      "precomp_kb": 54000.0,
+      "unoq_1c_ms": {
+        "iyimser": 13.4,
+        "beklenen": 20.1,
+        "kotumser": 32.8
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 74.5,
+        "beklenen": 49.7,
+        "kotumser": 30.5
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 29.9,
+        "beklenen": 18.1,
+        "kotumser": 12.1
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "Hibrit roofline: STFT+CSM (10-20x) + SGEMV 55.3 MB @ LPDDR4X 2.8-7.0 GB/s"
+    },
+    {
+      "grid": "64x48",
+      "nfft": 1024,
+      "F": 150,
+      "frame_ms": 100,
+      "variant": "gcc_ifft_L8",
+      "host_1t_ms": 0.539,
+      "precomp_kb": 1860.3,
+      "unoq_1c_ms": {
+        "iyimser": 5.4,
+        "beklenen": 7.9,
+        "kotumser": 11.6
+      },
+      "unoq_1c_fps_raw": {
+        "iyimser": 185.6,
+        "beklenen": 125.9,
+        "kotumser": 86.4
+      },
+      "unoq_sys_fps_est": {
+        "iyimser": 39.4,
+        "beklenen": 23.3,
+        "kotumser": 16.2
+      },
+      "meets_10fps_expected_with_sys": true,
+      "meets_10fps_pessimistic_with_sys": true,
+      "basis": "L2-ici islem: STFT+CSM (10-20x) + 15x irfft + kubik interpolasyon (10-22x)"
+    }
+  ]
+}

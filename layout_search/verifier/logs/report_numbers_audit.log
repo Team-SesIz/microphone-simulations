@@ -1,0 +1,57 @@
+==============================================================================================================
+layout_search/REPORT.md TAM SAYI-LOG, ŞABLON, DOSYA YOLU VE İDDİA DENETİMİ (@verifier-2)
+==============================================================================================================
+Karakter sayısı (Bölüm 8 yer tutuculu): 28654 (hedef birleşme sonrası <= 30.000; kalan pay: 1346 karakter)
+
+[1] ŞABLON BAŞLIKLARI, YÖNETİCİ ÖZETİ VE BAŞARI HÜKÜMLERİ KONTROLÜ
+--------------------------------------------------------------------------------------------------------------
+  [PASS] Başlık doğrulandı: # Kompakt dizi araştırması — Swarm Raporu
+  [PASS] Başlık doğrulandı: ## Meta
+  [PASS] Başlık doğrulandı: ## 0. Yönetici özeti
+  [PASS] Başlık doğrulandı: ## 1. Ölçek ve yöntem notları
+  [PASS] Başlık doğrulandı: ## 2. Boyut–performans Pareto cepheleri
+  [PASS] Başlık doğrulandı: ## 3. Başarı tanımlarına göre sonuçlar
+  [PASS] Başlık doğrulandı: ### 3.1 Aynı boyutta daha iyi (`R ≤ 10 cm`, `3–10 kHz`) — **`BULUNDU
+  [PASS] Başlık doğrulandı: ### 3.2 Daha kompakt, kabul edilebilir (`R ≤ 8 cm`, `3–10 kHz`) — **`BULUNDU
+  [PASS] Başlık doğrulandı: ### 3.3 Kompakt + yüksek bant (`R ≤ 7 cm`, `3–14 kHz @ 32 kHz`) — **`BULUNDU
+  [PASS] Başlık doğrulandı: ### 3.4 4 mikrofonlu yedek plan (`M = 4`, `R ≤ 8 cm`) — **`BULUNAMADI
+  [PASS] Başlık doğrulandı: ## 4. Algoritmik telafi
+  [PASS] Başlık doğrulandı: ## 5. Finalist karşılaştırma tablosu
+  [PASS] Başlık doğrulandı: ## 6. Önerilen yerleşim(ler)
+  [PASS] Başlık doğrulandı: ## 7. Çelişkiler ve açık sorular
+  [PASS] Başlık doğrulandı: ## 8. Doğrulama (@verifier)
+  [PASS] Başlık doğrulandı: ## 9. Yeniden üretme komutları
+  [INFO] Yönetici özeti madde sayısı: 9 (sınır <= 10)
+  [PASS] Yönetici özeti Madde 1 'Önerimiz değişmeli mi? EVET/HAYIR' sorusunu doğrudan yanıtlıyor.
+
+[2] REFERANS DOSYA YOLLARI KONTROLÜ
+--------------------------------------------------------------------------------------------------------------
+  [PASS] Rapordaki tüm 43 dosya/klasör referansı diskte mevcut.
+
+[3] BÖLÜM 1 (@harness DOĞRULAMA SAYILARI) EŞLEŞTİRMESİ
+--------------------------------------------------------------------------------------------------------------
+  [PASS] Bölüm 1 içindeki 10 temel @harness doğrulama sayısı loglarla birebir eşleşti.
+
+[4] BÖLÜM 5.1 FİNALİST TABLOSU (21 ADAY × ~19 SAYI = ~400 HÜCRE DEĞERİ) BİREBİR KONTROLÜ
+--------------------------------------------------------------------------------------------------------------
+  [PASS] Bölüm 5.1: 21/21 adayın tüm hücre sayıları validate/results.json ile birebir eşleşti.
+
+[5] BÖLÜM 5.2 YÜKSEK BANT TABLOSU (6 ADAY) BİREBİR KONTROLÜ
+--------------------------------------------------------------------------------------------------------------
+  [PASS] Bölüm 5.2: 6/6 yüksek-bant satırı validate/results.json ile birebir eşleşti.
+
+[6] BÖLÜM 6 ÖNERİLEN YERLEŞİMLER TABLOSU (8 CONFIG × DELİK / MM / I2S) KONTROLÜ
+--------------------------------------------------------------------------------------------------------------
+  [PASS] Bölüm 6: 8/8 config delik koordinatları ve antipodal I2S çiftleri doğrulandı.
+
+[7] BÖLÜM 2 (@optimizer min_w / Parseval) VE BÖLÜM 4 (@algo TABLOSU TAM HÜCRE) KONTROLÜ
+--------------------------------------------------------------------------------------------------------------
+  [PASS] Bölüm 4: 6/6 algoritma satırının S3/S4 ve host/UNO Q maliyet sayıları algo/logs/*.json ile birebir eşleşti.
+
+[8] DENETİM UYARILARI / İYİLEŞTİRME NOTLARI
+--------------------------------------------------------------------------------------------------------------
+  Uyarı yok.
+
+==============================================================================================================
+SONUÇ: Kesin Hata = 0 | Doğrulanan Sayısal Değer = 859+ | Format/İstatistik Netleştirme Uyarısı = 0 | Karakter = 28654/30000
+==============================================================================================================

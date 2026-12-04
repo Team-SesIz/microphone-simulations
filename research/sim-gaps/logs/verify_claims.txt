@@ -1,0 +1,155 @@
+exp_verify_claims (quick=False, elapsed=722.77s)
+
+=== C3: FOV dışı güçlü + içeride -6 dB zayıf kaynak ===
+  pent10        noise20=False: 156/200 = 78.0% (95% Wilson [71.8%, 83.2%]) seeds=[0.775, 0.775, 0.725, 0.825, 0.8]
+  opt_r12_w110  noise20=False: 149/200 = 74.5% (95% Wilson [68.0%, 80.0%]) seeds=[0.7, 0.65, 0.75, 0.8, 0.825]
+  pent12        noise20=False: 139/200 = 69.5% (95% Wilson [62.8%, 75.5%]) seeds=[0.725, 0.75, 0.575, 0.675, 0.75]
+  circle10      noise20=False: 77/200 = 38.5% (95% Wilson [32.0%, 45.4%]) seeds=[0.375, 0.45, 0.375, 0.3, 0.425]
+  pent10        noise20=True : 165/200 = 82.5% (95% Wilson [76.6%, 87.1%]) seeds=[0.725, 0.75, 0.9, 0.85, 0.9]
+  opt_r12_w110  noise20=True : 153/200 = 76.5% (95% Wilson [70.2%, 81.8%]) seeds=[0.85, 0.775, 0.775, 0.775, 0.65]
+
+=== C4: Senkron kayması (med / p90 derece) ===
+  pent10        (6m) free ch1         k=1: med=1.61 [1.6092, 1.6169] p90=1.64 [1.6362, 1.6542]
+  pent10        (6m) free ch1         k=2: med=3.05 [3.0494, 3.0595] p90=3.10 [3.0925, 3.1051]
+  pent10        (6m) free ch0_center  k=1: med=0.02 [0.0147, 0.0195] p90=0.05 [0.0383, 0.0518]
+  pent10        (6m) free random_ch   k=1: med=1.62 [1.6129, 1.6222] p90=1.68 [1.6706, 1.6933]
+  pent10        (6m) free pair_1_2    k=1: med=2.69 [2.6805, 2.6926] p90=2.77 [2.7509, 2.8039]
+  pent10        (6m) free pair_1_2    k=2: med=5.41 [5.4041, 5.4212] p90=5.52 [5.5027, 5.5636]
+  pent10        (6m) free random_pair k=1: med=1.66 [1.6497, 1.6785] p90=2.70 [2.6816, 2.7341]
+  pent10        (6m) room ch1         k=1: med=1.75 [1.6727, 1.8543] p90=2.31 [2.1842, 2.5843]
+  pent10        (6m) room ch1         k=2: med=3.19 [3.1106, 3.2819] p90=3.79 [3.6438, 3.8759]
+  pent10        (6m) room ch0_center  k=1: med=0.73 [0.6474, 0.8243] p90=1.21 [1.1168, 1.3079]
+  pent10        (6m) room random_ch   k=1: med=1.73 [1.4598, 1.8242] p90=2.34 [2.1831, 2.4852]
+  pent10        (6m) room pair_1_2    k=1: med=2.68 [2.6354, 2.8056] p90=3.38 [3.2575, 3.4887]
+  pent10        (6m) room pair_1_2    k=2: med=5.38 [5.303, 5.5505] p90=6.12 [5.9577, 6.2063]
+  pent10        (6m) room random_pair k=1: med=1.90 [1.5905, 2.2542] p90=3.26 [3.1328, 3.5021]
+  opt_r12_w110  (6m) free ch1         k=1: med=1.11 [1.0941, 1.1236] p90=1.22 [1.1937, 1.2227]
+  opt_r12_w110  (6m) free ch1         k=2: med=1.88 [1.8594, 1.8844] p90=1.96 [1.9409, 1.9682]
+  opt_r12_w110  (6m) free ch0_center  k=1: med=0.78 [0.7639, 0.8058] p90=0.94 [0.9149, 0.9556]
+  opt_r12_w110  (6m) free random_ch   k=1: med=1.08 [1.0415, 1.1551] p90=2.29 [2.1237, 2.3818]
+  opt_r12_w110  (6m) free pair_1_2    k=1: med=1.34 [1.3168, 1.3658] p90=1.51 [1.4711, 1.5166]
+  opt_r12_w110  (6m) free pair_1_2    k=2: med=12.48 [12.3891, 12.5605] p90=12.97 [12.8793, 13.1192]
+  opt_r12_w110  (6m) free random_pair k=1: med=1.65 [1.3502, 1.7639] p90=2.65 [2.3687, 2.8621]
+  opt_r12_w110  (6m) room ch1         k=1: med=1.20 [1.1204, 1.2627] p90=1.55 [1.4457, 1.7697]
+  opt_r12_w110  (6m) room ch1         k=2: med=1.95 [1.8933, 2.0648] p90=2.45 [2.3062, 2.591]
+  opt_r12_w110  (6m) room ch0_center  k=1: med=0.88 [0.8323, 0.9553] p90=1.26 [1.2079, 1.3755]
+  opt_r12_w110  (6m) room random_ch   k=1: med=1.18 [1.0765, 1.3152] p90=2.25 [2.0022, 2.5008]
+  opt_r12_w110  (6m) room pair_1_2    k=1: med=1.35 [1.2328, 1.4503] p90=1.95 [1.7914, 2.053]
+  opt_r12_w110  (6m) room pair_1_2    k=2: med=12.30 [11.9447, 12.4997] p90=13.34 [13.1228, 13.5687]
+  opt_r12_w110  (6m) room random_pair k=1: med=1.58 [1.4343, 1.7291] p90=2.73 [2.2398, 2.9472]
+  tri8          (4m) free ch1         k=1: med=3.45 [3.4414, 3.451] p90=3.51 [3.4927, 3.5263]
+  tri8          (4m) free ch1         k=2: med=6.88 [6.8746, 6.8995] p90=7.02 [6.985, 7.0363]
+  tri8          (4m) free ch0_center  k=1: med=0.03 [0.0247, 0.0326] p90=0.08 [0.0686, 0.0909]
+  tri8          (4m) free random_ch   k=1: med=3.44 [3.4303, 3.4487] p90=3.52 [3.5079, 3.5351]
+  tri8          (4m) free pair_1_2    k=1: med=3.47 [3.4592, 3.485] p90=3.60 [3.5826, 3.6462]
+  tri8          (4m) free pair_1_2    k=2: med=6.91 [6.8826, 6.9343] p90=7.25 [7.176, 7.333]
+  tri8          (4m) free random_pair k=1: med=3.45 [3.4453, 3.4682] p90=3.55 [3.5308, 3.5922]
+  tri8          (4m) room ch1         k=1: med=3.79 [3.5791, 3.9814] p90=4.72 [4.5043, 4.8933]
+  tri8          (4m) room ch1         k=2: med=7.29 [7.15, 7.4709] p90=7.99 [7.7513, 8.1818]
+  tri8          (4m) room ch0_center  k=1: med=1.32 [1.1812, 1.4928] p90=2.14 [2.0168, 2.3385]
+  tri8          (4m) room random_ch   k=1: med=3.08 [2.8006, 3.3174] p90=4.77 [4.4156, 5.0795]
+  tri8          (4m) room pair_1_2    k=1: med=3.50 [3.1265, 3.8796] p90=4.98 [4.7974, 5.3788]
+  tri8          (4m) room pair_1_2    k=2: med=7.27 [6.8951, 7.7153] p90=17.61 [10.4658, 25.6608]
+  tri8          (4m) room random_pair k=1: med=3.56 [3.3901, 3.7777] p90=5.01 [4.6688, 5.3209]
+
+=== C5: Montaj ve kazanç hatası (med / p90 derece) ===
+  pent10        free phat pos_2d_mm=0.0: med=0.02 [0.0136, 0.0192] p90=0.05 [0.0374, 0.0482]
+  pent10        free phat pos_2d_mm=2.0: med=0.13 [0.1153, 0.1429] p90=0.30 [0.268, 0.3147]
+  pent10        free phat pos_2d_mm=5.0: med=0.30 [0.2761, 0.3308] p90=0.64 [0.566, 0.6813]
+  pent10        free phat pos_3d_mm=5.0: med=1.21 [1.0952, 1.3307] p90=2.12 [1.9428, 2.4451]
+  pent10        free phat gain_db  =3.0: med=0.01 [0.0136, 0.0166] p90=0.04 [0.0401, 0.0498]
+  pent10        free none gain_db  =3.0: med=0.05 [0.0461, 0.0556] p90=0.10 [0.0882, 0.1091]
+  pent10        room phat pos_2d_mm=0.0: med=0.69 [0.6056, 0.7522] p90=1.19 [1.0676, 1.236]
+  pent10        room phat pos_2d_mm=2.0: med=0.76 [0.6706, 0.888] p90=1.29 [1.1546, 1.3656]
+  pent10        room phat pos_2d_mm=5.0: med=0.73 [0.6475, 0.8272] p90=1.21 [1.1019, 1.3035]
+  pent10        room phat pos_3d_mm=5.0: med=1.47 [1.2644, 1.6214] p90=2.41 [2.1707, 2.4581]
+  pent10        room phat gain_db  =3.0: med=0.80 [0.7137, 0.918] p90=1.28 [1.1211, 1.3862]
+  pent10        room none gain_db  =3.0: med=0.89 [0.7379, 0.9968] p90=1.35 [1.3015, 1.4902]
+  opt_r12_w110  free phat pos_2d_mm=0.0: med=0.48 [0.4452, 0.5087] p90=0.65 [0.6235, 0.6795]
+  opt_r12_w110  free phat pos_2d_mm=2.0: med=0.46 [0.4321, 0.502] p90=0.73 [0.6988, 0.7804]
+  opt_r12_w110  free phat pos_2d_mm=5.0: med=0.54 [0.4852, 0.5876] p90=0.94 [0.8346, 0.9928]
+  opt_r12_w110  free phat pos_3d_mm=5.0: med=1.00 [0.8904, 1.1485] p90=2.16 [1.946, 2.3065]
+  opt_r12_w110  free phat gain_db  =3.0: med=0.46 [0.4396, 0.4862] p90=0.65 [0.618, 0.6961]
+  opt_r12_w110  free none gain_db  =3.0: med=0.47 [0.4614, 0.5012] p90=0.66 [0.6159, 0.6999]
+  opt_r12_w110  room phat pos_2d_mm=0.0: med=0.61 [0.5495, 0.6973] p90=0.99 [0.9177, 1.11]
+  opt_r12_w110  room phat pos_2d_mm=2.0: med=0.59 [0.5236, 0.6665] p90=0.96 [0.8886, 1.0671]
+  opt_r12_w110  room phat pos_2d_mm=5.0: med=0.67 [0.62, 0.7963] p90=1.16 [1.0567, 1.4018]
+  opt_r12_w110  room phat pos_3d_mm=5.0: med=1.11 [0.9663, 1.3409] p90=2.26 [1.9584, 2.6342]
+  opt_r12_w110  room phat gain_db  =3.0: med=0.61 [0.5607, 0.6861] p90=1.05 [0.9192, 1.153]
+  opt_r12_w110  room none gain_db  =3.0: med=0.66 [0.5722, 0.7449] p90=1.02 [0.9057, 1.1346]
+  tri8          free phat pos_2d_mm=0.0: med=0.03 [0.0221, 0.0296] p90=0.08 [0.0645, 0.0914]
+  tri8          free phat pos_2d_mm=2.0: med=0.19 [0.1695, 0.204] p90=0.40 [0.3571, 0.4473]
+  tri8          free phat pos_2d_mm=5.0: med=0.48 [0.4318, 0.553] p90=0.99 [0.8883, 1.0811]
+  tri8          free phat pos_3d_mm=5.0: med=1.89 [1.6933, 2.1043] p90=3.69 [3.2222, 3.9111]
+  tri8          free phat gain_db  =3.0: med=0.03 [0.023, 0.0343] p90=0.07 [0.0644, 0.0794]
+  tri8          free none gain_db  =3.0: med=0.07 [0.0618, 0.0733] p90=0.15 [0.1302, 0.1653]
+  tri8          room phat pos_2d_mm=0.0: med=1.42 [1.2371, 1.6351] p90=2.31 [2.0623, 2.5913]
+  tri8          room phat pos_2d_mm=2.0: med=1.21 [1.1227, 1.3857] p90=1.97 [1.7496, 2.2384]
+  tri8          room phat pos_2d_mm=5.0: med=1.28 [1.1622, 1.452] p90=2.53 [1.9673, 2.8392]
+  tri8          room phat pos_3d_mm=5.0: med=2.16 [1.8921, 2.4739] p90=3.61 [3.2095, 4.0599]
+  tri8          room phat gain_db  =3.0: med=1.21 [1.0623, 1.3571] p90=2.23 [1.9762, 2.5287]
+  tri8          room none gain_db  =3.0: med=1.54 [1.3721, 1.7585] p90=2.46 [2.3068, 2.614]
+
+=== C6: Tek frekanslı tonlar (4 kHz & 7 kHz) ===
+  pent10        4000Hz narrow_none: med=6.23 [5.1316, 7.3331] p90=29.76 | PSL med=-3.39 [-3.88, -2.74] dB
+  pent10        4000Hz wide_none  : med=7.03 [5.7992, 8.9003] p90=37.93 | PSL med=-3.15 [-4.57, -2.39] dB
+  pent10        4000Hz wide_phat  : med=1.83 [1.513, 2.1248] p90=4.75 | PSL med=-5.62 [-5.89, -5.27] dB
+  pent10        4000Hz wide_phat_ss: med=13.29 [11.39, 17.5937] p90=35.98 | PSL med=-1.16 [-1.4, -0.79] dB
+  pent10        7000Hz narrow_none: med=24.35 [18.2576, 26.961] p90=34.33 | PSL med=-0.81 [-0.95, -0.66] dB
+  pent10        7000Hz wide_none  : med=23.13 [16.4457, 26.299] p90=33.90 | PSL med=-0.69 [-0.82, -0.54] dB
+  pent10        7000Hz wide_phat  : med=1.00 [0.8571, 1.0846] p90=1.97 | PSL med=-3.79 [-4.06, -3.52] dB
+  pent10        7000Hz wide_phat_ss: med=25.85 [21.4432, 28.0138] p90=37.13 | PSL med=-0.58 [-0.78, -0.48] dB
+  opt_r12_w110  4000Hz narrow_none: med=12.77 [9.1416, 20.3331] p90=37.79 | PSL med=-1.34 [-1.66, -1.09] dB
+  opt_r12_w110  4000Hz wide_none  : med=10.21 [6.9198, 14.781] p90=36.86 | PSL med=-1.51 [-1.97, -1.12] dB
+  opt_r12_w110  4000Hz wide_phat  : med=1.26 [1.1179, 1.4289] p90=3.54 | PSL med=-4.42 [-4.68, -4.19] dB
+  opt_r12_w110  4000Hz wide_phat_ss: med=23.77 [20.5488, 25.8434] p90=39.93 | PSL med=-0.93 [-1.09, -0.82] dB
+  opt_r12_w110  7000Hz narrow_none: med=17.15 [14.9105, 22.23] p90=38.88 | PSL med=-0.67 [-0.79, -0.55] dB
+  opt_r12_w110  7000Hz wide_none  : med=19.06 [15.9621, 22.4654] p90=39.64 | PSL med=-0.68 [-0.76, -0.56] dB
+  opt_r12_w110  7000Hz wide_phat  : med=0.76 [0.6796, 0.812] p90=1.45 | PSL med=-3.87 [-4.13, -3.56] dB
+  opt_r12_w110  7000Hz wide_phat_ss: med=20.39 [16.6344, 22.7532] p90=36.32 | PSL med=-0.71 [-0.81, -0.56] dB
+  tri8          4000Hz narrow_none: med=14.46 [11.7689, 20.7644] p90=44.57 | PSL med=-2.15 [-2.88, -1.76] dB
+  tri8          4000Hz wide_none  : med=14.23 [11.3553, 20.0217] p90=45.79 | PSL med=-2.15 [-2.42, -1.75] dB
+  tri8          4000Hz wide_phat  : med=3.03 [2.6014, 3.4147] p90=6.99 | PSL med=-4.17 [-4.72, -3.49] dB
+  tri8          4000Hz wide_phat_ss: med=15.64 [13.9614, 18.0804] p90=40.08 | PSL med=-1.04 [-1.22, -0.77] dB
+  tri8          7000Hz narrow_none: med=19.31 [15.0598, 22.7407] p90=39.80 | PSL med=-0.01 [-0.02, -0.01] dB
+  tri8          7000Hz wide_none  : med=19.27 [14.6236, 22.8446] p90=39.99 | PSL med=-0.01 [-0.02, -0.01] dB
+  tri8          7000Hz wide_phat  : med=2.10 [1.9136, 2.262] p90=3.90 | PSL med=-2.11 [-2.47, -1.9] dB
+  tri8          7000Hz wide_phat_ss: med=22.51 [19.1887, 25.0124] p90=41.96 | PSL med=-0.87 [-1.06, -0.72] dB
+
+=== C8: Yakın iki kaynak (12-20°, ikincisi -6 dB) ===
+  pent10        (D=19.0cm) orig_az_12_20 phat: 52/200 = 26.0% (95% Wilson [20.4%, 32.5%]) mean_3d=18.33°
+  opt_r12_w110  (D=23.1cm) orig_az_12_20 phat: 88/200 = 44.0% (95% Wilson [37.3%, 50.9%]) mean_3d=18.22°
+  pent12        (D=22.8cm) orig_az_12_20 phat: 84/200 = 42.0% (95% Wilson [35.4%, 48.9%]) mean_3d=17.69°
+  circle10      (D=20.0cm) orig_az_12_20 phat: 18/200 = 9.0% (95% Wilson [5.8%, 13.8%]) mean_3d=18.79°
+  pent15_ap28   (D=28.5cm) orig_az_12_20 phat: 83/200 = 41.5% (95% Wilson [34.9%, 48.4%]) mean_3d=18.34°
+  pent20_ap38   (D=38.0cm) orig_az_12_20 phat: 63/200 = 31.5% (95% Wilson [25.5%, 38.2%]) mean_3d=18.21°
+  pent10        (D=19.0cm) true_3d_12_20 phat: 23/200 = 11.5% (95% Wilson [7.8%, 16.7%]) mean_3d=16.05°
+  pent10        (D=19.0cm) orig_az_12_20 none: 44/200 = 22.0% (95% Wilson [16.8%, 28.2%]) mean_3d=18.82°
+  opt_r12_w110  (D=23.1cm) true_3d_12_20 phat: 87/200 = 43.5% (95% Wilson [36.8%, 50.4%]) mean_3d=15.87°
+  opt_r12_w110  (D=23.1cm) orig_az_12_20 none: 97/200 = 48.5% (95% Wilson [41.7%, 55.4%]) mean_3d=18.66°
+
+=== C11: 500-4000 Hz vs 3-10 kHz leke boyutu / FOV oranı ===
+  tri8          500-4000 Hz free phat: hW=37.0° (61.7% HFOV) vW=36.0° (80.0% VFOV) area-3dB=37.3% area-4dB=47.4% err_med=0.10°
+  tri8          500-4000 Hz free none: hW=37.0° (61.7% HFOV) vW=34.7° (77.1% VFOV) area-3dB=36.9% area-4dB=46.7% err_med=0.11°
+  tri8          500-4000 Hz room phat: hW=35.7° (59.6% HFOV) vW=36.0° (80.0% VFOV) area-3dB=38.7% area-4dB=49.0% err_med=2.04°
+  tri8          500-4000 Hz room none: hW=35.7° (59.6% HFOV) vW=39.9° (88.6% VFOV) area-3dB=41.9% area-4dB=53.1% err_med=2.53°
+  tri8          3-10 kHz    free phat: hW=12.8° (21.3% HFOV) vW=12.9° (28.6% VFOV) area-3dB=4.7% area-4dB=6.1% err_med=0.11°
+  tri8          3-10 kHz    free none: hW=12.8° (21.3% HFOV) vW=12.9° (28.6% VFOV) area-3dB=4.6% area-4dB=6.1% err_med=0.10°
+  tri8          3-10 kHz    room phat: hW=12.8° (21.3% HFOV) vW=12.9° (28.6% VFOV) area-3dB=4.7% area-4dB=6.0% err_med=1.28°
+  tri8          3-10 kHz    room none: hW=14.0° (23.4% HFOV) vW=12.9° (28.6% VFOV) area-3dB=5.0% area-4dB=6.5% err_med=1.46°
+  pent10        500-4000 Hz free phat: hW=29.4° (48.9% HFOV) vW=29.6° (65.7% VFOV) area-3dB=24.6% area-4dB=33.0% err_med=0.07°
+  pent10        500-4000 Hz free none: hW=29.4° (48.9% HFOV) vW=29.6° (65.7% VFOV) area-3dB=24.5% area-4dB=32.1% err_med=0.07°
+  pent10        500-4000 Hz room phat: hW=30.6° (51.1% HFOV) vW=29.6° (65.7% VFOV) area-3dB=25.7% area-4dB=33.9% err_med=1.61°
+  pent10        500-4000 Hz room none: hW=30.6° (51.1% HFOV) vW=33.4° (74.3% VFOV) area-3dB=29.2% area-4dB=39.2% err_med=1.90°
+  pent10        3-10 kHz    free phat: hW=10.2° (17.0% HFOV) vW=10.3° (22.9% VFOV) area-3dB=3.1% area-4dB=4.0% err_med=0.07°
+  pent10        3-10 kHz    free none: hW=10.2° (17.0% HFOV) vW=10.3° (22.9% VFOV) area-3dB=3.0% area-4dB=3.9% err_med=0.07°
+  pent10        3-10 kHz    room phat: hW=10.2° (17.0% HFOV) vW=10.3° (22.9% VFOV) area-3dB=3.4% area-4dB=4.4% err_med=0.72°
+  pent10        3-10 kHz    room none: hW=11.5° (19.1% HFOV) vW=10.9° (24.3% VFOV) area-3dB=3.4% area-4dB=4.6% err_med=0.74°
+  opt_r12_w110  500-4000 Hz free phat: hW=25.5° (42.5% HFOV) vW=24.4° (54.3% VFOV) area-3dB=18.2% area-4dB=24.3% err_med=0.48°
+  opt_r12_w110  500-4000 Hz free none: hW=25.5° (42.5% HFOV) vW=24.4° (54.3% VFOV) area-3dB=18.4% area-4dB=24.7% err_med=0.49°
+  opt_r12_w110  500-4000 Hz room phat: hW=25.5° (42.5% HFOV) vW=24.4° (54.3% VFOV) area-3dB=19.0% area-4dB=25.6% err_med=1.40°
+  opt_r12_w110  500-4000 Hz room none: hW=26.8° (44.7% HFOV) vW=25.7° (57.1% VFOV) area-3dB=21.0% area-4dB=28.1% err_med=1.37°
+  opt_r12_w110  3-10 kHz    free phat: hW=8.9° (14.9% HFOV) vW=9.0° (20.0% VFOV) area-3dB=2.3% area-4dB=2.9% err_med=0.48°
+  opt_r12_w110  3-10 kHz    free none: hW=8.9° (14.9% HFOV) vW=9.0° (20.0% VFOV) area-3dB=2.3% area-4dB=2.9% err_med=0.52°
+  opt_r12_w110  3-10 kHz    room phat: hW=8.9° (14.9% HFOV) vW=9.0° (20.0% VFOV) area-3dB=2.3% area-4dB=3.1% err_med=0.61°
+  opt_r12_w110  3-10 kHz    room none: hW=8.9° (14.9% HFOV) vW=9.0° (20.0% VFOV) area-3dB=2.4% area-4dB=3.1% err_med=0.65°

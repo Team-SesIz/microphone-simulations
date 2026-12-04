@@ -1,0 +1,540 @@
+{
+  "meta": {
+    "quick": false,
+    "openblas_threads": "1",
+    "omp_threads": "1",
+    "unoq_note": "(tahmin) — Tur 1 QRB2210 Cortex-A53 @ 2,0 GHz tek çekirdek modeli."
+  },
+  "bands": {
+    "band_3_10": {
+      "band": "band_3_10",
+      "f_lo": 3000.0,
+      "f_hi": 10000.0,
+      "fs": 48000,
+      "nfft": 512,
+      "F": 75,
+      "frame_ms": 100.0,
+      "csm_front_host_ms": 0.103,
+      "rows": [
+        {
+          "name": "DAS (STFT-PHAT, gcc_ifft)",
+          "key": "das_gcc_ifft",
+          "front_ms": 0.146,
+          "algo_ms": 0.233,
+          "total_host_ms": 0.379,
+          "total_host_p95_ms": 0.39,
+          "precomp_kb": 986.5,
+          "scale_type": "L2_gcc",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 3.8,
+            "beklenen_tahmin": 5.5,
+            "kotumser_tahmin": 8.0
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 42.0,
+            "beklenen_tahmin": 24.7,
+            "kotumser_tahmin": 17.2
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "DAS (STFT-PHAT, hermitian_gemv)",
+          "key": "das_hermitian_gemv",
+          "front_ms": 0.146,
+          "algo_ms": 0.161,
+          "total_host_ms": 0.307,
+          "total_host_p95_ms": 0.326,
+          "precomp_kb": 15187.5,
+          "scale_type": "dense_L2_overflow",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 3.4,
+            "beklenen_tahmin": 4.9,
+            "kotumser_tahmin": 7.4
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 42.7,
+            "beklenen_tahmin": 25.0,
+            "kotumser_tahmin": 17.4
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "FB nu=4 (fast_csm, gcc_ifft)",
+          "key": "fb_nu4_fast",
+          "front_ms": 0.103,
+          "algo_ms": 0.516,
+          "total_host_ms": 0.619,
+          "total_host_p95_ms": 0.759,
+          "precomp_kb": 986.5,
+          "scale_type": "L2_gcc",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 6.2,
+            "beklenen_tahmin": 9.2,
+            "kotumser_tahmin": 13.4
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 38.2,
+            "beklenen_tahmin": 22.6,
+            "kotumser_tahmin": 15.8
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "FB nu=4 (per_bin, tam)",
+          "key": "fb_nu4_per_bin",
+          "front_ms": 0.103,
+          "algo_ms": 2.22,
+          "total_host_ms": 2.323,
+          "total_host_p95_ms": 2.535,
+          "precomp_kb": 12150.0,
+          "scale_type": "dense_L2_overflow",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 27.7,
+            "beklenen_tahmin": 41.4,
+            "kotumser_tahmin": 64.2
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 21.0,
+            "beklenen_tahmin": 13.1,
+            "kotumser_tahmin": 8.8
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": false,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "FB nu=8 (per_bin, tam)",
+          "key": "fb_nu8_per_bin",
+          "front_ms": 0.103,
+          "algo_ms": 2.211,
+          "total_host_ms": 2.313,
+          "total_host_p95_ms": 2.364,
+          "precomp_kb": 12150.0,
+          "scale_type": "dense_L2_overflow",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 27.6,
+            "beklenen_tahmin": 41.2,
+            "kotumser_tahmin": 64.0
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 21.0,
+            "beklenen_tahmin": 13.1,
+            "kotumser_tahmin": 8.8
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": false,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "CLEAN-SC (phi=0.8, K=5)",
+          "key": "csc_p08_k5",
+          "front_ms": 0.103,
+          "algo_ms": 1.729,
+          "total_host_ms": 1.832,
+          "total_host_p95_ms": 1.857,
+          "precomp_kb": 7061.5,
+          "scale_type": "L2_gcc",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 18.3,
+            "beklenen_tahmin": 27.4,
+            "kotumser_tahmin": 40.1
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 26.1,
+            "beklenen_tahmin": 16.0,
+            "kotumser_tahmin": 11.1
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "CLEAN-SC (phi=0.8, K=10)",
+          "key": "csc_p08_k10",
+          "front_ms": 0.103,
+          "algo_ms": 3.193,
+          "total_host_ms": 3.296,
+          "total_host_p95_ms": 3.499,
+          "precomp_kb": 7061.5,
+          "scale_type": "L2_gcc",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 33.0,
+            "beklenen_tahmin": 49.3,
+            "kotumser_tahmin": 72.3
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 18.9,
+            "beklenen_tahmin": 11.9,
+            "kotumser_tahmin": 8.2
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": false,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "CLEAN-SC (phi=0.8, K=5, ext-FOV)",
+          "key": "csc_p08_k5_ext",
+          "front_ms": 0.103,
+          "algo_ms": 6.651,
+          "total_host_ms": 6.754,
+          "total_host_p95_ms": 7.311,
+          "precomp_kb": 13136.5,
+          "scale_type": "dense_L2_overflow",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 80.8,
+            "beklenen_tahmin": 121.2,
+            "kotumser_tahmin": 188.3
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 9.9,
+            "beklenen_tahmin": 6.4,
+            "kotumser_tahmin": 4.2
+          },
+          "meets_10fps_expected_tahmin": false,
+          "meets_10fps_pessimistic_tahmin": false,
+          "fits_50ms_dsp_budget_expected_tahmin": false
+        },
+        {
+          "name": "DL-DAS (delta=0.5, gcc_ifft)",
+          "key": "dl_das_05",
+          "front_ms": 0.103,
+          "algo_ms": 0.258,
+          "total_host_ms": 0.361,
+          "total_host_p95_ms": 0.374,
+          "precomp_kb": 986.5,
+          "scale_type": "L2_gcc",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 3.6,
+            "beklenen_tahmin": 5.3,
+            "kotumser_tahmin": 7.7
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 42.4,
+            "beklenen_tahmin": 24.8,
+            "kotumser_tahmin": 17.3
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "DL-MVDR (delta=0.1, fast_csm)",
+          "key": "mvdr_d01_fast",
+          "front_ms": 0.103,
+          "algo_ms": 0.318,
+          "total_host_ms": 0.421,
+          "total_host_p95_ms": 0.432,
+          "precomp_kb": 986.5,
+          "scale_type": "L2_gcc",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 4.2,
+            "beklenen_tahmin": 6.2,
+            "kotumser_tahmin": 9.1
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 41.3,
+            "beklenen_tahmin": 24.3,
+            "kotumser_tahmin": 16.9
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "DL-MVDR (delta=0.1, per_bin)",
+          "key": "mvdr_d01_per_bin",
+          "front_ms": 0.103,
+          "algo_ms": 1.998,
+          "total_host_ms": 2.1,
+          "total_host_p95_ms": 2.126,
+          "precomp_kb": 12150.0,
+          "scale_type": "dense_L2_overflow",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 25.0,
+            "beklenen_tahmin": 37.4,
+            "kotumser_tahmin": 58.0
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 22.2,
+            "beklenen_tahmin": 13.8,
+            "kotumser_tahmin": 9.3
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": false,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        }
+      ]
+    },
+    "band_3_14": {
+      "band": "band_3_14",
+      "f_lo": 3000.0,
+      "f_hi": 14000.0,
+      "fs": 32000,
+      "nfft": 512,
+      "F": 177,
+      "frame_ms": 100.0,
+      "csm_front_host_ms": 0.106,
+      "rows": [
+        {
+          "name": "DAS (STFT-PHAT, gcc_ifft)",
+          "key": "das_gcc_ifft",
+          "front_ms": 0.158,
+          "algo_ms": 0.236,
+          "total_host_ms": 0.394,
+          "total_host_p95_ms": 0.411,
+          "precomp_kb": 986.5,
+          "scale_type": "L2_gcc",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 3.9,
+            "beklenen_tahmin": 5.8,
+            "kotumser_tahmin": 8.4
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 41.8,
+            "beklenen_tahmin": 24.5,
+            "kotumser_tahmin": 17.1
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "DAS (STFT-PHAT, hermitian_gemv)",
+          "key": "das_hermitian_gemv",
+          "front_ms": 0.158,
+          "algo_ms": 0.681,
+          "total_host_ms": 0.839,
+          "total_host_p95_ms": 0.943,
+          "precomp_kb": 35842.5,
+          "scale_type": "dense_L2_overflow",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 9.7,
+            "beklenen_tahmin": 14.5,
+            "kotumser_tahmin": 22.2
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 33.6,
+            "beklenen_tahmin": 20.2,
+            "kotumser_tahmin": 13.8
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "FB nu=4 (fast_csm, gcc_ifft)",
+          "key": "fb_nu4_fast",
+          "front_ms": 0.106,
+          "algo_ms": 0.859,
+          "total_host_ms": 0.964,
+          "total_host_p95_ms": 1.132,
+          "precomp_kb": 986.5,
+          "scale_type": "L2_gcc",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 9.6,
+            "beklenen_tahmin": 14.4,
+            "kotumser_tahmin": 21.0
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 33.7,
+            "beklenen_tahmin": 20.3,
+            "kotumser_tahmin": 14.1
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "FB nu=4 (per_bin, tam)",
+          "key": "fb_nu4_per_bin",
+          "front_ms": 0.106,
+          "algo_ms": 6.025,
+          "total_host_ms": 6.131,
+          "total_host_p95_ms": 6.461,
+          "precomp_kb": 28674.0,
+          "scale_type": "dense_L2_overflow",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 73.4,
+            "beklenen_tahmin": 109.9,
+            "kotumser_tahmin": 170.8
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 10.7,
+            "beklenen_tahmin": 6.9,
+            "kotumser_tahmin": 4.5
+          },
+          "meets_10fps_expected_tahmin": false,
+          "meets_10fps_pessimistic_tahmin": false,
+          "fits_50ms_dsp_budget_expected_tahmin": false
+        },
+        {
+          "name": "FB nu=8 (per_bin, tam)",
+          "key": "fb_nu8_per_bin",
+          "front_ms": 0.106,
+          "algo_ms": 6.084,
+          "total_host_ms": 6.19,
+          "total_host_p95_ms": 6.835,
+          "precomp_kb": 28674.0,
+          "scale_type": "dense_L2_overflow",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 74.1,
+            "beklenen_tahmin": 111.0,
+            "kotumser_tahmin": 172.5
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 10.6,
+            "beklenen_tahmin": 6.8,
+            "kotumser_tahmin": 4.5
+          },
+          "meets_10fps_expected_tahmin": false,
+          "meets_10fps_pessimistic_tahmin": false,
+          "fits_50ms_dsp_budget_expected_tahmin": false
+        },
+        {
+          "name": "CLEAN-SC (phi=0.8, K=5)",
+          "key": "csc_p08_k5",
+          "front_ms": 0.106,
+          "algo_ms": 1.877,
+          "total_host_ms": 1.982,
+          "total_host_p95_ms": 2.069,
+          "precomp_kb": 15323.5,
+          "scale_type": "L2_gcc",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 19.8,
+            "beklenen_tahmin": 29.6,
+            "kotumser_tahmin": 43.4
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 25.1,
+            "beklenen_tahmin": 15.5,
+            "kotumser_tahmin": 10.7
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "CLEAN-SC (phi=0.8, K=10)",
+          "key": "csc_p08_k10",
+          "front_ms": 0.106,
+          "algo_ms": 3.49,
+          "total_host_ms": 3.596,
+          "total_host_p95_ms": 3.782,
+          "precomp_kb": 15323.5,
+          "scale_type": "L2_gcc",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 36.0,
+            "beklenen_tahmin": 53.8,
+            "kotumser_tahmin": 78.9
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 17.9,
+            "beklenen_tahmin": 11.3,
+            "kotumser_tahmin": 7.8
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": false,
+          "fits_50ms_dsp_budget_expected_tahmin": false
+        },
+        {
+          "name": "CLEAN-SC (phi=0.8, K=5, ext-FOV)",
+          "key": "csc_p08_k5_ext",
+          "front_ms": 0.106,
+          "algo_ms": 14.165,
+          "total_host_ms": 14.271,
+          "total_host_p95_ms": 14.672,
+          "precomp_kb": 29660.5,
+          "scale_type": "dense_L2_overflow",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 171.0,
+            "beklenen_tahmin": 256.5,
+            "kotumser_tahmin": 398.7
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 5.2,
+            "beklenen_tahmin": 3.4,
+            "kotumser_tahmin": 2.2
+          },
+          "meets_10fps_expected_tahmin": false,
+          "meets_10fps_pessimistic_tahmin": false,
+          "fits_50ms_dsp_budget_expected_tahmin": false
+        },
+        {
+          "name": "DL-DAS (delta=0.5, gcc_ifft)",
+          "key": "dl_das_05",
+          "front_ms": 0.106,
+          "algo_ms": 0.272,
+          "total_host_ms": 0.377,
+          "total_host_p95_ms": 0.406,
+          "precomp_kb": 986.5,
+          "scale_type": "L2_gcc",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 3.8,
+            "beklenen_tahmin": 5.6,
+            "kotumser_tahmin": 8.1
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 42.1,
+            "beklenen_tahmin": 24.7,
+            "kotumser_tahmin": 17.2
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "DL-MVDR (delta=0.1, fast_csm)",
+          "key": "mvdr_d01_fast",
+          "front_ms": 0.106,
+          "algo_ms": 0.393,
+          "total_host_ms": 0.499,
+          "total_host_p95_ms": 0.525,
+          "precomp_kb": 986.5,
+          "scale_type": "L2_gcc",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 5.0,
+            "beklenen_tahmin": 7.4,
+            "kotumser_tahmin": 10.8
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 40.0,
+            "beklenen_tahmin": 23.6,
+            "kotumser_tahmin": 16.5
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true,
+          "fits_50ms_dsp_budget_expected_tahmin": true
+        },
+        {
+          "name": "DL-MVDR (delta=0.1, per_bin)",
+          "key": "mvdr_d01_per_bin",
+          "front_ms": 0.106,
+          "algo_ms": 5.575,
+          "total_host_ms": 5.681,
+          "total_host_p95_ms": 6.159,
+          "precomp_kb": 28674.0,
+          "scale_type": "dense_L2_overflow",
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 68.0,
+            "beklenen_tahmin": 101.8,
+            "kotumser_tahmin": 158.2
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 11.4,
+            "beklenen_tahmin": 7.3,
+            "kotumser_tahmin": 4.8
+          },
+          "meets_10fps_expected_tahmin": false,
+          "meets_10fps_pessimistic_tahmin": false,
+          "fits_50ms_dsp_budget_expected_tahmin": false
+        }
+      ]
+    }
+  }
+}

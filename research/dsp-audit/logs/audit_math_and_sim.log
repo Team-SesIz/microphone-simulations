@@ -1,0 +1,102 @@
+========================================================================
+1. KAPALI FORM PSF vs Beamformer.from_csm KARSILASTIRMASI
+========================================================================
+  ULA-6 (d=4cm)        focus=None diag_rm=True  | max_P= 374.88 max_abs=5.20e-05 max_rel=1.39e-07
+  ULA-6 (d=4cm)        focus=None diag_rm=False | max_P= 449.88 max_abs=5.36e-05 max_rel=1.19e-07
+  ULA-6 (d=4cm)        focus=1.0  diag_rm=True  | max_P= 374.88 max_abs=4.31e-05 max_rel=1.15e-07
+  ULA-6 (d=4cm)        focus=1.0  diag_rm=False | max_P= 449.88 max_abs=4.50e-05 max_rel=1.00e-07
+  Besgen+merkez r=10   focus=None diag_rm=True  | max_P= 374.03 max_abs=4.07e-05 max_rel=1.09e-07
+  Besgen+merkez r=10   focus=None diag_rm=False | max_P= 449.03 max_abs=4.28e-05 max_rel=9.53e-08
+  Besgen+merkez r=10   focus=1.0  diag_rm=True  | max_P= 374.04 max_abs=3.50e-05 max_rel=9.36e-08
+  Besgen+merkez r=10   focus=1.0  diag_rm=False | max_P= 449.04 max_abs=5.61e-05 max_rel=1.25e-07
+
+  Simule edilmis genis bant sinyal vs analitik PSF (pent10, uzak alan 100 m):
+    1s sinyal, PHAT+diag_rm: corr=0.999996, RMSE=0.00038, max_diff=0.00103
+
+========================================================================
+2. acam/sim.py KESIRLI GECIKME (FRACTIONAL DELAY) DOGRULUGU
+========================================================================
+  Tek ton sinuzoid testi (N=4800, pad=16384), ic bolge [256:-256] vs tam kare:
+    f (Hz) | delay(smp) | amp_err_ic(%) | faz_err_ic(deg) |    rmse_ic |   rmse_tam
+       500 |       0.50 |       -0.0000 |         -0.0000 |   7.58e-06 |   4.07e-04
+      1000 |       0.50 |        0.0000 |          0.0000 |   1.52e-05 |   8.14e-04
+      3000 |       0.50 |       -0.0000 |          0.0000 |   4.61e-05 |   2.43e-03
+      3000 |      -0.50 |        0.0000 |          0.0000 |   4.61e-05 |   9.30e-04
+      3000 |       3.00 |       -0.0000 |          0.0000 |   1.57e-08 |   1.77e-02
+      5000 |       0.50 |       -0.0000 |         -0.0000 |   7.86e-05 |   3.99e-03
+      8000 |       0.50 |       -0.0000 |         -0.0000 |   1.34e-04 |   6.19e-03
+     10000 |       0.50 |        0.0000 |          0.0000 |   1.78e-04 |   7.52e-03
+     10000 |      -0.50 |       -0.0000 |         -0.0000 |   1.78e-04 |   3.36e-03
+     10000 |       3.00 |       -0.0000 |          0.0000 |   1.01e-08 |   1.87e-02
+     15000 |       0.50 |       -0.0000 |          0.0000 |   3.47e-04 |   1.03e-02
+     20000 |       0.50 |        0.0003 |         -0.0001 |   8.65e-04 |   1.33e-02
+     20000 |      -0.50 |        0.0004 |          0.0000 |   8.65e-04 |   1.05e-02
+     20000 |       3.00 |       -0.0000 |         -0.0000 |   1.35e-08 |   2.04e-02
+     22000 |       0.50 |       -0.0015 |          0.0002 |   1.76e-03 |   1.70e-02
+     23500 |       0.50 |       -0.0233 |          0.0009 |   7.06e-03 |   3.23e-02
+     23900 |       0.50 |       -0.0030 |          0.0010 |   3.40e-02 |   7.32e-02
+     23900 |      -0.50 |       -0.0030 |          0.0000 |   3.40e-02 |   7.32e-02
+     23900 |       3.00 |       -0.0000 |          0.0000 |   2.12e-08 |   7.07e-04
+     24000 |       0.50 |           nan |             nan |   3.96e-01 |   5.52e-01
+     24000 |      -0.50 |           nan |             nan |   3.96e-01 |   5.52e-01
+     24000 |       3.00 |       -0.0000 |             nan |   0.00e+00 |   2.50e-02
+
+  Adim sureksizligi (cos, 5 kHz, +0.5 ornek gecikme) kenar Gibbs hatasi:
+    Ilk 16 ornek max hata: 0.4394, 16..64: 0.0099, 256..-256: 6.4672e-04, son 16: 0.1391
+
+========================================================================
+3. CSM-PHAT vs STFT-PHAT vs DAS (AGIRLIKSIZ) KARSILASTIRMASI
+========================================================================
+  3a) Genis bant kaynak (3-10 kHz) @ farkli genis-bant SNR (bant-ici SNR = SNR + 5.35 dB):
+  SNR(dB) |  CSM-PHAT med/p90 |  STFT-PHAT med/p90 |    DAS med/p90
+      -10 |   0.21° /   0.37° |   0.25° /   0.42° |  0.19° /  0.38°
+       -5 |   0.10° /   0.18° |   0.11° /   0.21° |  0.12° /  0.20°
+        0 |   0.05° /   0.11° |   0.07° /   0.13° |  0.05° /  0.10°
+       10 |   0.02° /   0.05° |   0.03° /   0.06° |  0.02° /  0.06°
+       20 |   0.01° /   0.05° |   0.01° /   0.04° |  0.01° /  0.05°
+
+  3b) Kismi bantli kaynak (4-5 kHz) 3-10 kHz bandi icinde (binlerin %86'si saf gurultu!):
+  SNR(dB) |  CSM-PHAT med/p90 |  STFT-PHAT med/p90 |    DAS med/p90
+       -5 |   2.04° /   4.18° |   0.61° /   1.75° |  0.16° /  0.37°
+        0 |   1.77° /   3.31° |   0.47° /   1.07° |  0.09° /  0.16°
+       10 |   1.92° /   2.92° |   0.50° /   0.76° |  0.04° /  0.07°
+       20 |   1.78° /   2.77° |   0.48° /   0.69° |  0.02° /  0.04°
+
+  3c) Iki iliskisiz kaynak (-18° ve +18°, 3-10 kHz, SNR=20 dB) — zayif/guclu tepe orani & PSD kontrolu:
+    2. kaynak  0.0 dB | R_sag/R_sol medyan: CSM-PHAT=0.997, STFT-PHAT=0.988, DAS=1.002 | min_eig(CSM-PHAT)=-1.998, min_eig(STFT-PHAT)=2.386e-04
+    2. kaynak -6.0 dB | R_sag/R_sol medyan: CSM-PHAT=0.122, STFT-PHAT=0.232, DAS=0.187 | min_eig(CSM-PHAT)=-1.746, min_eig(STFT-PHAT)=2.247e-04
+
+  3d) Yankili oda (RT60=0.4 s, SNR=20 dB, 3-10 kHz):
+    CSM-PHAT: med=0.77° p90=1.16° | STFT-PHAT: med=0.63° p90=0.93° | DAS: med=0.90° p90=1.37°
+
+========================================================================
+4. DIYAGONAL ATMA ETKISI, NEGATIF GUC VE PINHOLE IZGARA ANALIZI
+========================================================================
+  P_full - P_nodiag (sabit olmali, F=75): min=74.99991, max=75.00005, std=6.33e-06
+  Tek kaynak (SNR=20 dB) P_nodiag negatif hucre orani: 71.5%, min=-60.64, max=360.90
+  Saf beyaz gurultu P_nodiag negatif hucre orani: 51.8%, min=-24.47, max=33.97
+  pent10 PSF en kotu yan lob: diag_rm=True -> -10.30 dB (lin 0.0932), diag_rm=False -> -6.12 dB (lin 0.2444)
+
+  Pinhole izgara hucre acisal boyutlari (HFOV=60°, VFOV=45°, 32x24):
+    optimize_layout sabit _cell_deg2 = 3.7868 deg^2
+    Gercek merkez hucre: dx=2.1336° dy=2.0631° alan=4.4019 deg^2 (fark +16.2%)
+    Gercek kose hucre  : dx=1.5569° dy=1.5989° alan=2.4893 deg^2 (fark -34.3%)
+    Sag-ust kose (r=0,c=31) pinhole acilari: az=30.00° (beklenen 30.00°), el=19.73° (duzlemde 22.5° -> kosede kuculur)
+
+========================================================================
+5. GERCEK DONANIM TUZAKLARI SIMULASYONU VE TESHIS METRIKLERI
+========================================================================
+  Referans (temiz, dogru sira)           | az=+17.94° el=+10.03° | hata= 0.07° | max=366.93 | PMR=17.30
+  I2S L/R kanal takasi [1,0,3,2,5,4]     | az= -8.99° el=-12.30° | hata=34.87° | max=133.50 | PMR= 7.49
+  X aynasi (arkadan kablolama) [0,1,5,4,3,2] | az=-17.94° el=+10.03° | hata=35.38° | max=366.93 | PMR=17.30
+  Cevre 1 adim kayik (+72° rot) [0,2,3,4,5,1] | az=+15.44° el=-13.67° | hata=23.80° | max=368.52 | PMR=17.82
+  24-bit isaret genisletme hatasi (unsigned) | az=+17.93° el=+10.04° | hata= 0.08° | max=366.09 | PMR=17.32
+    -> unsigned bug DC ort=0.499, sifir gecis sicrama orani=28.2%
+  24-bit 1-bit sola kayma (yuksek seviye) | az=+17.94° el=+10.02° | hata= 0.07° | max=362.64 | PMR=17.15
+  DC ofset = +1 (3-10 kHz, float32)      | az=+17.94° el=+10.03° | hata= 0.07° | max=366.93 | PMR=17.30
+  DC ofset = +100 (3-10 kHz, float32)    | az=+17.94° el=+10.03° | hata= 0.07° | max=366.93 | PMR=17.30
+  DC ofset = +10000 (3-10 kHz, float32)  | az=+17.94° el=+10.03° | hata= 0.07° | max=366.85 | PMR=17.32
+  DC ofset = +1e+06 (3-10 kHz, float32)  | az= -0.17° el= +0.13° | hata=20.59° | max=367.22 | PMR=23.62
+  DC ofset = +0 (0.5-4 kHz, float32)    | az=+17.95° el=+10.03° | hata= 0.06° | max=184.47
+  DC ofset = +100 (0.5-4 kHz, float32)    | az=+17.95° el=+10.03° | hata= 0.06° | max=184.47
+  DC ofset = +10000 (0.5-4 kHz, float32)    | az=+17.33° el= +9.61° | hata= 0.77° | max=181.60

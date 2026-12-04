@@ -1,0 +1,16 @@
+============================================================================
+DOĞRULAMA 2: STFT-PHAT vs CSM-PHAT (Kısmi Bant + İki Kaynak PSD + Hız)
+============================================================================
+
+[2A] Kısmi bantlı kaynak (4–5 kHz @ 3–10 kHz, SNR=20 dB, n=60):
+  CSM-PHAT  : med=1.461°  p90=2.555°
+  STFT-PHAT : med=0.439°  p90=0.689°  (CSM/STFT hata oranı = 3.33×)
+  DAS (none): med=0.024°  p90=0.053°
+
+[2B] İki ilişkisiz kaynak (-18° ve +18°, 3–10 kHz, SNR=20 dB) — PSD & Tepe Oranı:
+  2. kaynak +0.0 dB | min_eig(STFT-PHAT)=+2.387e-04 (PSD OK) vs min_eig(CSM-PHAT)=-1.998 (NEGATİF!) | zayıf/güçlü tepe oranı (diag_rm=True): STFT=0.988 vs CSM=0.997
+  2. kaynak -6.0 dB | min_eig(STFT-PHAT)=+2.244e-04 (PSD OK) vs min_eig(CSM-PHAT)=-1.746 (NEGATİF!) | zayıf/güçlü tepe oranı (diag_rm=True): STFT=0.232 vs CSM=0.122
+
+[2C] Maliyet Özeti (STFT-PHAT, 48×36, nfft=512, 100 ms):
+  gcc_ifft (L=8) : host med=0.379 ms (p95=0.387 ms), tablo=986.5 KB, UNO Q 1Ç (tahmin)=5.5 ms (24.7 FPS sistem dahil)
+  hermitian_gemv : host med=0.236 ms (p95=0.241 ms), tablo=15187.5 KB

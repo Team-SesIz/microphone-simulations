@@ -1,0 +1,31 @@
+base keys: ['quick', 'band_hz', 'fs', 'hardware', 'results']
+comp keys: ['quick', 'results']
+unoq keys: ['note', 'system_overhead_ms', 'projections']
+
+=== ARITHMETIC CHECKS ===
+  orig_clean / hermitian_gemv_1T        : calc=8.302, claimed=8.3
+  orig_clean / hermitian_gemv_4T        : calc=15.229, claimed=15.2
+  orig_clean / gcc_ifft_L8_1T           : calc=7.702, claimed=7.7
+  orig_clean / gcc_ifft_L4_1T           : calc=8.625, claimed=8.62
+  orig_clean_64x48_1024 / gcc_ifft_L8   : calc=52.301, claimed=52.3
+  orig_clean_64x48_512 / gcc_ifft_L8    : calc=24.202, claimed=24.2
+  orig_clean_48x36_1024 / gcc_ifft_L8   : calc=16.182, claimed=16.2
+  mem_ratio hermitian/gcc_ifft          : calc=15.395, claimed=15.4
+  6*48k*32 Mbit/s                       : calc=9.216, claimed=9.216
+  6*48k*24 Mbit/s                       : calc=6.912, claimed=6.912
+  6*48k*16 Mbit/s                       : calc=4.608, claimed=4.608
+  7*48k*32 Mbit/s                       : calc=10.752, claimed=10.752
+  7*48k*24 Mbit/s                       : calc=8.064, claimed=8.064
+  7*48k*16 Mbit/s                       : calc=5.376, claimed=5.376
+  8*48k*32 Mbit/s                       : calc=12.288, claimed=12.288
+  8*48k*16 Mbit/s                       : calc=6.144, claimed=6.144
+  CSM 6m nfft512 c64 nodiag kbit/s      : calc=720.000, claimed=720.0
+  CSM compression vs 9.216M             : calc=12.800, claimed=12.8
+  CSM 6m nfft256 c64 nodiag kbit/s      : calc=364.800, claimed=364.8
+  DMA ping-pong KiB                     : calc=225.000, claimed=225.0
+  DMA % of 786 KB                       : calc=28.626, claimed=28.6
+  INMP441 gd @ 48k us                   : calc=358.333, claimed=358.33
+  INMP441 gd @ 16k us                   : calc=1075.000, claimed=1075.0
+  10*log10(42/30) dB                    : calc=1.461, claimed=1.461
+  10*log10(24/7) dB                     : calc=5.351, claimed=5.351
+  diag_rm sidelobe -6.12 -> -10.30      : calc=-10.302, claimed=-10.3

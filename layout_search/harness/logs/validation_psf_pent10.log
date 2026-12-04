@@ -1,0 +1,26 @@
+============================================================================
+DOĞRULAMA 1: pent10_continuous Eski/Gerçek PSF Ölçeği & Standart Referanslar
+============================================================================
+
+[1A] pent10_continuous Tur 1 (32×24, 3–10 + 2–7,5 kHz, legacy_db) uyumluluk:
+  genislik    : ölçülen= 13.4051 | Tur 1 log= 13.4050 | fark=+0.000135
+  yan_lob     : ölçülen=-10.3046 | Tur 1 log=-10.3050 | fark=+0.000382
+  yan_lob_ort : ölçülen=-10.8695 | Tur 1 log=-10.8690 | fark=-0.000453
+  sizinti     : ölçülen= -8.3900 | Tur 1 log= -8.3900 | fark=-0.000029
+  3–10 kHz gerçek ölçek yan lob (psl_worst_true_db)  : -6.1198 dB (beklenen ~ -6.12 dB)
+  3–10 kHz eski ölçek yan lob   (psl_worst_legacy_db): -10.3046 dB
+
+[1B] Standart Referans Yerleşimler (48×36, band_3_10 & band_3_14, kamera + kısıtlar):
+  pent10_continuous              | valid=False | r_max=100.00mm | span=190.22×180.90mm | d_min=100.00mm | cam=[0.0, 0.022] | 3-10k true: w=12.58° psl= -6.03dB leak= -5.40dB | 3-14k true: w= 9.50° psl= -5.41dB
+      -> ihlaller: ['dis_yaricap: 100.004 mm > R_max=100.0 mm']
+  pent10_perfboard               | valid=True  | r_max= 99.06mm | span=187.96×180.34mm | d_min=98.64mm | cam=[0.0, 0.022] | 3-10k true: w=12.71° psl= -6.04dB leak= -5.43dB | 3-14k true: w= 9.68° psl= -5.63dB
+  pent10_perfboard_naive_round   | valid=False | r_max=100.10mm | span=187.96×180.34mm | d_min=98.80mm | cam=[0.0, 0.022] | 3-10k true: w=12.60° psl= -6.03dB leak= -5.35dB | 3-14k true: w= 9.59° psl= -5.45dB
+      -> ihlaller: ['dis_yaricap: 100.097 mm > R_max=100.0 mm']
+  tur1_pareto_continuous         | valid=False | r_max=100.00mm | span=186.60×185.36mm | d_min=87.49mm | cam=[-0.012, 0.015] | 3-10k true: w=12.60° psl= -6.15dB leak= -5.50dB | 3-14k true: w= 9.50° psl= -5.74dB
+      -> ihlaller: ['dis_yaricap: 100.005 mm > R_max=100.0 mm']
+  tur1_pareto_perfboard          | valid=True  | r_max= 99.35mm | span=185.42×182.88mm | d_min=86.81mm | cam=[-0.012, 0.015] | 3-10k true: w=12.70° psl= -6.17dB leak= -5.45dB | 3-14k true: w= 9.59° psl= -5.69dB
+  tri8_continuous                | valid=True  | r_max= 80.00mm | span=138.56×120.00mm | d_min=80.00mm | cam=[0.0, 0.022] | 3-10k true: w=16.19° psl= -3.86dB leak= -3.34dB | 3-14k true: w=12.95° psl= -3.82dB
+  tri8_perfboard                 | valid=True  | r_max= 79.72mm | span=137.16×119.38mm | d_min=78.74mm | cam=[0.0, 0.022] | 3-10k true: w=16.35° psl= -3.86dB leak= -3.34dB | 3-14k true: w=12.95° psl= -3.82dB
+  pent6_perfboard                | valid=True  | r_max= 59.95mm | span=111.76×106.68mm | d_min=58.42mm | cam=[0.0, 0.022] | 3-10k true: w=19.42° psl= -6.33dB leak= -4.23dB | 3-14k true: w=15.78° psl= -6.48dB
+
+[1C] PSF batch tarama hızı (48×36, 2 bant, 9 iç + 12 dış yön): 100 yerleşim / 1.449 s = 69.0 yerleşim/s

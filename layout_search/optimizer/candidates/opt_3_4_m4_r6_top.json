@@ -1,0 +1,122 @@
+{
+  "name": "opt_3_4_m4_r6_top",
+  "mics_m": [
+    [
+      -0.01778,
+      -0.0508,
+      0.0
+    ],
+    [
+      -0.05842,
+      0.00254,
+      0.0
+    ],
+    [
+      -0.0254,
+      0.05334,
+      0.0
+    ],
+    [
+      0.05842,
+      -0.00254,
+      0.0
+    ]
+  ],
+  "holes_col_row": [
+    [
+      -7,
+      -20
+    ],
+    [
+      -23,
+      1
+    ],
+    [
+      -10,
+      21
+    ],
+    [
+      23,
+      -1
+    ]
+  ],
+  "camera_mode": "top",
+  "camera_center_m": [
+    0.0,
+    0.015
+  ],
+  "i2s_pairs": null,
+  "metrics": {
+    "psf": {
+      "bands": {
+        "band_3_10": {
+          "mainlobe_width_deg": 18.807149007827615,
+          "mainlobe_width_true_deg": 18.807149007827615,
+          "mainlobe_width_legacy_deg": 16.034845828644695,
+          "psl_worst_true_db": -4.138624771911359,
+          "psl_mean_true_db": -4.166525629945143,
+          "psl_worst_legacy_db": -7.428001589203789,
+          "psl_mean_legacy_db": -7.511083648938284,
+          "fov_leak_worst_true_db": -3.627597318199687,
+          "fov_leak_mean_true_db": -3.8567208381218854,
+          "fov_leak_worst_legacy_db": -6.108320735136234,
+          "fov_leak_mean_legacy_db": -6.681807674442713
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 15.159406969066392,
+          "mainlobe_width_true_deg": 15.159406969066392,
+          "mainlobe_width_legacy_deg": 12.430514563546852,
+          "psl_worst_true_db": -3.8462273691376643,
+          "psl_mean_true_db": -4.060647052834859,
+          "psl_worst_legacy_db": -6.643264281404159,
+          "psl_mean_legacy_db": -7.228842975663678,
+          "fov_leak_worst_true_db": -3.845445122665117,
+          "fov_leak_mean_true_db": -3.9198800608096582,
+          "fov_leak_worst_legacy_db": -6.641278525499561,
+          "fov_leak_mean_legacy_db": -6.8400515250043314
+        }
+      },
+      "summary": {
+        "mainlobe_width_true_mean_deg": 16.983277988447004,
+        "mainlobe_width_legacy_mean_deg": 14.232680196095775,
+        "psl_worst_true_db": -3.8462273691376643,
+        "psl_mean_true_db": -4.1135863413900005,
+        "psl_worst_legacy_db": -6.643264281404159,
+        "psl_mean_legacy_db": -7.369963312300981,
+        "fov_leak_worst_true_db": -3.627597318199687,
+        "fov_leak_mean_true_db": -3.888300449465772,
+        "fov_leak_worst_legacy_db": -6.108320735136234
+      }
+    },
+    "psf_legacy_compat": {
+      "genislik": 19.165521685831767,
+      "yan_lob": -7.627579985201852,
+      "yan_lob_ort": -8.532050698404305,
+      "sizinti": -3.5710622623422683
+    },
+    "optimizer_meta": {
+      "goal_tag": "3.4_backup_4mic",
+      "M": 4,
+      "r_max_m": 0.06,
+      "min_spacing_m": 0.018,
+      "camera_mode": "top",
+      "r_max_actual_mm": 59.08,
+      "min_spacing_actual_mm": 60.59,
+      "aperture_mm": 116.95,
+      "board_xy_mm": [
+        146.84,
+        134.14
+      ],
+      "source": {
+        "algorithm": "de",
+        "seed_label": "rand_02",
+        "spec_label": "m4_min_width",
+        "stage": "multistart+local",
+        "cont_psl_worst_true_db": -3.9201764018832352,
+        "snapped_psl_worst_true_db": -3.9059807612330113,
+        "final_psl_worst_true_db": -4.138624771911359
+      },
+      "notes": "M=4 R<=6cm top yedek plan en iyi delikli kart yerleşimi"
+    }
+  }
+}

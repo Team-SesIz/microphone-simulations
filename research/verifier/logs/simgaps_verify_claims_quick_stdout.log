@@ -1,0 +1,8 @@
+[exp_verify_claims] quick=True, workers=10
+  C3 done (7.8s)
+  C4 done (23.5s)
+  C5 done (36.9s)
+  C6 done (44.5s)
+  C8 done (57.8s)
+  C11 done (60.3s)
+Saved /tmp/verifier-simgaps-run/research/sim-gaps/logs/verify_claims.json and /tmp/verifier-simgaps-run/research/sim-gaps/logs/verify_claims.txt

@@ -1,0 +1,329 @@
+exp_unmodeled_a_b_c (quick=False, elapsed=286.03s)
+
+=== 1(a) Grup Gecikmesi Farkı (med / p90 derece) ===
+  pent10        free ±   0 µs : med=0.02 [0.0157, 0.029] p90=0.07
+  pent10        free ±   2 µs : med=0.18 [0.1576, 0.2064] p90=0.31
+  pent10        free ±   5 µs : med=0.45 [0.3944, 0.52] p90=0.79
+  pent10        free ±  10 µs : med=0.90 [0.7803, 1.0455] p90=1.58
+  pent10        free ±  20 µs : med=1.83 [1.5809, 2.1038] p90=3.15
+  pent10        free ±  40 µs : med=4.70 [3.9945, 5.0715] p90=10.92
+  pent10        free ±  80 µs : med=12.50 [10.5881, 15.2716] p90=25.23
+  pent10        room ±   0 µs : med=0.56 [0.5008, 0.6678] p90=1.17
+  pent10        room ±   2 µs : med=0.63 [0.5269, 0.7293] p90=1.17
+  pent10        room ±   5 µs : med=0.70 [0.5956, 0.8442] p90=1.35
+  pent10        room ±  10 µs : med=0.99 [0.8536, 1.2627] p90=1.85
+  pent10        room ±  20 µs : med=1.78 [1.4352, 2.2069] p90=3.25
+  pent10        room ±  40 µs : med=4.25 [3.48, 4.7393] p90=8.25
+  pent10        room ±  80 µs : med=11.62 [9.433, 13.4327] p90=26.18
+  opt_r12_w110  free ±   0 µs : med=0.47 [0.4538, 0.4985] p90=0.63
+  opt_r12_w110  free ±   2 µs : med=0.49 [0.4546, 0.5295] p90=0.71
+  opt_r12_w110  free ±   5 µs : med=0.55 [0.5108, 0.6325] p90=0.99
+  opt_r12_w110  free ±  10 µs : med=0.86 [0.739, 0.9684] p90=1.43
+  opt_r12_w110  free ±  20 µs : med=1.61 [1.3511, 1.7689] p90=2.58
+  opt_r12_w110  free ±  40 µs : med=3.62 [3.3022, 4.4362] p90=14.75
+  opt_r12_w110  free ±  80 µs : med=12.02 [10.5532, 14.4163] p90=26.47
+  opt_r12_w110  room ±   0 µs : med=0.58 [0.553, 0.6578] p90=0.88
+  opt_r12_w110  room ±   2 µs : med=0.55 [0.4858, 0.6355] p90=0.88
+  opt_r12_w110  room ±   5 µs : med=0.63 [0.4776, 0.7475] p90=1.05
+  opt_r12_w110  room ±  10 µs : med=0.84 [0.7608, 1.0179] p90=1.52
+  opt_r12_w110  room ±  20 µs : med=1.54 [1.3364, 1.8115] p90=2.64
+  opt_r12_w110  room ±  40 µs : med=4.03 [3.2949, 4.5846] p90=14.87
+  opt_r12_w110  room ±  80 µs : med=9.73 [8.4458, 11.759] p90=24.62
+
+=== 1(a) HPF Kesim Farkı (med / p90 derece) ===
+  pent10        3-10kHz  fc=   0± 0% : med=0.03 p90=0.08
+  pent10        3-10kHz  fc=  60±50% : med=0.03 p90=0.08
+  pent10        3-10kHz  fc= 100±30% : med=0.03 p90=0.07
+  pent10        3-10kHz  fc= 500±30% : med=0.06 p90=0.10
+  pent10        3-10kHz  fc=1000±30% : med=0.09 p90=0.15
+  pent10        3-10kHz  fc=2000±30% : med=0.16 p90=0.26
+  pent10        500-4000 fc=   0± 0% : med=0.03 p90=0.07
+  pent10        500-4000 fc=  60±50% : med=0.08 p90=0.13
+  pent10        500-4000 fc= 100±30% : med=0.07 p90=0.13
+  pent10        500-4000 fc= 500±30% : med=0.34 p90=0.59
+  pent10        500-4000 fc=1000±30% : med=0.56 p90=0.94
+  opt_r12_w110  3-10kHz  fc=   0± 0% : med=0.48 p90=0.61
+  opt_r12_w110  3-10kHz  fc=  60±50% : med=0.49 p90=0.63
+  opt_r12_w110  3-10kHz  fc= 100±30% : med=0.48 p90=0.63
+  opt_r12_w110  3-10kHz  fc= 500±30% : med=0.48 p90=0.66
+  opt_r12_w110  3-10kHz  fc=1000±30% : med=0.46 p90=0.64
+  opt_r12_w110  3-10kHz  fc=2000±30% : med=0.51 p90=0.70
+  opt_r12_w110  500-4000 fc=   0± 0% : med=0.49 p90=0.66
+  opt_r12_w110  500-4000 fc=  60±50% : med=0.47 p90=0.66
+  opt_r12_w110  500-4000 fc= 100±30% : med=0.47 p90=0.65
+  opt_r12_w110  500-4000 fc= 500±30% : med=0.52 p90=0.90
+  opt_r12_w110  500-4000 fc=1000±30% : med=0.66 p90=1.13
+
+=== 1(a) Yüksek Frekans / Kazanç Farkı ===
+  pent10        phat tilt_db_oct       0.0            : med=0.02 p90=0.07
+  pent10        phat tilt_db_oct       1.0            : med=0.02 p90=0.06
+  pent10        phat tilt_db_oct       3.0            : med=0.03 p90=0.08
+  pent10        phat tilt_db_oct       6.0            : med=0.02 p90=0.07
+  pent10        phat lpf_range         (12000, 18000) : med=0.26 p90=0.44
+  pent10        phat lpf_range         (8000, 16000)  : med=0.41 p90=0.72
+  pent10        phat gain_db           1.0            : med=0.02 p90=0.07
+  pent10        phat gain_db           3.0            : med=0.03 p90=0.07
+  pent10        phat gain_db           6.0            : med=0.03 p90=0.08
+  pent10        phat inmp441_composite 3.0            : med=0.49 p90=0.80
+  pent10        none tilt_db_oct       0.0            : med=0.02 p90=0.06
+  pent10        none tilt_db_oct       1.0            : med=0.05 p90=0.11
+  pent10        none tilt_db_oct       3.0            : med=0.12 p90=0.28
+  pent10        none tilt_db_oct       6.0            : med=0.25 p90=0.60
+  pent10        none lpf_range         (12000, 18000) : med=0.27 p90=0.46
+  pent10        none lpf_range         (8000, 16000)  : med=0.41 p90=0.77
+  pent10        none gain_db           1.0            : med=0.03 p90=0.07
+  pent10        none gain_db           3.0            : med=0.06 p90=0.11
+  pent10        none gain_db           6.0            : med=0.10 p90=0.18
+  pent10        none inmp441_composite 3.0            : med=0.57 p90=0.88
+  opt_r12_w110  phat tilt_db_oct       0.0            : med=0.48 p90=0.62
+  opt_r12_w110  phat tilt_db_oct       1.0            : med=0.50 p90=0.65
+  opt_r12_w110  phat tilt_db_oct       3.0            : med=0.48 p90=0.63
+  opt_r12_w110  phat tilt_db_oct       6.0            : med=0.48 p90=0.65
+  opt_r12_w110  phat lpf_range         (12000, 18000) : med=0.50 p90=0.82
+  opt_r12_w110  phat lpf_range         (8000, 16000)  : med=0.58 p90=1.04
+  opt_r12_w110  phat gain_db           1.0            : med=0.49 p90=0.67
+  opt_r12_w110  phat gain_db           3.0            : med=0.47 p90=0.63
+  opt_r12_w110  phat gain_db           6.0            : med=0.49 p90=0.66
+  opt_r12_w110  phat inmp441_composite 3.0            : med=0.60 p90=1.14
+  opt_r12_w110  none tilt_db_oct       0.0            : med=0.50 p90=0.65
+  opt_r12_w110  none tilt_db_oct       1.0            : med=0.45 p90=0.67
+  opt_r12_w110  none tilt_db_oct       3.0            : med=0.46 p90=0.66
+  opt_r12_w110  none tilt_db_oct       6.0            : med=0.47 p90=0.79
+  opt_r12_w110  none lpf_range         (12000, 18000) : med=0.49 p90=0.81
+  opt_r12_w110  none lpf_range         (8000, 16000)  : med=0.59 p90=0.97
+  opt_r12_w110  none gain_db           1.0            : med=0.47 p90=0.62
+  opt_r12_w110  none gain_db           3.0            : med=0.48 p90=0.65
+  opt_r12_w110  none gain_db           6.0            : med=0.47 p90=0.69
+  opt_r12_w110  none inmp441_composite 3.0            : med=0.64 p90=1.13
+
+=== 1(b) 24-bit vs 16-bit Nicemleme ===
+  pent10        free 24bit  -12 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 24bit  -24 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 24bit  -40 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 24bit  -55 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 24bit  -70 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 24bit  -80 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 24bit  -85 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 24bit  -90 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 24bit  -95 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 16bit  -12 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 16bit  -24 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 16bit  -40 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 16bit  -55 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 16bit  -70 dBFS : med=0.03 p90=0.07 fail>5°=0.0%
+  pent10        free 16bit  -80 dBFS : med=0.03 p90=0.07 fail>5°=0.0%
+  pent10        free 16bit  -85 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 16bit  -90 dBFS : med=0.03 p90=0.08 fail>5°=0.0%
+  pent10        free 16bit  -95 dBFS : med=0.04 p90=0.09 fail>5°=0.0%
+  pent10        room 24bit  -12 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 24bit  -24 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 24bit  -40 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 24bit  -55 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 24bit  -70 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 24bit  -80 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 24bit  -85 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 24bit  -90 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 24bit  -95 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 16bit  -12 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 16bit  -24 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 16bit  -40 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 16bit  -55 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 16bit  -70 dBFS : med=0.63 p90=1.20 fail>5°=0.0%
+  pent10        room 16bit  -80 dBFS : med=0.64 p90=1.21 fail>5°=0.0%
+  pent10        room 16bit  -85 dBFS : med=0.62 p90=1.17 fail>5°=0.0%
+  pent10        room 16bit  -90 dBFS : med=0.64 p90=1.21 fail>5°=0.0%
+  pent10        room 16bit  -95 dBFS : med=0.66 p90=1.27 fail>5°=0.0%
+  opt_r12_w110  free 24bit  -12 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 24bit  -24 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 24bit  -40 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 24bit  -55 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 24bit  -70 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 24bit  -80 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 24bit  -85 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 24bit  -90 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 24bit  -95 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 16bit  -12 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 16bit  -24 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 16bit  -40 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 16bit  -55 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 16bit  -70 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 16bit  -80 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 16bit  -85 dBFS : med=0.49 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 16bit  -90 dBFS : med=0.48 p90=0.61 fail>5°=0.0%
+  opt_r12_w110  free 16bit  -95 dBFS : med=0.50 p90=0.60 fail>5°=0.0%
+  opt_r12_w110  room 24bit  -12 dBFS : med=0.65 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 24bit  -24 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 24bit  -40 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 24bit  -55 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 24bit  -70 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 24bit  -80 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 24bit  -85 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 24bit  -90 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 24bit  -95 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 16bit  -12 dBFS : med=0.65 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 16bit  -24 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 16bit  -40 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 16bit  -55 dBFS : med=0.64 p90=0.96 fail>5°=0.0%
+  opt_r12_w110  room 16bit  -70 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 16bit  -80 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 16bit  -85 dBFS : med=0.64 p90=0.95 fail>5°=0.0%
+  opt_r12_w110  room 16bit  -90 dBFS : med=0.63 p90=0.99 fail>5°=0.0%
+  opt_r12_w110  room 16bit  -95 dBFS : med=0.63 p90=0.98 fail>5°=0.0%
+
+=== 1(b) DC Ofset ===
+  pent10        3-10kHz  rms=-20 dc=± 0% rm_mean=False : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-20 dc=± 1% rm_mean=False : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-20 dc=± 5% rm_mean=False : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-20 dc=±10% rm_mean=False : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-20 dc=±25% rm_mean=False : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-40 dc=± 0% rm_mean=False : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-40 dc=± 1% rm_mean=False : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-40 dc=± 5% rm_mean=False : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-40 dc=±10% rm_mean=False : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-40 dc=±25% rm_mean=False : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-20 dc=±10% rm_mean=True  : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-20 dc=±25% rm_mean=True  : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-40 dc=±10% rm_mean=True  : med=0.02 p90=0.07
+  pent10        3-10kHz  rms=-40 dc=±25% rm_mean=True  : med=0.02 p90=0.07
+  pent10        500-4000 rms=-20 dc=± 0% rm_mean=False : med=0.03 p90=0.07
+  pent10        500-4000 rms=-20 dc=± 1% rm_mean=False : med=0.03 p90=0.07
+  pent10        500-4000 rms=-20 dc=± 5% rm_mean=False : med=0.03 p90=0.07
+  pent10        500-4000 rms=-20 dc=±10% rm_mean=False : med=0.03 p90=0.07
+  pent10        500-4000 rms=-20 dc=±25% rm_mean=False : med=0.03 p90=0.07
+  pent10        500-4000 rms=-40 dc=± 0% rm_mean=False : med=0.03 p90=0.07
+  pent10        500-4000 rms=-40 dc=± 1% rm_mean=False : med=0.03 p90=0.07
+  pent10        500-4000 rms=-40 dc=± 5% rm_mean=False : med=0.03 p90=0.07
+  pent10        500-4000 rms=-40 dc=±10% rm_mean=False : med=0.03 p90=0.07
+  pent10        500-4000 rms=-40 dc=±25% rm_mean=False : med=0.03 p90=0.07
+  pent10        500-4000 rms=-20 dc=±10% rm_mean=True  : med=0.03 p90=0.07
+  pent10        500-4000 rms=-20 dc=±25% rm_mean=True  : med=0.03 p90=0.07
+  pent10        500-4000 rms=-40 dc=±10% rm_mean=True  : med=0.03 p90=0.07
+  pent10        500-4000 rms=-40 dc=±25% rm_mean=True  : med=0.03 p90=0.07
+  opt_r12_w110  3-10kHz  rms=-20 dc=± 0% rm_mean=False : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-20 dc=± 1% rm_mean=False : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-20 dc=± 5% rm_mean=False : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-20 dc=±10% rm_mean=False : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-20 dc=±25% rm_mean=False : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-40 dc=± 0% rm_mean=False : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-40 dc=± 1% rm_mean=False : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-40 dc=± 5% rm_mean=False : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-40 dc=±10% rm_mean=False : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-40 dc=±25% rm_mean=False : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-20 dc=±10% rm_mean=True  : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-20 dc=±25% rm_mean=True  : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-40 dc=±10% rm_mean=True  : med=0.47 p90=0.63
+  opt_r12_w110  3-10kHz  rms=-40 dc=±25% rm_mean=True  : med=0.47 p90=0.63
+  opt_r12_w110  500-4000 rms=-20 dc=± 0% rm_mean=False : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-20 dc=± 1% rm_mean=False : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-20 dc=± 5% rm_mean=False : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-20 dc=±10% rm_mean=False : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-20 dc=±25% rm_mean=False : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-40 dc=± 0% rm_mean=False : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-40 dc=± 1% rm_mean=False : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-40 dc=± 5% rm_mean=False : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-40 dc=±10% rm_mean=False : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-40 dc=±25% rm_mean=False : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-20 dc=±10% rm_mean=True  : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-20 dc=±25% rm_mean=True  : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-40 dc=±10% rm_mean=True  : med=0.50 p90=0.64
+  opt_r12_w110  500-4000 rms=-40 dc=±25% rm_mean=True  : med=0.50 p90=0.64
+
+=== 1(b) Alçak Frekans Uğultu + HPF ===
+  pent10        24bit rumble=NonedB hpf=  0Hz : med=0.65 p90=1.13 fail>5°=0.0%
+  pent10        24bit rumble=NonedB hpf=100Hz : med=0.65 p90=1.13 fail>5°=0.0%
+  pent10        24bit rumble=NonedB hpf=500Hz : med=0.65 p90=1.13 fail>5°=0.0%
+  pent10        24bit rumble=20  dB hpf=  0Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        24bit rumble=20  dB hpf=100Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        24bit rumble=20  dB hpf=500Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        24bit rumble=35  dB hpf=  0Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        24bit rumble=35  dB hpf=100Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        24bit rumble=35  dB hpf=500Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        24bit rumble=50  dB hpf=  0Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        24bit rumble=50  dB hpf=100Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        24bit rumble=50  dB hpf=500Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        16bit rumble=NonedB hpf=  0Hz : med=0.65 p90=1.13 fail>5°=0.0%
+  pent10        16bit rumble=NonedB hpf=100Hz : med=0.65 p90=1.13 fail>5°=0.0%
+  pent10        16bit rumble=NonedB hpf=500Hz : med=0.65 p90=1.13 fail>5°=0.0%
+  pent10        16bit rumble=20  dB hpf=  0Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        16bit rumble=20  dB hpf=100Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        16bit rumble=20  dB hpf=500Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        16bit rumble=35  dB hpf=  0Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        16bit rumble=35  dB hpf=100Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        16bit rumble=35  dB hpf=500Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        16bit rumble=50  dB hpf=  0Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        16bit rumble=50  dB hpf=100Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  pent10        16bit rumble=50  dB hpf=500Hz : med=0.65 p90=1.12 fail>5°=0.0%
+  opt_r12_w110  24bit rumble=NonedB hpf=  0Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  24bit rumble=NonedB hpf=100Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  24bit rumble=NonedB hpf=500Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  24bit rumble=20  dB hpf=  0Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  24bit rumble=20  dB hpf=100Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  24bit rumble=20  dB hpf=500Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  24bit rumble=35  dB hpf=  0Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  24bit rumble=35  dB hpf=100Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  24bit rumble=35  dB hpf=500Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  24bit rumble=50  dB hpf=  0Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  24bit rumble=50  dB hpf=100Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  24bit rumble=50  dB hpf=500Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  16bit rumble=NonedB hpf=  0Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  16bit rumble=NonedB hpf=100Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  16bit rumble=NonedB hpf=500Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  16bit rumble=20  dB hpf=  0Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  16bit rumble=20  dB hpf=100Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  16bit rumble=20  dB hpf=500Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  16bit rumble=35  dB hpf=  0Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  16bit rumble=35  dB hpf=100Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  16bit rumble=35  dB hpf=500Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  16bit rumble=50  dB hpf=  0Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  16bit rumble=50  dB hpf=100Hz : med=0.55 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  16bit rumble=50  dB hpf=500Hz : med=0.55 p90=0.91 fail>5°=0.0%
+
+=== 1(c) Örnekleme Hızı ve Kare Uzunluğu ===
+  pent10        fs=16000 [2000.0, 7500.0] frame= 50ms (20.0Hz) nfft=512 B= 2 SNR=20dB : med=0.62 p90=1.04 spot=14.9° psl=-10.0dB
+  pent10        fs=16000 [2000.0, 7500.0] frame= 50ms (20.0Hz) nfft=512 B= 2 SNR= 0dB : med=0.89 p90=1.74 spot=15.0° psl=-8.7dB
+  pent10        fs=16000 [2000.0, 7500.0] frame=100ms (10.0Hz) nfft=512 B= 5 SNR=20dB : med=0.95 p90=1.62 spot=14.9° psl=-9.7dB
+  pent10        fs=16000 [2000.0, 7500.0] frame=100ms (10.0Hz) nfft=512 B= 5 SNR= 0dB : med=1.16 p90=1.83 spot=14.9° psl=-8.8dB
+  pent10        fs=16000 [2000.0, 7500.0] frame=200ms ( 5.0Hz) nfft=512 B=11 SNR=20dB : med=1.00 p90=1.73 spot=14.8° psl=-9.6dB
+  pent10        fs=16000 [2000.0, 7500.0] frame=200ms ( 5.0Hz) nfft=512 B=11 SNR= 0dB : med=1.10 p90=1.77 spot=14.8° psl=-9.2dB
+  pent10        fs=16000 [3000.0, 7500.0] frame= 50ms (20.0Hz) nfft=256 B= 5 SNR=20dB : med=0.92 p90=1.48 spot=13.7° psl=-7.4dB
+  pent10        fs=16000 [3000.0, 7500.0] frame= 50ms (20.0Hz) nfft=256 B= 5 SNR= 0dB : med=1.11 p90=1.67 spot=13.7° psl=-6.8dB
+  pent10        fs=16000 [3000.0, 7500.0] frame=100ms (10.0Hz) nfft=256 B=11 SNR=20dB : med=1.09 p90=1.77 spot=13.7° psl=-7.3dB
+  pent10        fs=16000 [3000.0, 7500.0] frame=100ms (10.0Hz) nfft=256 B=11 SNR= 0dB : med=1.22 p90=2.06 spot=13.7° psl=-6.4dB
+  pent10        fs=16000 [3000.0, 7500.0] frame=200ms ( 5.0Hz) nfft=256 B=24 SNR=20dB : med=1.22 p90=1.86 spot=13.5° psl=-7.4dB
+  pent10        fs=16000 [3000.0, 7500.0] frame=200ms ( 5.0Hz) nfft=256 B=24 SNR= 0dB : med=1.23 p90=1.79 spot=13.6° psl=-7.0dB
+  pent10        fs=32000 [3000.0, 10000.0] frame= 50ms (20.0Hz) nfft=512 B= 5 SNR=20dB : med=0.58 p90=0.93 spot=10.9° psl=-8.3dB
+  pent10        fs=32000 [3000.0, 10000.0] frame= 50ms (20.0Hz) nfft=512 B= 5 SNR= 0dB : med=0.67 p90=1.11 spot=10.9° psl=-7.5dB
+  pent10        fs=32000 [3000.0, 10000.0] frame=100ms (10.0Hz) nfft=512 B=11 SNR=20dB : med=0.54 p90=1.10 spot=11.2° psl=-7.8dB
+  pent10        fs=32000 [3000.0, 10000.0] frame=100ms (10.0Hz) nfft=512 B=11 SNR= 0dB : med=0.60 p90=1.14 spot=11.2° psl=-7.5dB
+  pent10        fs=32000 [3000.0, 10000.0] frame=200ms ( 5.0Hz) nfft=512 B=24 SNR=20dB : med=0.71 p90=1.08 spot=11.2° psl=-7.8dB
+  pent10        fs=32000 [3000.0, 10000.0] frame=200ms ( 5.0Hz) nfft=512 B=24 SNR= 0dB : med=0.74 p90=1.25 spot=11.2° psl=-7.7dB
+  pent10        fs=48000 [3000.0, 10000.0] frame= 50ms (20.0Hz) nfft=512 B= 8 SNR=20dB : med=0.61 p90=1.10 spot=10.9° psl=-8.0dB
+  pent10        fs=48000 [3000.0, 10000.0] frame= 50ms (20.0Hz) nfft=512 B= 8 SNR= 0dB : med=0.66 p90=1.13 spot=10.9° psl=-7.7dB
+  pent10        fs=48000 [3000.0, 10000.0] frame=100ms (10.0Hz) nfft=512 B=17 SNR=20dB : med=0.65 p90=1.22 spot=11.1° psl=-7.8dB
+  pent10        fs=48000 [3000.0, 10000.0] frame=100ms (10.0Hz) nfft=512 B=17 SNR= 0dB : med=0.68 p90=1.18 spot=11.0° psl=-7.6dB
+  pent10        fs=48000 [3000.0, 10000.0] frame=200ms ( 5.0Hz) nfft=512 B=36 SNR=20dB : med=0.64 p90=1.14 spot=11.2° psl=-7.7dB
+  pent10        fs=48000 [3000.0, 10000.0] frame=200ms ( 5.0Hz) nfft=512 B=36 SNR= 0dB : med=0.71 p90=1.13 spot=11.2° psl=-7.5dB
+  opt_r12_w110  fs=16000 [2000.0, 7500.0] frame= 50ms (20.0Hz) nfft=512 B= 2 SNR=20dB : med=0.65 p90=1.17 spot=12.8° psl=-9.6dB
+  opt_r12_w110  fs=16000 [2000.0, 7500.0] frame= 50ms (20.0Hz) nfft=512 B= 2 SNR= 0dB : med=0.84 p90=1.62 spot=12.8° psl=-7.8dB
+  opt_r12_w110  fs=16000 [2000.0, 7500.0] frame=100ms (10.0Hz) nfft=512 B= 5 SNR=20dB : med=0.75 p90=1.35 spot=12.9° psl=-9.7dB
+  opt_r12_w110  fs=16000 [2000.0, 7500.0] frame=100ms (10.0Hz) nfft=512 B= 5 SNR= 0dB : med=0.71 p90=1.65 spot=13.0° psl=-8.6dB
+  opt_r12_w110  fs=16000 [2000.0, 7500.0] frame=200ms ( 5.0Hz) nfft=512 B=11 SNR=20dB : med=0.74 p90=1.45 spot=12.8° psl=-9.3dB
+  opt_r12_w110  fs=16000 [2000.0, 7500.0] frame=200ms ( 5.0Hz) nfft=512 B=11 SNR= 0dB : med=0.86 p90=1.66 spot=13.0° psl=-8.6dB
+  opt_r12_w110  fs=16000 [3000.0, 7500.0] frame= 50ms (20.0Hz) nfft=256 B= 5 SNR=20dB : med=0.69 p90=1.27 spot=11.7° psl=-8.1dB
+  opt_r12_w110  fs=16000 [3000.0, 7500.0] frame= 50ms (20.0Hz) nfft=256 B= 5 SNR= 0dB : med=0.79 p90=1.45 spot=11.6° psl=-7.1dB
+  opt_r12_w110  fs=16000 [3000.0, 7500.0] frame=100ms (10.0Hz) nfft=256 B=11 SNR=20dB : med=0.75 p90=1.27 spot=11.6° psl=-7.8dB
+  opt_r12_w110  fs=16000 [3000.0, 7500.0] frame=100ms (10.0Hz) nfft=256 B=11 SNR= 0dB : med=0.66 p90=1.51 spot=11.7° psl=-7.4dB
+  opt_r12_w110  fs=16000 [3000.0, 7500.0] frame=200ms ( 5.0Hz) nfft=256 B=24 SNR=20dB : med=0.77 p90=1.32 spot=11.5° psl=-8.0dB
+  opt_r12_w110  fs=16000 [3000.0, 7500.0] frame=200ms ( 5.0Hz) nfft=256 B=24 SNR= 0dB : med=0.86 p90=1.72 spot=11.6° psl=-7.4dB
+  opt_r12_w110  fs=32000 [3000.0, 10000.0] frame= 50ms (20.0Hz) nfft=512 B= 5 SNR=20dB : med=0.60 p90=0.91 spot=9.1° psl=-8.1dB
+  opt_r12_w110  fs=32000 [3000.0, 10000.0] frame= 50ms (20.0Hz) nfft=512 B= 5 SNR= 0dB : med=0.59 p90=1.01 spot=9.3° psl=-7.4dB
+  opt_r12_w110  fs=32000 [3000.0, 10000.0] frame=100ms (10.0Hz) nfft=512 B=11 SNR=20dB : med=0.59 p90=0.90 spot=9.4° psl=-7.8dB
+  opt_r12_w110  fs=32000 [3000.0, 10000.0] frame=100ms (10.0Hz) nfft=512 B=11 SNR= 0dB : med=0.59 p90=0.95 spot=9.4° psl=-7.1dB
+  opt_r12_w110  fs=32000 [3000.0, 10000.0] frame=200ms ( 5.0Hz) nfft=512 B=24 SNR=20dB : med=0.61 p90=0.92 spot=9.1° psl=-7.7dB
+  opt_r12_w110  fs=32000 [3000.0, 10000.0] frame=200ms ( 5.0Hz) nfft=512 B=24 SNR= 0dB : med=0.66 p90=1.06 spot=9.2° psl=-7.3dB
+  opt_r12_w110  fs=48000 [3000.0, 10000.0] frame= 50ms (20.0Hz) nfft=512 B= 8 SNR=20dB : med=0.57 p90=1.01 spot=9.1° psl=-8.3dB
+  opt_r12_w110  fs=48000 [3000.0, 10000.0] frame= 50ms (20.0Hz) nfft=512 B= 8 SNR= 0dB : med=0.63 p90=0.99 spot=9.1° psl=-7.8dB
+  opt_r12_w110  fs=48000 [3000.0, 10000.0] frame=100ms (10.0Hz) nfft=512 B=17 SNR=20dB : med=0.55 p90=0.91 spot=9.3° psl=-7.9dB
+  opt_r12_w110  fs=48000 [3000.0, 10000.0] frame=100ms (10.0Hz) nfft=512 B=17 SNR= 0dB : med=0.58 p90=0.88 spot=9.3° psl=-7.7dB
+  opt_r12_w110  fs=48000 [3000.0, 10000.0] frame=200ms ( 5.0Hz) nfft=512 B=36 SNR=20dB : med=0.56 p90=1.02 spot=9.3° psl=-7.7dB
+  opt_r12_w110  fs=48000 [3000.0, 10000.0] frame=200ms ( 5.0Hz) nfft=512 B=36 SNR= 0dB : med=0.55 p90=1.08 spot=9.4° psl=-7.5dB

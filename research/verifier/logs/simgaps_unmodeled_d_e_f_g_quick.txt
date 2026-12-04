@@ -1,0 +1,209 @@
+exp_unmodeled_d_e_f_g (quick=True, elapsed=51.68s)
+
+=== 1(d) Hareket Eden Kaynak ===
+  pent10        frame= 50ms w=  0°/s (0.00m/s, tarama= 0.0°): orta_hata=0.01/0.02° son_hata=0.01° hW=8.9°
+  pent10        frame= 50ms w= 30°/s (1.05m/s, tarama= 1.5°): orta_hata=0.03/0.04° son_hata=0.77° hW=10.2°
+  pent10        frame= 50ms w= 90°/s (3.14m/s, tarama= 4.5°): orta_hata=0.06/0.13° son_hata=2.31° hW=10.2°
+  pent10        frame= 50ms w=180°/s (6.28m/s, tarama= 9.0°): orta_hata=0.21/0.35° son_hata=4.71° hW=10.2°
+  pent10        frame=100ms w=  0°/s (0.00m/s, tarama= 0.0°): orta_hata=0.01/0.02° son_hata=0.01° hW=10.2°
+  pent10        frame=100ms w= 30°/s (1.05m/s, tarama= 3.0°): orta_hata=0.06/0.12° son_hata=1.56° hW=10.2°
+  pent10        frame=100ms w= 90°/s (3.14m/s, tarama= 9.0°): orta_hata=0.18/0.26° son_hata=4.68° hW=10.2°
+  pent10        frame=100ms w=180°/s (6.28m/s, tarama=18.0°): orta_hata=0.48/0.73° son_hata=9.30° hW=12.8°
+  opt_r12_w110  frame= 50ms w=  0°/s (0.00m/s, tarama= 0.0°): orta_hata=0.43/0.51° son_hata=0.43° hW=8.9°
+  opt_r12_w110  frame= 50ms w= 30°/s (1.05m/s, tarama= 1.5°): orta_hata=0.46/0.69° son_hata=0.66° hW=7.7°
+  opt_r12_w110  frame= 50ms w= 90°/s (3.14m/s, tarama= 4.5°): orta_hata=0.53/0.62° son_hata=2.61° hW=8.9°
+  opt_r12_w110  frame= 50ms w=180°/s (6.28m/s, tarama= 9.0°): orta_hata=0.50/0.72° son_hata=4.87° hW=8.9°
+  opt_r12_w110  frame=100ms w=  0°/s (0.00m/s, tarama= 0.0°): orta_hata=0.43/0.55° son_hata=0.43° hW=8.9°
+  opt_r12_w110  frame=100ms w= 30°/s (1.05m/s, tarama= 3.0°): orta_hata=0.46/0.60° son_hata=1.31° hW=8.9°
+  opt_r12_w110  frame=100ms w= 90°/s (3.14m/s, tarama= 9.0°): orta_hata=0.50/0.71° son_hata=4.42° hW=8.9°
+  opt_r12_w110  frame=100ms w=180°/s (6.28m/s, tarama=18.0°): orta_hata=0.88/1.30° son_hata=9.60° hW=12.8°
+
+=== 1(e) Yankı Süresi RT60 Taraması ===
+  pent10        std_6x5x3    RT60=0.2s phat: med=0.36 [0.227, 0.6968] p90=0.73 fail>5°=0.0% spot=10.5° psl=-8.9dB
+  pent10        std_6x5x3    RT60=0.2s none: med=0.42 [0.1903, 0.7413] p90=0.90 fail>5°=0.0% spot=10.7° psl=-8.8dB
+  pent10        std_6x5x3    RT60=0.4s phat: med=0.62 [0.4889, 0.8767] p90=0.94 fail>5°=0.0% spot=11.0° psl=-8.2dB
+  pent10        std_6x5x3    RT60=0.4s none: med=0.70 [0.5278, 0.9763] p90=1.20 fail>5°=0.0% spot=10.9° psl=-7.7dB
+  pent10        std_6x5x3    RT60=0.6s phat: med=1.20 [0.5523, 1.7332] p90=1.81 fail>5°=0.0% spot=11.6° psl=-7.2dB
+  pent10        std_6x5x3    RT60=0.6s none: med=1.57 [0.5822, 1.932] p90=1.98 fail>5°=0.0% spot=11.7° psl=-7.4dB
+  pent10        std_6x5x3    RT60=0.8s phat: med=0.69 [0.5748, 0.8605] p90=1.03 fail>5°=0.0% spot=10.8° psl=-6.5dB
+  pent10        std_6x5x3    RT60=0.8s none: med=0.81 [0.6967, 0.9966] p90=1.16 fail>5°=0.0% spot=11.2° psl=-6.8dB
+  pent10        std_6x5x3    RT60=1.0s phat: med=0.45 [0.2558, 0.9799] p90=1.27 fail>5°=0.0% spot=11.5° psl=-6.5dB
+  pent10        std_6x5x3    RT60=1.0s none: med=0.52 [0.379, 0.9295] p90=1.30 fail>5°=0.0% spot=11.8° psl=-6.1dB
+  pent10        hall_12x10x5 RT60=0.6s phat: med=0.17 [0.0899, 0.2322] p90=0.29 fail>5°=0.0% spot=10.6° psl=-8.7dB
+  pent10        hall_12x10x5 RT60=0.6s none: med=0.18 [0.1128, 0.2426] p90=0.32 fail>5°=0.0% spot=10.7° psl=-8.5dB
+  pent10        hall_12x10x5 RT60=1.0s phat: med=0.20 [0.0836, 0.2543] p90=0.34 fail>5°=0.0% spot=11.1° psl=-8.4dB
+  pent10        hall_12x10x5 RT60=1.0s none: med=0.17 [0.1003, 0.2898] p90=0.33 fail>5°=0.0% spot=11.2° psl=-8.3dB
+  opt_r12_w110  std_6x5x3    RT60=0.2s phat: med=0.42 [0.2582, 0.5582] p90=0.64 fail>5°=0.0% spot=9.1° psl=-9.2dB
+  opt_r12_w110  std_6x5x3    RT60=0.2s none: med=0.44 [0.2511, 0.571] p90=0.71 fail>5°=0.0% spot=9.1° psl=-9.2dB
+  opt_r12_w110  std_6x5x3    RT60=0.4s phat: med=0.57 [0.3566, 0.8389] p90=1.04 fail>5°=0.0% spot=9.1° psl=-7.4dB
+  opt_r12_w110  std_6x5x3    RT60=0.4s none: med=0.61 [0.376, 0.9955] p90=1.07 fail>5°=0.0% spot=9.3° psl=-7.0dB
+  opt_r12_w110  std_6x5x3    RT60=0.6s phat: med=0.68 [0.3952, 0.8769] p90=1.02 fail>5°=0.0% spot=9.3° psl=-7.0dB
+  opt_r12_w110  std_6x5x3    RT60=0.6s none: med=0.63 [0.3937, 0.9172] p90=1.00 fail>5°=0.0% spot=9.3° psl=-6.5dB
+  opt_r12_w110  std_6x5x3    RT60=0.8s phat: med=0.54 [0.3657, 1.1349] p90=1.24 fail>5°=0.0% spot=9.0° psl=-7.2dB
+  opt_r12_w110  std_6x5x3    RT60=0.8s none: med=0.62 [0.3059, 1.0126] p90=1.23 fail>5°=0.0% spot=9.1° psl=-6.7dB
+  opt_r12_w110  std_6x5x3    RT60=1.0s phat: med=0.44 [0.3334, 0.7196] p90=0.96 fail>5°=0.0% spot=9.5° psl=-6.6dB
+  opt_r12_w110  std_6x5x3    RT60=1.0s none: med=0.44 [0.3152, 0.655] p90=0.87 fail>5°=0.0% spot=9.8° psl=-6.6dB
+  opt_r12_w110  hall_12x10x5 RT60=0.6s phat: med=0.51 [0.4124, 0.6237] p90=0.73 fail>5°=0.0% spot=9.3° psl=-9.1dB
+  opt_r12_w110  hall_12x10x5 RT60=0.6s none: med=0.53 [0.2309, 0.6596] p90=0.73 fail>5°=0.0% spot=9.1° psl=-8.9dB
+  opt_r12_w110  hall_12x10x5 RT60=1.0s phat: med=0.44 [0.3081, 0.5326] p90=0.68 fail>5°=0.0% spot=9.3° psl=-9.0dB
+  opt_r12_w110  hall_12x10x5 RT60=1.0s none: med=0.46 [0.3154, 0.5323] p90=0.65 fail>5°=0.0% spot=9.4° psl=-8.7dB
+
+=== 1(f) Kamera–Dizi Paralaksı (Analitik) ===
+  up_3cm   d=0.5m: açı=3.43° FOV=7.2% px=34.8 (2m kalib. sonrası=2.57°)
+  up_3cm   d=1.0m: açı=1.72° FOV=3.6% px=17.4 (2m kalib. sonrası=0.86°)
+  up_3cm   d=2.0m: açı=0.86° FOV=1.8% px=8.7 (2m kalib. sonrası=0.00°)
+  up_3cm   d=3.0m: açı=0.57° FOV=1.2% px=5.8 (2m kalib. sonrası=0.29°)
+  up_3cm   d=5.0m: açı=0.34° FOV=0.7% px=3.5 (2m kalib. sonrası=0.52°)
+  up_5cm   d=0.5m: açı=5.71° FOV=12.1% px=57.9 (2m kalib. sonrası=4.28°)
+  up_5cm   d=1.0m: açı=2.86° FOV=6.0% px=29.0 (2m kalib. sonrası=1.43°)
+  up_5cm   d=2.0m: açı=1.43° FOV=3.0% px=14.5 (2m kalib. sonrası=0.00°)
+  up_5cm   d=3.0m: açı=0.95° FOV=2.0% px=9.7 (2m kalib. sonrası=0.48°)
+  up_5cm   d=5.0m: açı=0.57° FOV=1.2% px=5.8 (2m kalib. sonrası=0.86°)
+  side_3cm d=0.5m: açı=3.43° FOV=5.2% px=33.3 (2m kalib. sonrası=2.57°)
+  side_3cm d=1.0m: açı=1.72° FOV=2.6% px=16.6 (2m kalib. sonrası=0.86°)
+  side_3cm d=2.0m: açı=0.86° FOV=1.3% px=8.3 (2m kalib. sonrası=0.00°)
+  side_3cm d=3.0m: açı=0.57° FOV=0.9% px=5.5 (2m kalib. sonrası=0.29°)
+  side_3cm d=5.0m: açı=0.34° FOV=0.5% px=3.3 (2m kalib. sonrası=0.52°)
+  side_5cm d=0.5m: açı=5.71° FOV=8.7% px=55.4 (2m kalib. sonrası=4.28°)
+  side_5cm d=1.0m: açı=2.86° FOV=4.3% px=27.7 (2m kalib. sonrası=1.43°)
+  side_5cm d=2.0m: açı=1.43° FOV=2.2% px=13.9 (2m kalib. sonrası=0.00°)
+  side_5cm d=3.0m: açı=0.95° FOV=1.4% px=9.2 (2m kalib. sonrası=0.48°)
+  side_5cm d=5.0m: açı=0.57° FOV=0.9% px=5.5 (2m kalib. sonrası=0.86°)
+
+=== 1(f) Kamera–Dizi Paralaksı (Simülasyon) ===
+  pent10        up_3cm   d=0.5m: on_axis_ff=3.44° on_axis_foc=3.44° fov_med=3.49° (kal2m=2.63°) px=36.2
+  pent10        up_3cm   d=1.0m: on_axis_ff=1.72° on_axis_foc=1.72° fov_med=1.71° (kal2m=0.85°) px=17.8
+  pent10        up_3cm   d=2.0m: on_axis_ff=0.85° on_axis_foc=0.85° fov_med=0.86° (kal2m=0.03°) px=8.9
+  pent10        up_3cm   d=3.0m: on_axis_ff=0.57° on_axis_foc=0.57° fov_med=0.58° (kal2m=0.27°) px=6.2
+  pent10        up_3cm   d=5.0m: on_axis_ff=0.34° on_axis_foc=0.34° fov_med=0.34° (kal2m=0.50°) px=3.7
+  pent10        up_5cm   d=0.5m: on_axis_ff=5.71° on_axis_foc=5.71° fov_med=5.72° (kal2m=4.30°) px=60.5
+  pent10        up_5cm   d=1.0m: on_axis_ff=2.86° on_axis_foc=2.86° fov_med=2.81° (kal2m=1.42°) px=29.8
+  pent10        up_5cm   d=2.0m: on_axis_ff=1.43° on_axis_foc=1.43° fov_med=1.41° (kal2m=0.02°) px=15.0
+  pent10        up_5cm   d=3.0m: on_axis_ff=0.96° on_axis_foc=0.96° fov_med=0.95° (kal2m=0.47°) px=9.9
+  pent10        up_5cm   d=5.0m: on_axis_ff=0.57° on_axis_foc=0.57° fov_med=0.58° (kal2m=0.84°) px=6.0
+  pent10        side_5cm d=0.5m: on_axis_ff=5.72° on_axis_foc=5.72° fov_med=5.63° (kal2m=4.23°) px=56.2
+  pent10        side_5cm d=1.0m: on_axis_ff=2.86° on_axis_foc=2.86° fov_med=2.79° (kal2m=1.40°) px=29.0
+  pent10        side_5cm d=2.0m: on_axis_ff=1.43° on_axis_foc=1.43° fov_med=1.41° (kal2m=0.02°) px=14.2
+  pent10        side_5cm d=3.0m: on_axis_ff=0.95° on_axis_foc=0.95° fov_med=0.94° (kal2m=0.46°) px=9.6
+  pent10        side_5cm d=5.0m: on_axis_ff=0.57° on_axis_foc=0.57° fov_med=0.57° (kal2m=0.85°) px=5.6
+  opt_r12_w110  up_3cm   d=0.5m: on_axis_ff=2.89° on_axis_foc=3.26° fov_med=2.69° (kal2m=1.97°) px=28.3
+  opt_r12_w110  up_3cm   d=1.0m: on_axis_ff=1.41° on_axis_foc=1.91° fov_med=1.39° (kal2m=0.79°) px=14.4
+  opt_r12_w110  up_3cm   d=2.0m: on_axis_ff=0.70° on_axis_foc=0.70° fov_med=0.66° (kal2m=0.51°) px=7.1
+  opt_r12_w110  up_3cm   d=3.0m: on_axis_ff=0.48° on_axis_foc=0.44° fov_med=0.47° (kal2m=0.52°) px=4.9
+  opt_r12_w110  up_3cm   d=5.0m: on_axis_ff=0.33° on_axis_foc=0.25° fov_med=0.34° (kal2m=0.62°) px=3.5
+  opt_r12_w110  up_5cm   d=0.5m: on_axis_ff=5.01° on_axis_foc=5.89° fov_med=4.85° (kal2m=3.60°) px=51.4
+  opt_r12_w110  up_5cm   d=1.0m: on_axis_ff=2.45° on_axis_foc=3.05° fov_med=2.39° (kal2m=1.19°) px=24.8
+  opt_r12_w110  up_5cm   d=2.0m: on_axis_ff=1.17° on_axis_foc=1.26° fov_med=1.16° (kal2m=0.52°) px=12.2
+  opt_r12_w110  up_5cm   d=3.0m: on_axis_ff=0.76° on_axis_foc=0.80° fov_med=0.79° (kal2m=0.71°) px=8.7
+  opt_r12_w110  up_5cm   d=5.0m: on_axis_ff=0.45° on_axis_foc=0.78° fov_med=0.54° (kal2m=0.91°) px=5.9
+  opt_r12_w110  side_5cm d=0.5m: on_axis_ff=7.15° on_axis_foc=5.52° fov_med=7.21° (kal2m=5.83°) px=71.8
+  opt_r12_w110  side_5cm d=1.0m: on_axis_ff=3.70° on_axis_foc=3.06° fov_med=3.63° (kal2m=2.24°) px=37.2
+  opt_r12_w110  side_5cm d=2.0m: on_axis_ff=1.97° on_axis_foc=1.25° fov_med=1.76° (kal2m=0.47°) px=18.5
+  opt_r12_w110  side_5cm d=3.0m: on_axis_ff=1.39° on_axis_foc=0.78° fov_med=1.25° (kal2m=0.26°) px=12.8
+  opt_r12_w110  side_5cm d=5.0m: on_axis_ff=0.93° on_axis_foc=0.42° fov_med=0.66° (kal2m=0.74°) px=7.1
+
+=== 1(g) Yayılı ve Renkli Gürültü ===
+  pent10        white_sensor  inband_3_10k tgt= 20dB (ib= 20.0 bb= 14.7) phat: med=0.66 p90=1.16 fail>5°=0.0%
+  pent10        white_sensor  inband_3_10k tgt= 20dB (ib= 20.0 bb= 14.7) none: med=0.69 p90=1.18 fail>5°=0.0%
+  pent10        white_sensor  inband_3_10k tgt=  0dB (ib=  0.0 bb= -5.3) phat: med=0.63 p90=1.43 fail>5°=0.0%
+  pent10        white_sensor  inband_3_10k tgt=  0dB (ib=  0.0 bb= -5.3) none: med=0.75 p90=1.57 fail>5°=0.0%
+  pent10        white_sensor  inband_3_10k tgt= -5dB (ib= -5.0 bb=-10.3) phat: med=0.91 p90=2.29 fail>5°=0.0%
+  pent10        white_sensor  inband_3_10k tgt= -5dB (ib= -5.0 bb=-10.3) none: med=0.99 p90=1.73 fail>5°=0.0%
+  pent10        white_sensor  inband_3_10k tgt=-10dB (ib=-10.0 bb=-15.3) phat: med=3.76 p90=30.08 fail>5°=40.0%
+  pent10        white_sensor  inband_3_10k tgt=-10dB (ib=-10.0 bb=-15.3) none: med=3.11 p90=23.84 fail>5°=30.0%
+  pent10        diffuse_white inband_3_10k tgt= 20dB (ib= 20.0 bb= 14.6) phat: med=0.49 p90=0.90 fail>5°=0.0%
+  pent10        diffuse_white inband_3_10k tgt= 20dB (ib= 20.0 bb= 14.6) none: med=0.48 p90=0.99 fail>5°=0.0%
+  pent10        diffuse_white inband_3_10k tgt=  0dB (ib=  0.0 bb= -5.4) phat: med=0.57 p90=1.29 fail>5°=0.0%
+  pent10        diffuse_white inband_3_10k tgt=  0dB (ib=  0.0 bb= -5.4) none: med=0.60 p90=1.30 fail>5°=0.0%
+  pent10        diffuse_white inband_3_10k tgt= -5dB (ib= -5.0 bb=-10.4) phat: med=1.25 p90=2.17 fail>5°=0.0%
+  pent10        diffuse_white inband_3_10k tgt= -5dB (ib= -5.0 bb=-10.4) none: med=1.47 p90=2.09 fail>5°=0.0%
+  pent10        diffuse_white inband_3_10k tgt=-10dB (ib=-10.0 bb=-15.4) phat: med=12.72 p90=23.73 fail>5°=80.0%
+  pent10        diffuse_white inband_3_10k tgt=-10dB (ib=-10.0 bb=-15.4) none: med=16.96 p90=25.63 fail>5°=80.0%
+  pent10        uncorr_pink   inband_3_10k tgt= 20dB (ib= 20.0 bb= 11.9) phat: med=0.77 p90=1.22 fail>5°=0.0%
+  pent10        uncorr_pink   inband_3_10k tgt= 20dB (ib= 20.0 bb= 11.9) none: med=0.86 p90=1.49 fail>5°=0.0%
+  pent10        uncorr_pink   inband_3_10k tgt=  0dB (ib=  0.0 bb= -8.1) phat: med=0.96 p90=1.40 fail>5°=0.0%
+  pent10        uncorr_pink   inband_3_10k tgt=  0dB (ib=  0.0 bb= -8.1) none: med=0.96 p90=1.89 fail>5°=0.0%
+  pent10        uncorr_pink   inband_3_10k tgt= -5dB (ib= -5.0 bb=-13.1) phat: med=0.99 p90=1.94 fail>5°=0.0%
+  pent10        uncorr_pink   inband_3_10k tgt= -5dB (ib= -5.0 bb=-13.1) none: med=1.01 p90=2.58 fail>5°=0.0%
+  pent10        uncorr_pink   inband_3_10k tgt=-10dB (ib=-10.0 bb=-18.1) phat: med=1.18 p90=4.05 fail>5°=10.0%
+  pent10        uncorr_pink   inband_3_10k tgt=-10dB (ib=-10.0 bb=-18.1) none: med=1.42 p90=9.29 fail>5°=30.0%
+  pent10        diffuse_pink  inband_3_10k tgt= 20dB (ib= 20.0 bb= 11.8) phat: med=0.81 p90=1.32 fail>5°=0.0%
+  pent10        diffuse_pink  inband_3_10k tgt= 20dB (ib= 20.0 bb= 11.8) none: med=0.94 p90=1.33 fail>5°=0.0%
+  pent10        diffuse_pink  inband_3_10k tgt=  0dB (ib=  0.0 bb= -8.2) phat: med=1.08 p90=1.45 fail>5°=0.0%
+  pent10        diffuse_pink  inband_3_10k tgt=  0dB (ib=  0.0 bb= -8.2) none: med=0.98 p90=1.50 fail>5°=0.0%
+  pent10        diffuse_pink  inband_3_10k tgt= -5dB (ib= -5.0 bb=-13.2) phat: med=1.21 p90=1.99 fail>5°=0.0%
+  pent10        diffuse_pink  inband_3_10k tgt= -5dB (ib= -5.0 bb=-13.2) none: med=1.12 p90=1.97 fail>5°=0.0%
+  pent10        diffuse_pink  inband_3_10k tgt=-10dB (ib=-10.0 bb=-18.2) phat: med=3.44 p90=25.51 fail>5°=40.0%
+  pent10        diffuse_pink  inband_3_10k tgt=-10dB (ib=-10.0 bb=-18.2) none: med=3.30 p90=20.28 fail>5°=40.0%
+  pent10        diffuse_fan   inband_3_10k tgt= 20dB (ib= 20.0 bb=-12.3) phat: med=0.71 p90=1.00 fail>5°=0.0%
+  pent10        diffuse_fan   inband_3_10k tgt= 20dB (ib= 20.0 bb=-12.3) none: med=0.87 p90=1.22 fail>5°=0.0%
+  pent10        diffuse_fan   inband_3_10k tgt=  0dB (ib=  0.0 bb=-32.3) phat: med=0.61 p90=1.04 fail>5°=0.0%
+  pent10        diffuse_fan   inband_3_10k tgt=  0dB (ib=  0.0 bb=-32.3) none: med=0.76 p90=1.29 fail>5°=0.0%
+  pent10        diffuse_fan   inband_3_10k tgt= -5dB (ib= -5.0 bb=-37.3) phat: med=0.67 p90=1.38 fail>5°=0.0%
+  pent10        diffuse_fan   inband_3_10k tgt= -5dB (ib= -5.0 bb=-37.3) none: med=0.81 p90=1.55 fail>5°=0.0%
+  pent10        diffuse_fan   inband_3_10k tgt=-10dB (ib=-10.0 bb=-42.3) phat: med=1.16 p90=6.21 fail>5°=10.0%
+  pent10        diffuse_fan   inband_3_10k tgt=-10dB (ib=-10.0 bb=-42.3) none: med=2.14 p90=24.01 fail>5°=40.0%
+  pent10        diffuse_pink  broadband    tgt=  0dB (ib=  8.1 bb=  0.0) phat: med=0.80 p90=1.18 fail>5°=0.0%
+  pent10        diffuse_pink  broadband    tgt=  0dB (ib=  8.1 bb=  0.0) none: med=0.89 p90=1.22 fail>5°=0.0%
+  pent10        diffuse_pink  broadband    tgt=-10dB (ib= -1.9 bb=-10.0) phat: med=0.68 p90=1.60 fail>5°=0.0%
+  pent10        diffuse_pink  broadband    tgt=-10dB (ib= -1.9 bb=-10.0) none: med=0.70 p90=1.41 fail>5°=0.0%
+  pent10        diffuse_pink  broadband    tgt=-20dB (ib=-11.9 bb=-20.0) phat: med=14.56 p90=34.56 fail>5°=70.0%
+  pent10        diffuse_pink  broadband    tgt=-20dB (ib=-11.9 bb=-20.0) none: med=13.18 p90=34.43 fail>5°=70.0%
+  pent10        diffuse_fan   broadband    tgt=  0dB (ib= 31.9 bb=  0.0) phat: med=0.76 p90=1.32 fail>5°=0.0%
+  pent10        diffuse_fan   broadband    tgt=  0dB (ib= 31.9 bb=  0.0) none: med=0.99 p90=1.45 fail>5°=0.0%
+  pent10        diffuse_fan   broadband    tgt=-10dB (ib= 21.9 bb=-10.0) phat: med=0.77 p90=1.33 fail>5°=0.0%
+  pent10        diffuse_fan   broadband    tgt=-10dB (ib= 21.9 bb=-10.0) none: med=1.00 p90=1.46 fail>5°=0.0%
+  pent10        diffuse_fan   broadband    tgt=-20dB (ib= 11.9 bb=-20.0) phat: med=0.82 p90=1.33 fail>5°=0.0%
+  pent10        diffuse_fan   broadband    tgt=-20dB (ib= 11.9 bb=-20.0) none: med=1.02 p90=1.50 fail>5°=0.0%
+  opt_r12_w110  white_sensor  inband_3_10k tgt= 20dB (ib= 20.0 bb= 14.7) phat: med=0.40 p90=0.86 fail>5°=0.0%
+  opt_r12_w110  white_sensor  inband_3_10k tgt= 20dB (ib= 20.0 bb= 14.7) none: med=0.49 p90=0.83 fail>5°=0.0%
+  opt_r12_w110  white_sensor  inband_3_10k tgt=  0dB (ib=  0.0 bb= -5.3) phat: med=0.64 p90=1.27 fail>5°=0.0%
+  opt_r12_w110  white_sensor  inband_3_10k tgt=  0dB (ib=  0.0 bb= -5.3) none: med=0.56 p90=0.97 fail>5°=0.0%
+  opt_r12_w110  white_sensor  inband_3_10k tgt= -5dB (ib= -5.0 bb=-10.3) phat: med=0.81 p90=1.49 fail>5°=0.0%
+  opt_r12_w110  white_sensor  inband_3_10k tgt= -5dB (ib= -5.0 bb=-10.3) none: med=0.87 p90=1.42 fail>5°=0.0%
+  opt_r12_w110  white_sensor  inband_3_10k tgt=-10dB (ib=-10.0 bb=-15.3) phat: med=2.31 p90=38.14 fail>5°=40.0%
+  opt_r12_w110  white_sensor  inband_3_10k tgt=-10dB (ib=-10.0 bb=-15.3) none: med=2.47 p90=6.06 fail>5°=10.0%
+  opt_r12_w110  diffuse_white inband_3_10k tgt= 20dB (ib= 20.0 bb= 14.7) phat: med=0.62 p90=0.93 fail>5°=0.0%
+  opt_r12_w110  diffuse_white inband_3_10k tgt= 20dB (ib= 20.0 bb= 14.7) none: med=0.53 p90=0.90 fail>5°=0.0%
+  opt_r12_w110  diffuse_white inband_3_10k tgt=  0dB (ib=  0.0 bb= -5.3) phat: med=0.74 p90=0.94 fail>5°=0.0%
+  opt_r12_w110  diffuse_white inband_3_10k tgt=  0dB (ib=  0.0 bb= -5.3) none: med=0.70 p90=0.92 fail>5°=0.0%
+  opt_r12_w110  diffuse_white inband_3_10k tgt= -5dB (ib= -5.0 bb=-10.3) phat: med=0.74 p90=1.16 fail>5°=0.0%
+  opt_r12_w110  diffuse_white inband_3_10k tgt= -5dB (ib= -5.0 bb=-10.3) none: med=0.61 p90=1.29 fail>5°=0.0%
+  opt_r12_w110  diffuse_white inband_3_10k tgt=-10dB (ib=-10.0 bb=-15.3) phat: med=1.92 p90=39.39 fail>5°=40.0%
+  opt_r12_w110  diffuse_white inband_3_10k tgt=-10dB (ib=-10.0 bb=-15.3) none: med=1.29 p90=30.89 fail>5°=40.0%
+  opt_r12_w110  uncorr_pink   inband_3_10k tgt= 20dB (ib= 20.0 bb= 11.8) phat: med=0.59 p90=0.88 fail>5°=0.0%
+  opt_r12_w110  uncorr_pink   inband_3_10k tgt= 20dB (ib= 20.0 bb= 11.8) none: med=0.63 p90=1.00 fail>5°=0.0%
+  opt_r12_w110  uncorr_pink   inband_3_10k tgt=  0dB (ib=  0.0 bb= -8.2) phat: med=0.58 p90=0.89 fail>5°=0.0%
+  opt_r12_w110  uncorr_pink   inband_3_10k tgt=  0dB (ib=  0.0 bb= -8.2) none: med=0.65 p90=0.86 fail>5°=0.0%
+  opt_r12_w110  uncorr_pink   inband_3_10k tgt= -5dB (ib= -5.0 bb=-13.2) phat: med=0.53 p90=0.92 fail>5°=0.0%
+  opt_r12_w110  uncorr_pink   inband_3_10k tgt= -5dB (ib= -5.0 bb=-13.2) none: med=0.51 p90=0.89 fail>5°=0.0%
+  opt_r12_w110  uncorr_pink   inband_3_10k tgt=-10dB (ib=-10.0 bb=-18.2) phat: med=1.73 p90=14.43 fail>5°=20.0%
+  opt_r12_w110  uncorr_pink   inband_3_10k tgt=-10dB (ib=-10.0 bb=-18.2) none: med=1.23 p90=18.01 fail>5°=30.0%
+  opt_r12_w110  diffuse_pink  inband_3_10k tgt= 20dB (ib= 20.0 bb= 12.0) phat: med=0.52 p90=1.05 fail>5°=0.0%
+  opt_r12_w110  diffuse_pink  inband_3_10k tgt= 20dB (ib= 20.0 bb= 12.0) none: med=0.48 p90=1.03 fail>5°=0.0%
+  opt_r12_w110  diffuse_pink  inband_3_10k tgt=  0dB (ib=  0.0 bb= -8.0) phat: med=0.55 p90=0.82 fail>5°=0.0%
+  opt_r12_w110  diffuse_pink  inband_3_10k tgt=  0dB (ib=  0.0 bb= -8.0) none: med=0.61 p90=1.09 fail>5°=0.0%
+  opt_r12_w110  diffuse_pink  inband_3_10k tgt= -5dB (ib= -5.0 bb=-13.0) phat: med=0.89 p90=1.35 fail>5°=0.0%
+  opt_r12_w110  diffuse_pink  inband_3_10k tgt= -5dB (ib= -5.0 bb=-13.0) none: med=0.79 p90=1.43 fail>5°=0.0%
+  opt_r12_w110  diffuse_pink  inband_3_10k tgt=-10dB (ib=-10.0 bb=-18.0) phat: med=6.36 p90=31.11 fail>5°=50.0%
+  opt_r12_w110  diffuse_pink  inband_3_10k tgt=-10dB (ib=-10.0 bb=-18.0) none: med=9.12 p90=32.95 fail>5°=50.0%
+  opt_r12_w110  diffuse_fan   inband_3_10k tgt= 20dB (ib= 20.0 bb=-11.8) phat: med=0.58 p90=0.91 fail>5°=0.0%
+  opt_r12_w110  diffuse_fan   inband_3_10k tgt= 20dB (ib= 20.0 bb=-11.8) none: med=0.74 p90=0.96 fail>5°=0.0%
+  opt_r12_w110  diffuse_fan   inband_3_10k tgt=  0dB (ib=  0.0 bb=-31.8) phat: med=0.60 p90=0.93 fail>5°=0.0%
+  opt_r12_w110  diffuse_fan   inband_3_10k tgt=  0dB (ib=  0.0 bb=-31.8) none: med=0.70 p90=1.16 fail>5°=0.0%
+  opt_r12_w110  diffuse_fan   inband_3_10k tgt= -5dB (ib= -5.0 bb=-36.8) phat: med=0.51 p90=1.03 fail>5°=0.0%
+  opt_r12_w110  diffuse_fan   inband_3_10k tgt= -5dB (ib= -5.0 bb=-36.8) none: med=0.67 p90=1.23 fail>5°=0.0%
+  opt_r12_w110  diffuse_fan   inband_3_10k tgt=-10dB (ib=-10.0 bb=-41.8) phat: med=0.84 p90=1.55 fail>5°=0.0%
+  opt_r12_w110  diffuse_fan   inband_3_10k tgt=-10dB (ib=-10.0 bb=-41.8) none: med=1.22 p90=28.74 fail>5°=30.0%
+  opt_r12_w110  diffuse_pink  broadband    tgt=  0dB (ib=  8.2 bb=  0.0) phat: med=0.83 p90=1.13 fail>5°=0.0%
+  opt_r12_w110  diffuse_pink  broadband    tgt=  0dB (ib=  8.2 bb=  0.0) none: med=0.74 p90=1.19 fail>5°=0.0%
+  opt_r12_w110  diffuse_pink  broadband    tgt=-10dB (ib= -1.8 bb=-10.0) phat: med=0.75 p90=1.15 fail>5°=0.0%
+  opt_r12_w110  diffuse_pink  broadband    tgt=-10dB (ib= -1.8 bb=-10.0) none: med=0.74 p90=1.18 fail>5°=0.0%
+  opt_r12_w110  diffuse_pink  broadband    tgt=-20dB (ib=-11.8 bb=-20.0) phat: med=21.14 p90=34.92 fail>5°=70.0%
+  opt_r12_w110  diffuse_pink  broadband    tgt=-20dB (ib=-11.8 bb=-20.0) none: med=21.37 p90=34.97 fail>5°=70.0%
+  opt_r12_w110  diffuse_fan   broadband    tgt=  0dB (ib= 33.1 bb=  0.0) phat: med=0.56 p90=0.85 fail>5°=0.0%
+  opt_r12_w110  diffuse_fan   broadband    tgt=  0dB (ib= 33.1 bb=  0.0) none: med=0.59 p90=0.84 fail>5°=0.0%
+  opt_r12_w110  diffuse_fan   broadband    tgt=-10dB (ib= 23.1 bb=-10.0) phat: med=0.56 p90=0.84 fail>5°=0.0%
+  opt_r12_w110  diffuse_fan   broadband    tgt=-10dB (ib= 23.1 bb=-10.0) none: med=0.59 p90=0.84 fail>5°=0.0%
+  opt_r12_w110  diffuse_fan   broadband    tgt=-20dB (ib= 13.1 bb=-20.0) phat: med=0.56 p90=0.83 fail>5°=0.0%
+  opt_r12_w110  diffuse_fan   broadband    tgt=-20dB (ib= 13.1 bb=-20.0) none: med=0.59 p90=1.17 fail>5°=0.0%

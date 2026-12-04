@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/sierra/Desktop/Codes/Robotistan/dsp/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/sierra/Desktop/Codes/Robotistan/dsp
+collecting ... collected 10 items
+
+layout_search/optimizer/test_optimizer.py::test_symmetry_top_mode_mirror_exact_equivalence PASSED [ 10%]
+layout_search/optimizer/test_optimizer.py::test_symmetry_center_mode_klein4_and_rot90_not_equivalent PASSED [ 20%]
+layout_search/optimizer/test_optimizer.py::test_deduplicate_candidates_keeps_best_score PASSED [ 30%]
+layout_search/optimizer/test_optimizer.py::test_discrete_grid_local_search_monotone_and_valid PASSED [ 40%]
+layout_search/optimizer/test_optimizer.py::test_algorithms_produce_valid_refined_candidates[cmaes] PASSED [ 50%]
+layout_search/optimizer/test_optimizer.py::test_algorithms_produce_valid_refined_candidates[de] PASSED [ 60%]
+layout_search/optimizer/test_optimizer.py::test_algorithms_produce_valid_refined_candidates[sa] PASSED [ 70%]
+layout_search/optimizer/test_optimizer.py::test_multistart_suite_and_json_verification PASSED [ 80%]
+layout_search/optimizer/test_optimizer.py::test_pareto_front_and_theoretical_bounds PASSED [ 90%]
+layout_search/optimizer/test_optimizer.py::test_saved_optimizer_candidates_pass_verify PASSED [100%]
+
+============================= 10 passed in 12.87s ==============================

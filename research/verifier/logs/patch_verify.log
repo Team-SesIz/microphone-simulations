@@ -1,0 +1,18 @@
+=== Patch dosyalari ===
+total 4
+drwxrwxrwx 1 sierra sierra   40 Kas 22 02:39 .
+drwxr-xr-x 1 sierra sierra  108 Kas 22 03:01 ..
+-rw-rw-rw- 1 sierra sierra 2860 Kas 22 02:39 dsp-audit-fixes.diff
+=== git apply --check ===
+CHECK_OK
+=== git apply ===
+APPLY_OK
+=== pytest tests -q ===
+...................                                                      [100%]
+19 passed in 6.18s
+=== Yama hedefli dogrulama testleri ===
+PASS 1: peak(1x1) finite: 0.0 0.0
+PASS 2: peak(zeros) finite: 0.0 0.0
+PASS 3: optimize_layout feasible & evaluate exact match: {'genislik': 14.916, 'yan_lob': -6.934, 'yan_lob_ort': -7.088, 'sizinti': -6.644}
+PASS 4: front_back room_dim=(6,6,3) az=0,el=0 ok, shape= (6, 4800)
+ALL_PATCH_CHECKS_PASSED

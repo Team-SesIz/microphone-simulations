@@ -1,0 +1,420 @@
+{
+  "validation_1_psf": {
+    "legacy_compat": {
+      "genislik": 13.4051,
+      "yan_lob": -10.3046,
+      "yan_lob_ort": -10.8695,
+      "sizinti": -8.39
+    },
+    "legacy_diffs": {
+      "genislik": 0.000135,
+      "yan_lob": 0.000382,
+      "yan_lob_ort": -0.000453,
+      "sizinti": -2.9e-05
+    },
+    "band_3_10_psl_worst_true_db": -6.1198,
+    "psf_batch_layouts_per_sec": 69.0,
+    "references": {
+      "pent10_continuous": {
+        "valid": false,
+        "violations": [
+          "dis_yaricap: 100.004 mm > R_max=100.0 mm"
+        ],
+        "r_max_mm": 100.0,
+        "span_mm": [
+          190.22,
+          180.9
+        ],
+        "min_spacing_mm": 100.0,
+        "camera_center_m": [
+          0.0,
+          0.022
+        ],
+        "band_3_10": {
+          "mainlobe_width_deg": 12.57543828981948,
+          "mainlobe_width_true_deg": 12.57543828981948,
+          "mainlobe_width_legacy_deg": 11.111985479435093,
+          "psl_worst_true_db": -6.029569596500009,
+          "psl_mean_true_db": -6.072847501980077,
+          "psl_worst_legacy_db": -10.026964818197968,
+          "psl_mean_legacy_db": -10.16721685496389,
+          "fov_leak_worst_true_db": -5.403292122806956,
+          "fov_leak_mean_true_db": -5.427640809766824,
+          "fov_leak_worst_legacy_db": -8.361783353975504,
+          "fov_leak_mean_legacy_db": -8.419907110603084
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 9.50480866516467,
+          "mainlobe_width_true_deg": 9.50480866516467,
+          "mainlobe_width_legacy_deg": 8.47467467571526,
+          "psl_worst_true_db": -5.407954604011367,
+          "psl_mean_true_db": -5.582013858298726,
+          "psl_worst_legacy_db": -8.372848764048136,
+          "psl_mean_legacy_db": -8.8647251269182,
+          "fov_leak_worst_true_db": -5.240468887689157,
+          "fov_leak_mean_true_db": -5.263900001998745,
+          "fov_leak_worst_legacy_db": -7.985127725632269,
+          "fov_leak_mean_legacy_db": -8.03845394348775
+        }
+      },
+      "pent10_perfboard": {
+        "valid": true,
+        "violations": [],
+        "r_max_mm": 99.06,
+        "span_mm": [
+          187.96,
+          180.34
+        ],
+        "min_spacing_mm": 98.64,
+        "camera_center_m": [
+          0.0,
+          0.022
+        ],
+        "band_3_10": {
+          "mainlobe_width_deg": 12.70573624666712,
+          "mainlobe_width_true_deg": 12.70573624666712,
+          "mainlobe_width_legacy_deg": 11.252129023165866,
+          "psl_worst_true_db": -6.043322449621137,
+          "psl_mean_true_db": -6.071139268579748,
+          "psl_worst_legacy_db": -10.068527406363348,
+          "psl_mean_legacy_db": -10.154793672794822,
+          "fov_leak_worst_true_db": -5.432479812541931,
+          "fov_leak_mean_true_db": -5.472270199672518,
+          "fov_leak_worst_legacy_db": -8.43132483851863,
+          "fov_leak_mean_legacy_db": -8.527633084672068
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 9.684697483218368,
+          "mainlobe_width_true_deg": 9.684697483218368,
+          "mainlobe_width_legacy_deg": 8.587647181023506,
+          "psl_worst_true_db": -5.626500878927654,
+          "psl_mean_true_db": -5.729274151021291,
+          "psl_worst_legacy_db": -8.911076496195388,
+          "psl_mean_legacy_db": -9.217762901603278,
+          "fov_leak_worst_true_db": -5.286926986049815,
+          "fov_leak_mean_true_db": -5.3010660419932005,
+          "fov_leak_worst_legacy_db": -8.090726029277453,
+          "fov_leak_mean_legacy_db": -8.123241689624264
+        }
+      },
+      "pent10_perfboard_naive_round": {
+        "valid": false,
+        "violations": [
+          "dis_yaricap: 100.097 mm > R_max=100.0 mm"
+        ],
+        "r_max_mm": 100.1,
+        "span_mm": [
+          187.96,
+          180.34
+        ],
+        "min_spacing_mm": 98.8,
+        "camera_center_m": [
+          0.0,
+          0.022
+        ],
+        "band_3_10": {
+          "mainlobe_width_deg": 12.600861314245648,
+          "mainlobe_width_true_deg": 12.600861314245648,
+          "mainlobe_width_legacy_deg": 11.145967945810945,
+          "psl_worst_true_db": -6.031220460001851,
+          "psl_mean_true_db": -6.075324482555288,
+          "psl_worst_legacy_db": -10.03193987590744,
+          "psl_mean_legacy_db": -10.175498766672707,
+          "fov_leak_worst_true_db": -5.347459192460634,
+          "fov_leak_mean_true_db": -5.428167835839005,
+          "fov_leak_worst_legacy_db": -8.230522312309207,
+          "fov_leak_mean_legacy_db": -8.422569791767355
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 9.586594012778527,
+          "mainlobe_width_true_deg": 9.586594012778527,
+          "mainlobe_width_legacy_deg": 8.587647181023506,
+          "psl_worst_true_db": -5.452206168952332,
+          "psl_mean_true_db": -5.602918543594621,
+          "psl_worst_legacy_db": -8.47869370258399,
+          "psl_mean_legacy_db": -8.914276536080488,
+          "fov_leak_worst_true_db": -5.227479055759005,
+          "fov_leak_mean_true_db": -5.263585242018409,
+          "fov_leak_worst_legacy_db": -7.955856834212058,
+          "fov_leak_mean_legacy_db": -8.037950118711443
+        }
+      },
+      "tur1_pareto_continuous": {
+        "valid": false,
+        "violations": [
+          "dis_yaricap: 100.005 mm > R_max=100.0 mm"
+        ],
+        "r_max_mm": 100.0,
+        "span_mm": [
+          186.6,
+          185.36
+        ],
+        "min_spacing_mm": 87.49,
+        "camera_center_m": [
+          -0.012,
+          0.015
+        ],
+        "band_3_10": {
+          "mainlobe_width_deg": 12.59770767746591,
+          "mainlobe_width_true_deg": 12.59770767746591,
+          "mainlobe_width_legacy_deg": 11.137936459055059,
+          "psl_worst_true_db": -6.153686262287044,
+          "psl_mean_true_db": -6.2482895408039205,
+          "psl_worst_legacy_db": -10.412156646593964,
+          "psl_mean_legacy_db": -10.725068530950816,
+          "fov_leak_worst_true_db": -5.502911284108524,
+          "fov_leak_mean_true_db": -5.750958688597241,
+          "fov_leak_worst_legacy_db": -8.601860246941941,
+          "fov_leak_mean_legacy_db": -9.244929854563784
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 9.499999464511422,
+          "mainlobe_width_true_deg": 9.499999464511422,
+          "mainlobe_width_legacy_deg": 8.478333525769504,
+          "psl_worst_true_db": -5.7402068441370915,
+          "psl_mean_true_db": -5.934867051990872,
+          "psl_worst_legacy_db": -9.207905323547836,
+          "psl_mean_legacy_db": -9.785422723915511,
+          "fov_leak_worst_true_db": -5.4753877313928845,
+          "fov_leak_mean_true_db": -5.808737748569608,
+          "fov_leak_worst_legacy_db": -8.534748640157922,
+          "fov_leak_mean_legacy_db": -9.423290846802429
+        }
+      },
+      "tur1_pareto_perfboard": {
+        "valid": true,
+        "violations": [],
+        "r_max_mm": 99.35,
+        "span_mm": [
+          185.42,
+          182.88
+        ],
+        "min_spacing_mm": 86.81,
+        "camera_center_m": [
+          -0.012,
+          0.015
+        ],
+        "band_3_10": {
+          "mainlobe_width_deg": 12.695070246163532,
+          "mainlobe_width_true_deg": 12.695070246163532,
+          "mainlobe_width_legacy_deg": 11.214972287074,
+          "psl_worst_true_db": -6.1709161927668035,
+          "psl_mean_true_db": -6.203190727312559,
+          "psl_worst_legacy_db": -10.467519158015108,
+          "psl_mean_legacy_db": -10.574169564846471,
+          "fov_leak_worst_true_db": -5.454065760426561,
+          "fov_leak_mean_true_db": -5.72043890958567,
+          "fov_leak_worst_legacy_db": -8.483174740329511,
+          "fov_leak_mean_legacy_db": -9.166602832253377
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 9.586475566312318,
+          "mainlobe_width_true_deg": 9.586475566312318,
+          "mainlobe_width_legacy_deg": 8.692239694155429,
+          "psl_worst_true_db": -5.687903125716809,
+          "psl_mean_true_db": -5.908918781721974,
+          "psl_worst_legacy_db": -9.069810176657523,
+          "psl_mean_legacy_db": -9.711280941293744,
+          "fov_leak_worst_true_db": -5.560326592848818,
+          "fov_leak_mean_true_db": -5.803128316154968,
+          "fov_leak_worst_legacy_db": -8.743869737906355,
+          "fov_leak_mean_legacy_db": -9.392703755007053
+        }
+      },
+      "tri8_continuous": {
+        "valid": true,
+        "violations": [],
+        "r_max_mm": 80.0,
+        "span_mm": [
+          138.56,
+          120.0
+        ],
+        "min_spacing_mm": 80.0,
+        "camera_center_m": [
+          0.0,
+          0.022
+        ],
+        "band_3_10": {
+          "mainlobe_width_deg": 16.18695294141521,
+          "mainlobe_width_true_deg": 16.18695294141521,
+          "mainlobe_width_legacy_deg": 13.57341042871475,
+          "psl_worst_true_db": -3.862965864479631,
+          "psl_mean_true_db": -4.020467008448956,
+          "psl_worst_legacy_db": -6.685888029057617,
+          "psl_mean_legacy_db": -7.251960894914029,
+          "fov_leak_worst_true_db": -3.3359633617719475,
+          "fov_leak_mean_true_db": -3.5212133566535875,
+          "fov_leak_worst_legacy_db": -5.448953924796635,
+          "fov_leak_mean_legacy_db": -5.872854301123053
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 12.94933480828334,
+          "mainlobe_width_true_deg": 12.94933480828334,
+          "mainlobe_width_legacy_deg": 10.492638231196587,
+          "psl_worst_true_db": -3.8203955861492753,
+          "psl_mean_true_db": -3.938636647684085,
+          "psl_worst_legacy_db": -6.57797819325797,
+          "psl_mean_legacy_db": -6.894755890285051,
+          "fov_leak_worst_true_db": -3.6435820782925985,
+          "fov_leak_mean_true_db": -3.7378492961688696,
+          "fov_leak_worst_legacy_db": -6.14614828501913,
+          "fov_leak_mean_legacy_db": -6.376361495682128
+        }
+      },
+      "tri8_perfboard": {
+        "valid": true,
+        "violations": [],
+        "r_max_mm": 79.72,
+        "span_mm": [
+          137.16,
+          119.38
+        ],
+        "min_spacing_mm": 78.74,
+        "camera_center_m": [
+          0.0,
+          0.022
+        ],
+        "band_3_10": {
+          "mainlobe_width_deg": 16.346855813887146,
+          "mainlobe_width_true_deg": 16.346855813887146,
+          "mainlobe_width_legacy_deg": 13.6501125377688,
+          "psl_worst_true_db": -3.8619808874208013,
+          "psl_mean_true_db": -4.011061423817437,
+          "psl_worst_legacy_db": -6.683372782577641,
+          "psl_mean_legacy_db": -7.20724972780386,
+          "fov_leak_worst_true_db": -3.340059920365414,
+          "fov_leak_mean_true_db": -3.549421993126456,
+          "fov_leak_worst_legacy_db": -5.457843818557498,
+          "fov_leak_mean_legacy_db": -5.942048682949994
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 12.94933480828334,
+          "mainlobe_width_true_deg": 12.94933480828334,
+          "mainlobe_width_legacy_deg": 10.537665895329837,
+          "psl_worst_true_db": -3.8166324468990647,
+          "psl_mean_true_db": -3.946326552743091,
+          "psl_worst_legacy_db": -6.568516643152279,
+          "psl_mean_legacy_db": -6.917272357535661,
+          "fov_leak_worst_true_db": -3.6400845090034606,
+          "fov_leak_mean_true_db": -3.7447654864202224,
+          "fov_leak_worst_legacy_db": -6.137855090563322,
+          "fov_leak_mean_legacy_db": -6.394065127039567
+        }
+      },
+      "pent6_perfboard": {
+        "valid": true,
+        "violations": [],
+        "r_max_mm": 59.95,
+        "span_mm": [
+          111.76,
+          106.68
+        ],
+        "min_spacing_mm": 58.42,
+        "camera_center_m": [
+          0.0,
+          0.022
+        ],
+        "band_3_10": {
+          "mainlobe_width_deg": 19.424731049308846,
+          "mainlobe_width_true_deg": 19.424731049308846,
+          "mainlobe_width_legacy_deg": 17.574951954703934,
+          "psl_worst_true_db": -6.325157995064733,
+          "psl_mean_true_db": -6.722738549462266,
+          "psl_worst_legacy_db": -10.986365096776584,
+          "psl_mean_legacy_db": -13.226214646460168,
+          "fov_leak_worst_true_db": -4.234454675438734,
+          "fov_leak_mean_true_db": -5.414582299342643,
+          "fov_leak_worst_legacy_db": -5.975286173299875,
+          "fov_leak_mean_legacy_db": -8.629916707841716
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 15.778795214420073,
+          "mainlobe_width_true_deg": 15.778795214420073,
+          "mainlobe_width_legacy_deg": 13.93712214637194,
+          "psl_worst_true_db": -6.475971186332149,
+          "psl_mean_true_db": -6.506950399358639,
+          "psl_worst_legacy_db": -11.540526028452545,
+          "psl_mean_legacy_db": -11.664540088116219,
+          "fov_leak_worst_true_db": -5.4441096212711475,
+          "fov_leak_mean_true_db": -5.851671857033428,
+          "fov_leak_worst_legacy_db": -8.459214980226434,
+          "fov_leak_mean_legacy_db": -9.594015721551232
+        }
+      }
+    }
+  },
+  "validation_2_stft_vs_csm": {
+    "partial_band_4_5khz_snr20": {
+      "n_trials": 60,
+      "csm_phat_med_deg": 1.4607,
+      "csm_phat_p90_deg": 2.5553,
+      "stft_phat_med_deg": 0.4387,
+      "stft_phat_p90_deg": 0.6894,
+      "das_med_deg": 0.0236,
+      "csm_to_stft_ratio": 3.33
+    },
+    "two_sources_psd": {
+      "0dB": {
+        "min_eig_stft_phat": 0.0002387162094237283,
+        "min_eig_csm_phat": -1.9982802867889404,
+        "peak_ratio_stft_phat": 0.988,
+        "peak_ratio_csm_phat": 0.9971
+      },
+      "-6dB": {
+        "min_eig_stft_phat": 0.00022441662440542132,
+        "min_eig_csm_phat": -1.7459205389022827,
+        "peak_ratio_stft_phat": 0.2316,
+        "peak_ratio_csm_phat": 0.1224
+      }
+    },
+    "cost": {
+      "M": 6,
+      "fs": 48000,
+      "nfft": 512,
+      "band_hz": [
+        3000.0,
+        10000.0
+      ],
+      "frame_ms": 100.0,
+      "grid": "48x36",
+      "weighting": "stft_phat",
+      "unoq_note": "(tahmin) — Tur 1 QRB2210 Cortex-A53 @ 2,0 GHz tek çekirdek ölçekleme modeli; fiziksel UNO Q ölçümü değildir.",
+      "methods": {
+        "gcc_ifft": {
+          "host_median_ms": 0.379,
+          "host_p95_ms": 0.387,
+          "precomp_kb": 986.5,
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 3.8,
+            "beklenen_tahmin": 5.5,
+            "kotumser_tahmin": 8.1
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 42.0,
+            "beklenen_tahmin": 24.7,
+            "kotumser_tahmin": 17.2
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true
+        },
+        "hermitian_gemv": {
+          "host_median_ms": 0.236,
+          "host_p95_ms": 0.241,
+          "precomp_kb": 15187.5,
+          "unoq_1c_ms_est": {
+            "iyimser_tahmin": 2.4,
+            "beklenen_tahmin": 3.4,
+            "kotumser_tahmin": 4.8
+          },
+          "unoq_sys_fps_est": {
+            "iyimser_tahmin": 44.7,
+            "beklenen_tahmin": 26.1,
+            "kotumser_tahmin": 18.2
+          },
+          "meets_10fps_expected_tahmin": true,
+          "meets_10fps_pessimistic_tahmin": true
+        }
+      }
+    }
+  }
+}

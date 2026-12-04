@@ -1,0 +1,119 @@
+{
+  "name": "opt_3_4_m4_r7_center",
+  "mics_m": [
+    [
+      -0.0127,
+      0.06858,
+      0.0
+    ],
+    [
+      0.05842,
+      0.03556,
+      0.0
+    ],
+    [
+      -0.0635,
+      -0.02794,
+      0.0
+    ],
+    [
+      0.05842,
+      -0.03556,
+      0.0
+    ]
+  ],
+  "holes_col_row": [
+    [
+      -5,
+      27
+    ],
+    [
+      23,
+      14
+    ],
+    [
+      -25,
+      -11
+    ],
+    [
+      23,
+      -14
+    ]
+  ],
+  "camera_mode": "center",
+  "camera_center_m": [
+    0.0,
+    0.0
+  ],
+  "i2s_pairs": null,
+  "metrics": {
+    "psf": {
+      "bands": {
+        "band_3_10": {
+          "mainlobe_width_deg": 16.308174109805822,
+          "mainlobe_width_true_deg": 16.308174109805822,
+          "mainlobe_width_legacy_deg": 13.766459577421253,
+          "psl_worst_true_db": -3.866634499567981,
+          "psl_mean_true_db": -3.963692117093081,
+          "psl_worst_legacy_db": -6.695264097498307,
+          "psl_mean_legacy_db": -6.979492203682288,
+          "fov_leak_worst_true_db": -3.7760327532252687,
+          "fov_leak_mean_true_db": -3.845564495901226,
+          "fov_leak_worst_legacy_db": -6.467217291307464,
+          "fov_leak_mean_legacy_db": -6.642473290968819
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 12.841298109396016,
+          "mainlobe_width_true_deg": 12.841298109396016,
+          "mainlobe_width_legacy_deg": 10.548997421739479,
+          "psl_worst_true_db": -3.8873294486678884,
+          "psl_mean_true_db": -4.054649274569031,
+          "psl_worst_legacy_db": -6.748387414047695,
+          "psl_mean_legacy_db": -7.206684964959687,
+          "fov_leak_worst_true_db": -3.8335405655584074,
+          "fov_leak_mean_true_db": -3.87410184882853,
+          "fov_leak_worst_legacy_db": -6.611126104374115,
+          "fov_leak_mean_legacy_db": -6.714983219148539
+        }
+      },
+      "summary": {
+        "mainlobe_width_true_mean_deg": 14.57473610960092,
+        "mainlobe_width_legacy_mean_deg": 12.157728499580365,
+        "psl_worst_true_db": -3.866634499567981,
+        "psl_mean_true_db": -4.009170695831056,
+        "psl_worst_legacy_db": -6.695264097498307,
+        "psl_mean_legacy_db": -7.093088584320988,
+        "fov_leak_worst_true_db": -3.7760327532252687,
+        "fov_leak_mean_true_db": -3.859833172364878,
+        "fov_leak_worst_legacy_db": -6.467217291307464
+      }
+    },
+    "psf_legacy_compat": {
+      "genislik": 16.68086765522116,
+      "yan_lob": -6.743851449563012,
+      "yan_lob_ort": -7.578213088823203,
+      "sizinti": -5.863018819049285
+    },
+    "optimizer_meta": {
+      "goal_tag": "3.4_backup_4mic",
+      "M": 4,
+      "r_max_m": 0.07,
+      "min_spacing_m": 0.018,
+      "camera_mode": "center",
+      "r_max_actual_mm": 69.75,
+      "min_spacing_actual_mm": 71.12,
+      "aperture_mm": 137.47,
+      "board_xy_mm": [
+        151.92,
+        134.14
+      ],
+      "source": {
+        "algorithm": "cmaes+deep_ls",
+        "seed_label": "rand_13",
+        "spec_label": "pol4_tri8",
+        "stage": "deep_grid_polish"
+      },
+      "notes": "M=4 R<=7cm center yedek plan en iyi delikli kart yerleşimi"
+    }
+  }
+}

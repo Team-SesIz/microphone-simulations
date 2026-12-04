@@ -1,0 +1,6 @@
+=== git status --short ===
+?? layout_search/
+?? research/
+?? research_bundle.zip
+=== git diff --stat ===
+=== git diff HEAD --stat ===

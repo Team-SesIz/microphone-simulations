@@ -1,0 +1,137 @@
+{
+  "name": "opt_3_3_r6_center_3_14_best_psl",
+  "mics_m": [
+    [
+      0.02286,
+      -0.0508,
+      0.0
+    ],
+    [
+      -0.04318,
+      -0.04064,
+      0.0
+    ],
+    [
+      -0.04826,
+      0.03556,
+      0.0
+    ],
+    [
+      -0.00762,
+      0.05588,
+      0.0
+    ],
+    [
+      0.05588,
+      0.0,
+      0.0
+    ],
+    [
+      0.03302,
+      0.04572,
+      0.0
+    ]
+  ],
+  "holes_col_row": [
+    [
+      9,
+      -20
+    ],
+    [
+      -17,
+      -16
+    ],
+    [
+      -19,
+      14
+    ],
+    [
+      -3,
+      22
+    ],
+    [
+      22,
+      0
+    ],
+    [
+      13,
+      18
+    ]
+  ],
+  "camera_mode": "center",
+  "camera_center_m": [
+    0.0,
+    0.0
+  ],
+  "i2s_pairs": null,
+  "metrics": {
+    "psf": {
+      "bands": {
+        "band_3_10": {
+          "mainlobe_width_deg": 18.614734164338937,
+          "mainlobe_width_true_deg": 18.614734164338937,
+          "mainlobe_width_legacy_deg": 16.843700133291623,
+          "psl_worst_true_db": -6.238293755902353,
+          "psl_mean_true_db": -6.651219784710193,
+          "psl_worst_legacy_db": -10.68883427739966,
+          "psl_mean_legacy_db": -12.498924101828486,
+          "fov_leak_worst_true_db": -4.5807676865336076,
+          "fov_leak_mean_true_db": -5.658684650981783,
+          "fov_leak_worst_legacy_db": -6.61681196798419,
+          "fov_leak_mean_legacy_db": -9.23361454293711
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 15.012807842379791,
+          "mainlobe_width_true_deg": 15.012807842379791,
+          "mainlobe_width_legacy_deg": 13.296279086712662,
+          "psl_worst_true_db": -6.662040554601387,
+          "psl_mean_true_db": -6.727703583346549,
+          "psl_worst_legacy_db": -12.305658174241438,
+          "psl_mean_legacy_db": -12.626342064849363,
+          "fov_leak_worst_true_db": -5.2487790323690575,
+          "fov_leak_mean_true_db": -6.066258752092714,
+          "fov_leak_worst_legacy_db": -8.003911337942206,
+          "fov_leak_mean_legacy_db": -10.388823510437838
+        }
+      },
+      "summary": {
+        "mainlobe_width_true_mean_deg": 16.813771003359363,
+        "mainlobe_width_legacy_mean_deg": 15.069989610002143,
+        "psl_worst_true_db": -6.238293755902353,
+        "psl_mean_true_db": -6.689461684028371,
+        "psl_worst_legacy_db": -10.68883427739966,
+        "psl_mean_legacy_db": -12.562633083338923,
+        "fov_leak_worst_true_db": -4.5807676865336076,
+        "fov_leak_mean_true_db": -5.862471701537249,
+        "fov_leak_worst_legacy_db": -6.61681196798419
+      }
+    },
+    "psf_legacy_compat": {
+      "genislik": 20.052325980632958,
+      "yan_lob": -11.019644307177611,
+      "yan_lob_ort": -15.651967188090754,
+      "sizinti": -3.3872969102760746
+    },
+    "optimizer_meta": {
+      "goal_tag": "3.3_compact_highband",
+      "M": 6,
+      "r_max_m": 0.06,
+      "min_spacing_m": 0.018,
+      "camera_mode": "center",
+      "r_max_actual_mm": 59.95,
+      "min_spacing_actual_mm": 41.89,
+      "aperture_mm": 115.17,
+      "board_xy_mm": [
+        134.14,
+        136.68
+      ],
+      "source": {
+        "algorithm": "cmaes+deep_ls",
+        "seed_label": "rand_13",
+        "spec_label": "pol14_psl",
+        "stage": "deep_grid_polish"
+      },
+      "notes": "R<=6cm center band_3_14 (3-14 kHz @ 32 kHz) en iyi aday"
+    }
+  }
+}

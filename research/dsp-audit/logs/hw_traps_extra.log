@@ -1,0 +1,4 @@
+Dogru 24-in-32 (>>8)                 | az=+17.94 el=+10.03 hata= 0.07 | max=366.93 | coh=0.998 | ac1=+0.633
+32-bit endianness ters (byteswap)    | az= +6.30 el=+18.20 hata=13.99 | max= 28.53 | coh=0.219 | ac1=-0.006
+24-bit 3-byte MSB/LSB ters           | az= -0.72 el=-22.50 hata=37.32 | max= 42.60 | coh=0.222 | ac1=-0.005
+1 kanal ters polarite (ch1 * -1)     | az=+18.29 el=+14.39 hata= 4.40 | max=142.98 | coh=0.998 | ac1=+0.633

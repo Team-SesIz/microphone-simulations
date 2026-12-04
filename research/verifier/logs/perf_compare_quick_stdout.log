@@ -1,0 +1,5 @@
+[1_thread] 23 ölçüm tamamlandı.
+[default_mt] 23 ölçüm tamamlandı.
+[2_threads] 7 ölçüm tamamlandı.
+[4_threads] 7 ölçüm tamamlandı.
+Kaydedildi: /tmp/verifier-perf-run/research/perf/logs/compare_quick_results.json ve /tmp/verifier-perf-run/research/perf/logs/compare_quick_summary.md

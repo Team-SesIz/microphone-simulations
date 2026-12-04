@@ -1,0 +1,6 @@
+Referans pent10 OL: {'genislik': 13.405, 'yan_lob': -10.305, 'yan_lob_ort': -10.869, 'sizinti': -8.39}
+Referans pent10 HR: {'genislik': 12.792, 'yan_lob': -10.033, 'yan_lob_ort': -10.597, 'sizinti': -8.365}
+Strict Pareto winner OL: {'genislik': 13.388, 'yan_lob': -10.873, 'yan_lob_ort': -11.32, 'sizinti': -8.527}
+Strict Pareto winner HR: {'genislik': 12.86, 'yan_lob': -10.377, 'yan_lob_ort': -11.006, 'sizinti': -8.542}
+Strict Pareto feasible: True r_max_cm: 10.0 d_min_cm: 8.75
+Strict Pareto pos (cm): [[1.032, 0.773], [-0.02, 10.0], [-9.5, 3.122], [-5.209, -8.536], [7.543, -6.566], [9.16, 4.011]]

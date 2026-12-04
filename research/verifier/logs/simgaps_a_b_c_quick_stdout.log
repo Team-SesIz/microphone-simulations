@@ -1,0 +1,5 @@
+[exp_unmodeled_a_b_c] quick=True, workers=10, n_fast=15, n_room=10
+  1(a) done (4.6s)
+  1(b) done (11.2s)
+  1(c) done (23.3s)
+Saved /tmp/verifier-simgaps-run/research/sim-gaps/logs/unmodeled_a_b_c.json and /tmp/verifier-simgaps-run/research/sim-gaps/logs/unmodeled_a_b_c.txt

@@ -1,0 +1,14 @@
+CANDIDATE JSON DOĞRULAMA LOGU (verify_candidate_json)
+========================================================================
+  PASS=True | layout_search/families/logs/quick_check/candidates/31_r10_top_en_iyi.json | M=6 R<=10cm cam=top    | pos_diff=1.39e-17m | metric_diff=0.00e+00
+  PASS=True | layout_search/families/logs/quick_check/candidates/31_r10_center_en_iyi.json | M=6 R<=10cm cam=center | pos_diff=1.39e-17m | metric_diff=0.00e+00
+  PASS=True | layout_search/families/logs/quick_check/candidates/31_r10_center_yuksek_yapim.json | M=6 R<=10cm cam=center | pos_diff=1.39e-17m | metric_diff=0.00e+00
+  PASS=True | layout_search/families/logs/quick_check/candidates/32_r8_top_kompakt.json | M=6 R<= 8cm cam=top    | pos_diff=6.94e-18m | metric_diff=0.00e+00
+  PASS=True | layout_search/families/logs/quick_check/candidates/32_r8_center_kompakt.json | M=6 R<= 8cm cam=center | pos_diff=6.94e-18m | metric_diff=0.00e+00
+  PASS=True | layout_search/families/logs/quick_check/candidates/32_r8_center_yuksek_yapim.json | M=6 R<= 8cm cam=center | pos_diff=6.94e-18m | metric_diff=0.00e+00
+  PASS=True | layout_search/families/logs/quick_check/candidates/33_r7_top_3_14khz.json | M=6 R<= 7cm cam=top    | pos_diff=6.94e-18m | metric_diff=0.00e+00
+  PASS=True | layout_search/families/logs/quick_check/candidates/33_r7_center_3_14khz.json | M=6 R<= 7cm cam=center | pos_diff=6.94e-18m | metric_diff=0.00e+00
+  PASS=True | layout_search/families/logs/quick_check/candidates/33_r6_top_3_14khz.json | M=6 R<= 6cm cam=top    | pos_diff=6.94e-18m | metric_diff=0.00e+00
+  PASS=True | layout_search/families/logs/quick_check/candidates/34_m4_r8_top_yedek.json | M=4 R<= 8cm cam=top    | pos_diff=0.00e+00m | metric_diff=0.00e+00
+  PASS=True | layout_search/families/logs/quick_check/candidates/34_m4_r8_center_yedek.json | M=4 R<= 8cm cam=center | pos_diff=6.94e-18m | metric_diff=0.00e+00
+  PASS=True | layout_search/families/logs/quick_check/candidates/34_m4_r7_top_yedek.json | M=4 R<= 7cm cam=top    | pos_diff=0.00e+00m | metric_diff=0.00e+00

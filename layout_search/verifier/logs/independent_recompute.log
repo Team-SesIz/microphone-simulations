@@ -1,0 +1,106 @@
+============================================================================================================
+BAĞIMSIZ GEOMETRİ, KISIT VE SIFIRDAN KOMPLEKS-128 PSF DOĞRULAMA RAPORU (@verifier-2)
+============================================================================================================
+
+[BÖLÜM 1] layout_search/families/candidates/*.json (12 dosya)
+------------------------------------------------------------------------------------------------------------
+[PASS] families/31_r10_center_en_iyi.json           | M=6 | R=99.19/100.0mm | dmin=59.08mm | cam=center(clr=+63.08mm) | grid_err=1.39e-17m | psf_diff=1.23e-05 | 3-10k: 12.00°/ -5.83dB( -9.44)/ -5.37dB
+[PASS] families/31_r10_center_yuksek_yapim.json     | M=6 | R=99.06/100.0mm | dmin=79.76mm | cam=center(clr=+51.81mm) | grid_err=1.39e-17m | psf_diff=1.98e-05 | 3-10k: 12.64°/ -5.70dB( -9.09)/ -5.69dB
+[PASS] families/31_r10_top_en_iyi.json              | M=6 | R=99.06/100.0mm | dmin=98.64mm | cam=top   (clr=+0.00mm) | grid_err=1.39e-17m | psf_diff=9.19e-06 | 3-10k: 12.71°/ -6.04dB(-10.07)/ -5.43dB
+[PASS] families/32_r8_center_kompakt.json           | M=6 | R=78.90/ 80.0mm | dmin=47.72mm | cam=center(clr=+44.76mm) | grid_err=6.94e-18m | psf_diff=1.15e-05 | 3-10k: 14.86°/ -5.81dB( -9.38)/ -5.68dB
+[PASS] families/32_r8_top_kompakt.json              | M=6 | R=79.72/ 80.0mm | dmin=69.00mm | cam=top   (clr=+0.00mm) | grid_err=6.94e-18m | psf_diff=1.93e-05 | 3-10k: 16.19°/ -6.14dB(-10.35)/ -6.11dB
+[PASS] families/32_r8_top_yuksek_yapim.json         | M=6 | R=79.76/ 80.0mm | dmin=78.74mm | cam=top   (clr=+0.00mm) | grid_err=6.94e-18m | psf_diff=1.02e-05 | 3-10k: 15.50°/ -6.05dB(-10.10)/ -5.50dB
+[PASS] families/33_r6_top_3_14khz.json              | M=6 | R=59.95/ 60.0mm | dmin=58.42mm | cam=top   (clr=+0.00mm) | grid_err=6.94e-18m | psf_diff=2.09e-05 | 3-10k: 19.42°/ -6.33dB(-10.99)/ -4.23dB
+[PASS] families/33_r7_center_3_14khz.json           | M=6 | R=69.88/ 70.0mm | dmin=43.11mm | cam=center(clr=+36.50mm) | grid_err=6.94e-18m | psf_diff=1.32e-05 | 3-10k: 16.50°/ -5.90dB( -9.66)/ -5.51dB
+[PASS] families/33_r7_top_3_14khz.json              | M=6 | R=69.38/ 70.0mm | dmin=55.94mm | cam=top   (clr=+16.34mm) | grid_err=6.94e-18m | psf_diff=2.03e-05 | 3-10k: 17.15°/ -5.71dB( -9.14)/ -5.59dB
+[PASS] families/34_m4_r7_center_yedek.json          | M=4 | R=69.38/ 70.0mm | dmin=59.51mm | cam=center(clr=+42.37mm) | grid_err=3.47e-18m | psf_diff=1.37e-05 | 3-10k: 16.50°/ -3.91dB( -6.81)/ -3.68dB
+[PASS] families/34_m4_r8_center_yedek.json          | M=4 | R=79.76/ 80.0mm | dmin=70.44mm | cam=center(clr=+51.81mm) | grid_err=6.94e-18m | psf_diff=1.04e-05 | 3-10k: 14.84°/ -3.75dB( -6.40)/ -3.69dB
+[PASS] families/34_m4_r8_top_yedek.json             | M=4 | R=79.72/ 80.0mm | dmin=68.63mm | cam=top   (clr=+39.28mm) | grid_err=0.00e+00m | psf_diff=1.11e-05 | 3-10k: 14.86°/ -3.79dB( -6.49)/ -3.70dB
+
+[BÖLÜM 2] layout_search/optimizer/candidates/*.json (22 dosya)
+------------------------------------------------------------------------------------------------------------
+[PASS] optimizer/opt_3_1_r10_center_best_psl.json   | M=6 | R=99.09/100.0mm | dmin=33.89mm | cam=center(clr=+40.01mm) | grid_err=1.39e-17m | psf_diff=1.83e-05 | 3-10k: 15.79°/ -6.79dB( -9.83)/ -4.16dB | 3-14k: 12.54°/ -5.30dB
+[PASS] optimizer/opt_3_1_r10_center_strict_pareto.json | M=6 | R=99.58/100.0mm | dmin=55.76mm | cam=center(clr=+54.37mm) | grid_err=1.39e-17m | psf_diff=1.30e-05 | 3-10k: 12.53°/ -6.12dB(-10.31)/ -5.74dB | 3-14k:  9.77°/ -5.90dB
+[PASS] optimizer/opt_3_1_r10_top_best_psl.json      | M=6 | R=88.94/100.0mm | dmin=35.92mm | cam=top   (clr=+18.88mm) | grid_err=6.94e-18m | psf_diff=1.29e-05 | 3-10k: 15.86°/ -6.77dB(-12.82)/ -3.85dB | 3-14k: 12.60°/ -5.30dB
+[PASS] optimizer/opt_3_1_r10_top_strict_pareto.json | M=6 | R=98.64/100.0mm | dmin=57.98mm | cam=top   (clr=+42.85mm) | grid_err=6.94e-18m | psf_diff=1.42e-05 | 3-10k: 12.65°/ -6.21dB(-10.61)/ -5.85dB | 3-14k:  9.67°/ -5.82dB
+[PASS] optimizer/opt_3_2_r7_center_w16.json         | M=6 | R=69.75/ 70.0mm | dmin=34.17mm | cam=center(clr=+41.04mm) | grid_err=6.94e-18m | psf_diff=1.46e-05 | 3-10k: 15.95°/ -5.93dB( -9.73)/ -5.33dB | 3-14k: 12.52°/ -5.30dB
+[PASS] optimizer/opt_3_2_r7_top_w16.json            | M=6 | R=69.75/ 70.0mm | dmin=36.37mm | cam=top   (clr=+29.43mm) | grid_err=6.94e-18m | psf_diff=1.08e-05 | 3-10k: 15.98°/ -5.98dB( -9.88)/ -5.41dB | 3-14k: 12.62°/ -5.44dB
+[PASS] optimizer/opt_3_2_r7p5_center_w16.json       | M=6 | R=74.75/ 75.0mm | dmin=51.43mm | cam=center(clr=+44.04mm) | grid_err=6.94e-18m | psf_diff=1.51e-05 | 3-10k: 15.89°/ -6.29dB(-10.87)/ -5.74dB | 3-14k: 12.41°/ -6.07dB
+[PASS] optimizer/opt_3_2_r7p5_top_w16.json          | M=6 | R=74.70/ 75.0mm | dmin=47.45mm | cam=top   (clr=+34.12mm) | grid_err=6.94e-18m | psf_diff=1.36e-05 | 3-10k: 15.79°/ -6.07dB(-10.17)/ -5.70dB | 3-14k: 12.42°/ -5.96dB
+[PASS] optimizer/opt_3_2_r8_center_w16.json         | M=6 | R=77.71/ 80.0mm | dmin=43.25mm | cam=center(clr=+39.96mm) | grid_err=6.94e-18m | psf_diff=1.58e-05 | 3-10k: 15.64°/ -6.21dB(-10.61)/ -5.88dB | 3-14k: 12.31°/ -5.84dB
+[PASS] optimizer/opt_3_2_r8_top_w16.json            | M=6 | R=79.72/ 80.0mm | dmin=57.31mm | cam=top   (clr=+16.91mm) | grid_err=6.94e-18m | psf_diff=1.53e-05 | 3-10k: 15.64°/ -6.23dB(-10.65)/ -6.21dB | 3-14k: 12.27°/ -6.29dB
+[PASS] optimizer/opt_3_3_r6_center_3_14_best_psl.json | M=6 | R=59.95/ 60.0mm | dmin=41.89mm | cam=center(clr=+28.62mm) | grid_err=6.94e-18m | psf_diff=2.54e-05 | 3-10k: 18.61°/ -6.24dB(-10.69)/ -4.58dB | 3-14k: 15.01°/ -6.66dB
+[PASS] optimizer/opt_3_3_r6_top_3_14_best_psl.json  | M=6 | R=59.30/ 60.0mm | dmin=43.48mm | cam=top   (clr=+0.04mm) | grid_err=6.94e-18m | psf_diff=2.74e-05 | 3-10k: 20.08°/ -6.68dB(-12.37)/ -3.73dB | 3-14k: 16.20°/ -6.74dB
+[PASS] optimizer/opt_3_3_r7_center_3_14_best_psl.json | M=6 | R=69.75/ 70.0mm | dmin=50.42mm | cam=center(clr=+21.32mm) | grid_err=6.94e-18m | psf_diff=1.26e-05 | 3-10k: 17.95°/ -6.35dB(-11.08)/ -4.73dB | 3-14k: 14.31°/ -6.63dB
+[PASS] optimizer/opt_3_3_r7_center_3_14_sharp.json  | M=6 | R=69.88/ 70.0mm | dmin=48.33mm | cam=center(clr=+40.58mm) | grid_err=6.94e-18m | psf_diff=1.64e-05 | 3-10k: 16.11°/ -5.81dB( -9.40)/ -5.68dB | 3-14k: 12.70°/ -6.10dB
+[PASS] optimizer/opt_3_3_r7_top_3_14_best_psl.json  | M=6 | R=69.75/ 70.0mm | dmin=55.94mm | cam=top   (clr=+3.16mm) | grid_err=6.94e-18m | psf_diff=1.69e-05 | 3-10k: 17.52°/ -6.39dB(-11.23)/ -5.23dB | 3-14k: 14.00°/ -6.51dB
+[PASS] optimizer/opt_3_3_r7_top_3_14_sharp.json     | M=6 | R=69.88/ 70.0mm | dmin=51.12mm | cam=top   (clr=+31.58mm) | grid_err=6.94e-18m | psf_diff=1.52e-05 | 3-10k: 16.19°/ -5.70dB( -9.11)/ -5.70dB | 3-14k: 12.64°/ -6.13dB
+[PASS] optimizer/opt_3_4_m4_r6_center.json          | M=4 | R=55.94/ 60.0mm | dmin=39.76mm | cam=center(clr=+11.02mm) | grid_err=0.00e+00m | psf_diff=1.19e-05 | 3-10k: 22.59°/ -4.30dB( -7.92)/ -2.06dB | 3-14k: 18.31°/ -4.14dB
+[PASS] optimizer/opt_3_4_m4_r6_top.json             | M=4 | R=59.08/ 60.0mm | dmin=60.59mm | cam=top   (clr=+18.55mm) | grid_err=6.94e-18m | psf_diff=1.39e-05 | 3-10k: 18.81°/ -4.14dB( -7.43)/ -3.63dB | 3-14k: 15.16°/ -3.85dB
+[PASS] optimizer/opt_3_4_m4_r7_center.json          | M=4 | R=69.75/ 70.0mm | dmin=71.12mm | cam=center(clr=+41.04mm) | grid_err=6.94e-18m | psf_diff=1.29e-05 | 3-10k: 16.31°/ -3.87dB( -6.70)/ -3.78dB | 3-14k: 12.84°/ -3.89dB
+[PASS] optimizer/opt_3_4_m4_r7_top.json             | M=4 | R=69.88/ 70.0mm | dmin=69.33mm | cam=top   (clr=+37.17mm) | grid_err=6.94e-18m | psf_diff=1.25e-05 | 3-10k: 16.31°/ -3.88dB( -6.73)/ -3.81dB | 3-14k: 12.77°/ -3.91dB
+[PASS] optimizer/opt_3_4_m4_r8_center.json          | M=4 | R=79.39/ 80.0mm | dmin=73.66mm | cam=center(clr=+23.85mm) | grid_err=6.94e-18m | psf_diff=1.32e-05 | 3-10k: 16.17°/ -3.96dB( -6.94)/ -3.73dB | 3-14k: 12.74°/ -3.86dB
+[PASS] optimizer/opt_3_4_m4_r8_top.json             | M=4 | R=79.76/ 80.0mm | dmin=73.83mm | cam=top   (clr=+44.56mm) | grid_err=3.47e-18m | psf_diff=9.57e-06 | 3-10k: 15.84°/ -3.98dB( -6.99)/ -3.75dB | 3-14k: 12.50°/ -3.89dB
+
+[BÖLÜM 3] layout_search/validate/results.json (21 aday + kaynak JSON çapraz kontrolü)
+------------------------------------------------------------------------------------------------------------
+[PASS] validate/pent10_perfboard                    | M=6 | R=99.06/100.0mm | dmin=98.64mm | cam=top   (clr=+0.00mm) | grid_err=0.00e+00m | psf_diff=9.19e-06
+[PASS] validate/tur1_pareto_perfboard               | M=6 | R=99.35/100.0mm | dmin=86.81mm | cam=top   (clr=+0.16mm) | grid_err=0.00e+00m | psf_diff=1.34e-05
+[PASS] validate/pent8_perfboard                     | M=6 | R=79.76/ 80.0mm | dmin=78.74mm | cam=top   (clr=+0.00mm) | grid_err=0.00e+00m | psf_diff=1.02e-05
+[PASS] validate/tri8_perfboard                      | M=4 | R=79.72/ 80.0mm | dmin=78.74mm | cam=top   (clr=+0.00mm) | grid_err=0.00e+00m | psf_diff=1.32e-05
+[PASS] validate/fam_31_r10_center_yuksek_yapim      | M=6 | R=99.06/100.0mm | dmin=79.76mm | cam=center(clr=+51.81mm) | grid_err=0.00e+00m | psf_diff=1.98e-05
+[PASS] validate/fam_31_r10_center_en_iyi            | M=6 | R=99.19/100.0mm | dmin=59.08mm | cam=center(clr=+63.08mm) | grid_err=0.00e+00m | psf_diff=1.23e-05
+[PASS] validate/fam_32_r8_top_kompakt               | M=6 | R=79.72/ 80.0mm | dmin=69.00mm | cam=top   (clr=+0.00mm) | grid_err=0.00e+00m | psf_diff=1.93e-05
+[PASS] validate/fam_32_r8_center_kompakt            | M=6 | R=78.90/ 80.0mm | dmin=47.72mm | cam=center(clr=+44.76mm) | grid_err=0.00e+00m | psf_diff=1.15e-05
+[PASS] validate/fam_33_r7_top_3_14khz               | M=6 | R=69.38/ 70.0mm | dmin=55.94mm | cam=top   (clr=+16.34mm) | grid_err=0.00e+00m | psf_diff=2.03e-05
+[PASS] validate/fam_33_r7_center_3_14khz            | M=6 | R=69.88/ 70.0mm | dmin=43.11mm | cam=center(clr=+36.50mm) | grid_err=0.00e+00m | psf_diff=1.32e-05
+[PASS] validate/fam_34_m4_r8_center_yedek           | M=4 | R=79.76/ 80.0mm | dmin=70.44mm | cam=center(clr=+51.81mm) | grid_err=0.00e+00m | psf_diff=1.04e-05
+[PASS] validate/opt_3_1_r10_top_strict_pareto       | M=6 | R=98.64/100.0mm | dmin=57.98mm | cam=top   (clr=+42.85mm) | grid_err=0.00e+00m | psf_diff=1.42e-05
+[PASS] validate/opt_3_1_r10_center_strict_pareto    | M=6 | R=99.58/100.0mm | dmin=55.76mm | cam=center(clr=+54.37mm) | grid_err=0.00e+00m | psf_diff=1.30e-05
+[PASS] validate/opt_3_2_r7_top_w16                  | M=6 | R=69.75/ 70.0mm | dmin=36.37mm | cam=top   (clr=+29.43mm) | grid_err=0.00e+00m | psf_diff=1.08e-05
+[PASS] validate/opt_3_2_r7p5_center_w16             | M=6 | R=74.75/ 75.0mm | dmin=51.43mm | cam=center(clr=+44.04mm) | grid_err=0.00e+00m | psf_diff=1.51e-05
+[PASS] validate/opt_3_2_r8_top_w16                  | M=6 | R=79.72/ 80.0mm | dmin=57.31mm | cam=top   (clr=+16.91mm) | grid_err=0.00e+00m | psf_diff=1.53e-05
+[PASS] validate/opt_3_2_r8_center_w16               | M=6 | R=77.71/ 80.0mm | dmin=43.25mm | cam=center(clr=+39.96mm) | grid_err=0.00e+00m | psf_diff=1.58e-05
+[PASS] validate/opt_3_3_r7_top_3_14_sharp           | M=6 | R=69.88/ 70.0mm | dmin=51.12mm | cam=top   (clr=+31.58mm) | grid_err=0.00e+00m | psf_diff=1.52e-05
+[PASS] validate/opt_3_3_r7_center_3_14_sharp        | M=6 | R=69.88/ 70.0mm | dmin=48.33mm | cam=center(clr=+40.58mm) | grid_err=0.00e+00m | psf_diff=1.64e-05
+[PASS] validate/opt_3_4_m4_r8_top                   | M=4 | R=79.76/ 80.0mm | dmin=73.83mm | cam=top   (clr=+44.56mm) | grid_err=0.00e+00m | psf_diff=9.57e-06
+[PASS] validate/opt_3_4_m4_r8_center                | M=4 | R=79.39/ 80.0mm | dmin=73.66mm | cam=center(clr=+23.85mm) | grid_err=0.00e+00m | psf_diff=1.32e-05
+
+[BÖLÜM 4 - AŞAMA 2] layout_search/configs/*.json (8 dosya, acam.geometry.from_json dahil)
+------------------------------------------------------------------------------------------------------------
+[PASS] configs/geometry_fam_r10_center_yuksek_yapim.json | acam.from_json=OK(6, 3) | R=99.06/100.0mm | dmin=79.76mm | cam=center(clr=+51.81mm) | grid_err=1.39e-17m | psf_diff=1.98e-05
+[PASS] configs/geometry_fam_r7_center_3_14.json     | acam.from_json=OK(6, 3) | R=69.88/ 70.0mm | dmin=43.11mm | cam=center(clr=+36.50mm) | grid_err=6.94e-18m | psf_diff=1.32e-05
+[PASS] configs/geometry_opt_r10_center_pareto.json  | acam.from_json=OK(6, 3) | R=99.58/100.0mm | dmin=55.76mm | cam=center(clr=+54.37mm) | grid_err=1.39e-17m | psf_diff=1.30e-05
+[PASS] configs/geometry_opt_r10_top_pareto.json     | acam.from_json=OK(6, 3) | R=98.64/100.0mm | dmin=57.98mm | cam=top   (clr=+42.85mm) | grid_err=6.94e-18m | psf_diff=1.42e-05
+[PASS] configs/geometry_opt_r7_top_3_14.json        | acam.from_json=OK(6, 3) | R=69.88/ 70.0mm | dmin=51.12mm | cam=top   (clr=+31.58mm) | grid_err=6.94e-18m | psf_diff=1.52e-05
+[PASS] configs/geometry_pent10_perfboard.json       | acam.from_json=OK(6, 3) | R=99.06/100.0mm | dmin=98.64mm | cam=top   (clr=+0.00mm) | grid_err=1.39e-17m | psf_diff=9.19e-06
+[PASS] configs/geometry_pent8_perfboard.json        | acam.from_json=OK(6, 3) | R=79.76/ 80.0mm | dmin=78.74mm | cam=top   (clr=+0.00mm) | grid_err=6.94e-18m | psf_diff=1.02e-05
+[PASS] configs/geometry_tri8_perfboard.json         | acam.from_json=OK(4, 3) | R=79.72/ 80.0mm | dmin=78.74mm | cam=top   (clr=+0.00mm) | grid_err=0.00e+00m | psf_diff=1.32e-05
+
+[BÖLÜM 5 - AŞAMA 2] layout_search/candidates.json (21 aday)
+------------------------------------------------------------------------------------------------------------
+[PASS] candidates.json/pent10_perfboard             | M=6 | R=99.06/100.0mm | dmin=98.64mm | cam=top    | grid_err=1.39e-17m | psf_diff=9.19e-06
+[PASS] candidates.json/tur1_pareto_perfboard        | M=6 | R=99.35/100.0mm | dmin=86.81mm | cam=top    | grid_err=1.39e-17m | psf_diff=1.34e-05
+[PASS] candidates.json/pent8_perfboard              | M=6 | R=79.76/ 80.0mm | dmin=78.74mm | cam=top    | grid_err=6.94e-18m | psf_diff=1.02e-05
+[PASS] candidates.json/tri8_perfboard               | M=4 | R=79.72/ 80.0mm | dmin=78.74mm | cam=top    | grid_err=0.00e+00m | psf_diff=1.32e-05
+[PASS] candidates.json/fam_31_r10_center_yuksek_yapim | M=6 | R=99.06/100.0mm | dmin=79.76mm | cam=center | grid_err=1.39e-17m | psf_diff=1.98e-05
+[PASS] candidates.json/fam_31_r10_center_en_iyi     | M=6 | R=99.19/100.0mm | dmin=59.08mm | cam=center | grid_err=1.39e-17m | psf_diff=1.23e-05
+[PASS] candidates.json/fam_32_r8_top_kompakt        | M=6 | R=79.72/ 80.0mm | dmin=69.00mm | cam=top    | grid_err=6.94e-18m | psf_diff=1.93e-05
+[PASS] candidates.json/fam_32_r8_center_kompakt     | M=6 | R=78.90/ 80.0mm | dmin=47.72mm | cam=center | grid_err=6.94e-18m | psf_diff=1.15e-05
+[PASS] candidates.json/fam_33_r7_top_3_14khz        | M=6 | R=69.38/ 70.0mm | dmin=55.94mm | cam=top    | grid_err=6.94e-18m | psf_diff=2.03e-05
+[PASS] candidates.json/fam_33_r7_center_3_14khz     | M=6 | R=69.88/ 70.0mm | dmin=43.11mm | cam=center | grid_err=6.94e-18m | psf_diff=1.32e-05
+[PASS] candidates.json/fam_34_m4_r8_center_yedek    | M=4 | R=79.76/ 80.0mm | dmin=70.44mm | cam=center | grid_err=6.94e-18m | psf_diff=1.04e-05
+[PASS] candidates.json/opt_3_1_r10_top_strict_pareto | M=6 | R=98.64/100.0mm | dmin=57.98mm | cam=top    | grid_err=6.94e-18m | psf_diff=1.42e-05
+[PASS] candidates.json/opt_3_1_r10_center_strict_pareto | M=6 | R=99.58/100.0mm | dmin=55.76mm | cam=center | grid_err=1.39e-17m | psf_diff=1.30e-05
+[PASS] candidates.json/opt_3_2_r7_top_w16           | M=6 | R=69.75/ 70.0mm | dmin=36.37mm | cam=top    | grid_err=6.94e-18m | psf_diff=1.08e-05
+[PASS] candidates.json/opt_3_2_r7p5_center_w16      | M=6 | R=74.75/ 75.0mm | dmin=51.43mm | cam=center | grid_err=6.94e-18m | psf_diff=1.51e-05
+[PASS] candidates.json/opt_3_2_r8_top_w16           | M=6 | R=79.72/ 80.0mm | dmin=57.31mm | cam=top    | grid_err=6.94e-18m | psf_diff=1.53e-05
+[PASS] candidates.json/opt_3_2_r8_center_w16        | M=6 | R=77.71/ 80.0mm | dmin=43.25mm | cam=center | grid_err=6.94e-18m | psf_diff=1.58e-05
+[PASS] candidates.json/opt_3_3_r7_top_3_14_sharp    | M=6 | R=69.88/ 70.0mm | dmin=51.12mm | cam=top    | grid_err=6.94e-18m | psf_diff=1.52e-05
+[PASS] candidates.json/opt_3_3_r7_center_3_14_sharp | M=6 | R=69.88/ 70.0mm | dmin=48.33mm | cam=center | grid_err=6.94e-18m | psf_diff=1.64e-05
+[PASS] candidates.json/opt_3_4_m4_r8_top            | M=4 | R=79.76/ 80.0mm | dmin=73.83mm | cam=top    | grid_err=3.47e-18m | psf_diff=9.57e-06
+[PASS] candidates.json/opt_3_4_m4_r8_center         | M=4 | R=79.39/ 80.0mm | dmin=73.66mm | cam=center | grid_err=6.94e-18m | psf_diff=1.32e-05
+
+============================================================================================================
+ÖZET: 84/84 ADAY TAM GEÇTİ | Maks. 2,54mm ızgara farkı = 1.388e-17 m (sınır <= 1e-9 m) | Maks. bağımsız PSF farkı = 2.738e-05 (sınır <= 1e-3)
+============================================================================================================

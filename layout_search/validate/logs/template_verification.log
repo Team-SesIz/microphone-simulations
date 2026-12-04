@@ -1,0 +1,25 @@
+============================================================================================
+1:1 DELİKLİ KART PDF ŞABLON DOĞRULAMA LOGU (kaynak=/home/sierra/Desktop/Codes/Robotistan/dsp/layout_search/validate/results.json)
+============================================================================================
+[PASS] opt_3_1_r10_center_strict_pareto -> /home/sierra/Desktop/Codes/Robotistan/dsp/layout_search/templates/opt_3_1_r10_center_strict_pareto_A4_1to1.pdf
+  Kaynak JSON        : /home/sierra/Desktop/Codes/Robotistan/dsp/layout_search/optimizer/candidates/opt_3_1_r10_center_strict_pareto.json
+  Sayfa (matplotlib) : 297.00 × 210.00 mm
+  Sayfa (PDF Box)    : [297.0, 210.0]
+  1:1 Ölçek Oranı    : x=1.00000000, y=1.00000000
+  Kontrol Çubukları  : yatay=100.000 mm, dikey=100.000 mm
+  JSON Farkı         : delik_fark=0, mm_fark=0.000000 mm
+  Delikler (col,row) : [[13, 29], [-10, 36], [-29, -22], [-29, 25], [24, -31], [37, -4]]
+  Koordinatlar (mm)  : [[33.02, 73.66], [-25.4, 91.44], [-73.66, -55.88], [-73.66, 63.5], [60.96, -78.74], [93.98, -10.16]]
+  Kamera (mm)        : [0.0, 0.0]
+  I2S Çiftleri       : [[0, 2], [1, 4], [3, 5]] (I2S 1-örnek en iyi bölme (en kötü çift 1.14°))
+[PASS] opt_3_3_r7_top_3_14_sharp -> /home/sierra/Desktop/Codes/Robotistan/dsp/layout_search/templates/opt_3_3_r7_top_3_14_sharp_A4_1to1.pdf
+  Kaynak JSON        : /home/sierra/Desktop/Codes/Robotistan/dsp/layout_search/optimizer/candidates/opt_3_3_r7_top_3_14_sharp.json
+  Sayfa (matplotlib) : 297.00 × 210.00 mm
+  Sayfa (PDF Box)    : [297.0, 210.0]
+  1:1 Ölçek Oranı    : x=1.00000000, y=1.00000000
+  Kontrol Çubukları  : yatay=100.000 mm, dikey=100.000 mm
+  JSON Farkı         : delik_fark=0, mm_fark=0.000000 mm
+  Delikler (col,row) : [[-9, -26], [-24, -12], [3, 27], [-24, 12], [27, -2], [18, -20]]
+  Koordinatlar (mm)  : [[-22.86, -66.04], [-60.96, -30.48], [7.62, 68.58], [-60.96, 30.48], [68.58, -5.08], [45.72, -50.8]]
+  Kamera (mm)        : [0.0, 15.0]
+  I2S Çiftleri       : [[0, 2], [1, 4], [3, 5]] (I2S 1-örnek en iyi bölme (en kötü çift 0.82°))

@@ -1,0 +1,33 @@
+=== MALİYET VE UNO Q (QRB2210, 1 ÇEKİRDEK) TAHMİNİ (tahmin) ===
+Env: OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1
+Not: Sistem yükü (kamera+web+ses) iyimser=20 ms, beklenen=35 ms, kötümser=50 ms; 10 FPS sınırı <= 100 ms toplam (<= ~50-65 ms DSP).
+
+--- band_3_10 (fs=48000 Hz, F=75, kare=100.0 ms) ---
+Yöntem                             | Host(ms)   ÖnUç   Çek.      KB |  UNO Q(İyi/Bek/Köt ms) | SysFPS(Bek/Köt) |   10FPS?
+----------------------------------------------------------------------------------------------------------------------
+DAS (STFT-PHAT, gcc_ifft)          |    0.379  0.146  0.233   986.5 |    3.8 /   5.5 /    8.0 |   24.7 /   17.2 | EVET/EVET
+DAS (STFT-PHAT, hermitian_gemv)    |    0.307  0.146  0.161 15187.5 |    3.4 /   4.9 /    7.4 |   25.0 /   17.4 | EVET/EVET
+FB nu=4 (fast_csm, gcc_ifft)       |    0.619  0.103  0.516   986.5 |    6.2 /   9.2 /   13.4 |   22.6 /   15.8 | EVET/EVET
+FB nu=4 (per_bin, tam)             |    2.323  0.103  2.220 12150.0 |   27.7 /  41.4 /   64.2 |   13.1 /    8.8 | EVET/HAYIR
+FB nu=8 (per_bin, tam)             |    2.313  0.103  2.211 12150.0 |   27.6 /  41.2 /   64.0 |   13.1 /    8.8 | EVET/HAYIR
+CLEAN-SC (phi=0.8, K=5)            |    1.832  0.103  1.729  7061.5 |   18.3 /  27.4 /   40.1 |   16.0 /   11.1 | EVET/EVET
+CLEAN-SC (phi=0.8, K=10)           |    3.296  0.103  3.193  7061.5 |   33.0 /  49.3 /   72.3 |   11.9 /    8.2 | EVET/HAYIR
+CLEAN-SC (phi=0.8, K=5, ext-FOV)   |    6.754  0.103  6.651 13136.5 |   80.8 / 121.2 /  188.3 |    6.4 /    4.2 |    HAYIR
+DL-DAS (delta=0.5, gcc_ifft)       |    0.361  0.103  0.258   986.5 |    3.6 /   5.3 /    7.7 |   24.8 /   17.3 | EVET/EVET
+DL-MVDR (delta=0.1, fast_csm)      |    0.421  0.103  0.318   986.5 |    4.2 /   6.2 /    9.1 |   24.3 /   16.9 | EVET/EVET
+DL-MVDR (delta=0.1, per_bin)       |    2.100  0.103  1.998 12150.0 |   25.0 /  37.4 /   58.0 |   13.8 /    9.3 | EVET/HAYIR
+
+--- band_3_14 (fs=32000 Hz, F=177, kare=100.0 ms) ---
+Yöntem                             | Host(ms)   ÖnUç   Çek.      KB |  UNO Q(İyi/Bek/Köt ms) | SysFPS(Bek/Köt) |   10FPS?
+----------------------------------------------------------------------------------------------------------------------
+DAS (STFT-PHAT, gcc_ifft)          |    0.394  0.158  0.236   986.5 |    3.9 /   5.8 /    8.4 |   24.5 /   17.1 | EVET/EVET
+DAS (STFT-PHAT, hermitian_gemv)    |    0.839  0.158  0.681 35842.5 |    9.7 /  14.5 /   22.2 |   20.2 /   13.8 | EVET/EVET
+FB nu=4 (fast_csm, gcc_ifft)       |    0.964  0.106  0.859   986.5 |    9.6 /  14.4 /   21.0 |   20.3 /   14.1 | EVET/EVET
+FB nu=4 (per_bin, tam)             |    6.131  0.106  6.025 28674.0 |   73.4 / 109.9 /  170.8 |    6.9 /    4.5 |    HAYIR
+FB nu=8 (per_bin, tam)             |    6.190  0.106  6.084 28674.0 |   74.1 / 111.0 /  172.5 |    6.8 /    4.5 |    HAYIR
+CLEAN-SC (phi=0.8, K=5)            |    1.982  0.106  1.877 15323.5 |   19.8 /  29.6 /   43.4 |   15.5 /   10.7 | EVET/EVET
+CLEAN-SC (phi=0.8, K=10)           |    3.596  0.106  3.490 15323.5 |   36.0 /  53.8 /   78.9 |   11.3 /    7.8 | EVET/HAYIR
+CLEAN-SC (phi=0.8, K=5, ext-FOV)   |   14.271  0.106 14.165 29660.5 |  171.0 / 256.5 /  398.7 |    3.4 /    2.2 |    HAYIR
+DL-DAS (delta=0.5, gcc_ifft)       |    0.377  0.106  0.272   986.5 |    3.8 /   5.6 /    8.1 |   24.7 /   17.2 | EVET/EVET
+DL-MVDR (delta=0.1, fast_csm)      |    0.499  0.106  0.393   986.5 |    5.0 /   7.4 /   10.8 |   23.6 /   16.5 | EVET/EVET
+DL-MVDR (delta=0.1, per_bin)       |    5.681  0.106  5.575 28674.0 |   68.0 / 101.8 /  158.2 |    7.3 /    4.8 |    HAYIR

@@ -1,0 +1,41 @@
+========================================================================
+1. ORIJINAL front_back.py DENETIMI (DUVAR YAKINLIGI VE HATA TESTI)
+========================================================================
+  Orijinal seed=3 (room_dim=(6,5,3), center=(3,3,1.2)):
+    On kaynaklarin y=5m duvarina uzakligi: min=0.37 cm, medyan=5.48 cm, max=15.68 cm
+    Arka kaynaklarin y=0m duvarina uzakligi: min=100.58 cm, medyan=103.55 cm
+    az=0, el=0 testi: HATA YAKALANDI -> ValueError: Kaynak oda dışında: [3.  5.  1.2]
+
+========================================================================
+2. TEORIK KAPALI FORM USTUNLUK (6+1 MIKROFON, PHAT + DIAG_RM)
+========================================================================
+  dz=2 cm | eksen ustu (0°): 1.45 dB | (20°,12°): 1.64 dB | (30°,20°): 2.04 dB (asimptotik 10log10(42/30)=1.46 dB)
+  dz=3 cm | eksen ustu (0°): 1.67 dB | (20°,12°): 1.65 dB | (30°,20°): 1.46 dB (asimptotik 10log10(42/30)=1.46 dB)
+  dz=5 cm | eksen ustu (0°): 1.43 dB | (20°,12°): 1.45 dB | (30°,20°): 1.19 dB (asimptotik 10log10(42/30)=1.46 dB)
+
+========================================================================
+3. BAGIMSIZ COKLU KOSUL DOGRULAMASI (n=60 deneme/kosul, oda=8x8x3.5 m, 10 isci)
+========================================================================
+  3a) Temel kosul (RT60=0.4s, SNR=20 dB, dist=2m, az<=20°, el<=12°):
+    6 mik duzlemsel    |  30/60  ( 50.0%) | med=+0.00 dB p10=+0.00 min=-0.00 | hata=0.29°
+    6+1 (dz=2 cm)      |  60/60  (100.0%) | med=+1.49 dB p10=+1.36 min=+1.25 | hata=0.22° | 12-cift: 60/60 (100.0%, med +50.5 dB)
+    6+1 (dz=3 cm)      |  60/60  (100.0%) | med=+1.65 dB p10=+1.58 min=+1.54 | hata=0.30° | 12-cift: 60/60 (100.0%, med +50.5 dB)
+    6+1 (dz=5 cm)      |  60/60  (100.0%) | med=+1.40 dB p10=+1.28 min=+1.22 | hata=0.26° | 12-cift: 60/60 (100.0%, med +17.5 dB)
+
+  3b) Stress testleri (6+1, farkli mesafe / aci / RT60 / SNR / donanim kusurlari):
+    Yankisiz (serbest alan), 2m, dz=3      | tam:  60/60  (100.0%) med=+1.65 p10=+1.61 min=+1.59 | 12-cift:  60/60  (100.0%) med=+50.9
+    Yakin mesafe 1.0 m, RT60=0.4s, dz=3    | tam:  60/60  (100.0%) med=+1.51 p10=+1.43 min=+1.40 | 12-cift:  60/60  (100.0%) med=+50.3
+    Uzak mesafe 3.0 m, RT60=0.4s, dz=3     | tam:  60/60  (100.0%) med=+1.63 p10=+1.42 min=+1.37 | 12-cift:  60/60  (100.0%) med=+49.6
+    Genis aci (az<=28°, el<=20°), dz=3     | tam:  60/60  (100.0%) med=+1.62 p10=+1.48 min=+1.39 | 12-cift:  60/60  (100.0%) med=+50.4
+    Yuksek yanki RT60=0.8 s, 2m, dz=3      | tam:  60/60  (100.0%) med=+1.62 p10=+1.46 min=+1.35 | 12-cift:  60/60  (100.0%) med=+49.8
+    Cok yuksek yanki RT60=1.0 s, 2m, dz=3  | tam:  60/60  (100.0%) med=+1.62 p10=+1.48 min=+1.39 | 12-cift:  60/60  (100.0%) med=+49.6
+    Dusuk SNR=5 dB, RT60=0.4s, dz=3        | tam:  60/60  (100.0%) med=+1.65 p10=+1.55 min=+1.49 | 12-cift:  60/60  (100.0%) med=+50.4
+    Cok dusuk SNR=0 dB, RT60=0.4s, dz=3    | tam:  60/60  (100.0%) med=+1.66 p10=+1.55 min=+1.50 | 12-cift:  60/60  (100.0%) med=+50.3
+    Asimetrik oda (6x5x3, ctr 3,2.5,1.2)   | tam:  60/60  (100.0%) med=+1.58 p10=+1.33 min=+1.23 | 12-cift:  60/60  (100.0%) med=+48.9
+    7. mik z-montaj hatasi +-2 mm (dz=3)   | tam:  60/60  (100.0%) med=+1.63 p10=+1.43 min=+1.15 | 12-cift:  60/60  (100.0%) med=+50.5
+    7. mik 4. I2S hatti +1 ornek kayik!    | tam:  60/60  (100.0%) med=+1.38 p10=+1.23 min=+1.13 | 12-cift:  60/60  (100.0%) med=+49.7
+    7. mik 4. I2S hatti -1 ornek kayik!    | tam:  60/60  (100.0%) med=+0.70 p10=+0.56 min=+0.43 | 12-cift:  60/60  (100.0%) med=+45.8
+    RT60=0.8 s + SNR=5 dB (dz=2 cm)        | tam:  60/60  (100.0%) med=+1.58 p10=+1.38 min=+1.11 | 12-cift:  60/60  (100.0%) med=+49.7
+    RT60=0.8 s + SNR=5 dB (dz=5 cm)        | tam:  60/60  (100.0%) med=+1.38 p10=+1.20 min=+1.04 | 12-cift:  60/60  (100.0%) med=+14.6
+
+  Toplam sure: 213.6 s

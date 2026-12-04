@@ -1,0 +1,84 @@
+================================================================================================
+TUR 2 PARAMETRİK GEOMETRİ AİLELERİ TARAMA LOGU (quick=False)
+================================================================================================
+Süre: 570.34 s | Üretilen: 28716 | 15mm Geçerli: 28672 | 18mm Geçerli: 27904 | Benzersiz PSF: 27989 (58.5 yerleşim/s)
+
+--- STANDART REFERANSLAR (2,54 mm Delikli Kart) ---
+  pent10_perfboard       | M=6 R<=10cm | r=99.06mm dmin=98.64mm | yapim=Yüksek( 8) | 3-10k: w=12.71° pslT= -6.04dB pslL=-10.07dB leakT= -5.43dB | 3-14k: w= 9.68° pslT= -5.63dB
+  tur1_pareto_perfboard  | M=6 R<=10cm | r=99.35mm dmin=86.81mm | yapim=Orta  ( 5) | 3-10k: w=12.70° pslT= -6.17dB pslL=-10.47dB leakT= -5.45dB | 3-14k: w= 9.59° pslT= -5.69dB
+  tri8_perfboard         | M=4 R<= 8cm | r=79.72mm dmin=78.74mm | yapim=Yüksek( 8) | 3-10k: w=16.35° pslT= -3.86dB pslL= -6.68dB leakT= -3.34dB | 3-14k: w=12.95° pslT= -3.82dB
+  pent6_perfboard        | M=6 R<= 6cm | r=59.95mm dmin=58.42mm | yapim=Yüksek( 8) | 3-10k: w=19.42° pslT= -6.33dB pslL=-10.99dB leakT= -4.23dB | 3-14k: w=15.78° pslT= -6.48dB
+  pent7_perfboard        | M=6 R<= 7cm | r=69.88mm dmin=68.58mm | yapim=Yüksek( 8) | 3-10k: w=17.18° pslT= -6.06dB pslL=-10.11dB leakT= -5.36dB | 3-14k: w=13.65° pslT= -6.44dB
+  pent8_perfboard        | M=6 R<= 8cm | r=79.76mm dmin=78.74mm | yapim=Yüksek( 8) | 3-10k: w=15.50° pslT= -6.05dB pslL=-10.10dB leakT= -5.50dB | 3-14k: w=12.03° pslT= -5.69dB
+  pent9_perfboard        | M=6 R<= 9cm | r=88.90mm dmin=88.35mm | yapim=Yüksek( 8) | 3-10k: w=13.96° pslT= -6.02dB pslL=-10.00dB leakT= -5.47dB | 3-14k: w=10.95° pslT= -5.68dB
+
+--- SEÇİLEN EN İYİ PARAMETRİK ADAYLAR (4 BAŞARI TANIMI, verify_candidate_json GEÇTİ) ---
+  [3.1_R10_daha_iyi  ] 31_r10_top_en_iyi            | 1_halka_merkez/1a_duzenli_besgen    | M=6 R<=10cm cam=top    (par=22.0mm) | yapim=Yüksek( 8) | 3-10k: w=12.71° pslT= -6.04dB pslL=-10.07dB leakT= -5.43dB | 3-14k: w= 9.68° pslT= -5.63dB pslL= -8.91dB
+  [3.1_R10_daha_iyi  ] 31_r10_center_en_iyi         | 2_merkezsiz_halka/2b_golomb_halka      | M=6 R<=10cm cam=center (par= 0.0mm) | yapim=Düşük ( 3) | 3-10k: w=12.00° pslT= -5.83dB pslL= -9.44dB leakT= -5.37dB | 3-14k: w= 9.16° pslT= -5.63dB pslL= -8.92dB
+  [3.1_R10_daha_iyi  ] 31_r10_center_yuksek_yapim   | 5_y_yildiz/5c_yildiz_6          | M=6 R<=10cm cam=center (par= 0.0mm) | yapim=Yüksek( 7) | 3-10k: w=12.64° pslT= -5.70dB pslL= -9.09dB leakT= -5.69dB | 3-14k: w= 9.61° pslT= -6.09dB pslL=-10.22dB
+  [3.2_R8_kompakt    ] 32_r8_top_kompakt            | 5_y_yildiz/5b_yildiz_1_5        | M=6 R<= 8cm cam=top    (par=22.0mm) | yapim=Orta  ( 4) | 3-10k: w=16.19° pslT= -6.14dB pslL=-10.35dB leakT= -6.11dB | 3-14k: w=12.82° pslT= -6.34dB pslL=-11.05dB
+  [3.2_R8_kompakt    ] 32_r8_center_kompakt         | 2_merkezsiz_halka/2b_golomb_halka      | M=6 R<= 8cm cam=center (par= 0.0mm) | yapim=Düşük ( 3) | 3-10k: w=14.86° pslT= -5.81dB pslL= -9.38dB leakT= -5.68dB | 3-14k: w=11.63° pslT= -5.84dB pslL= -9.49dB
+  [3.2_R8_kompakt    ] 32_r8_top_yuksek_yapim       | 1_halka_merkez/1a_duzenli_besgen    | M=6 R<= 8cm cam=top    (par=22.0mm) | yapim=Yüksek( 8) | 3-10k: w=15.50° pslT= -6.05dB pslL=-10.10dB leakT= -5.50dB | 3-14k: w=12.03° pslT= -5.69dB pslL= -9.08dB
+  [3.3_R7_yuksek_bant] 33_r7_top_3_14khz            | 5_y_yildiz/5c_yildiz_6          | M=6 R<= 7cm cam=top    (par=15.0mm) | yapim=Orta  ( 6) | 3-10k: w=17.15° pslT= -5.71dB pslL= -9.14dB leakT= -5.59dB | 3-14k: w=13.66° pslT= -6.15dB pslL=-10.41dB
+  [3.3_R7_yuksek_bant] 33_r7_center_3_14khz         | 2_merkezsiz_halka/2b_golomb_halka      | M=6 R<= 7cm cam=center (par= 0.0mm) | yapim=Düşük ( 2) | 3-10k: w=16.50° pslT= -5.90dB pslL= -9.66dB leakT= -5.51dB | 3-14k: w=13.18° pslT= -6.15dB pslL=-10.39dB
+  [3.3_R7_yuksek_bant] 33_r6_top_3_14khz            | 1_halka_merkez/1a_duzenli_besgen    | M=6 R<= 6cm cam=top    (par=22.0mm) | yapim=Yüksek( 8) | 3-10k: w=19.42° pslT= -6.33dB pslL=-10.99dB leakT= -4.23dB | 3-14k: w=15.78° pslT= -6.48dB pslL=-11.54dB
+  [3.4_M4_R8_yedek   ] 34_m4_r8_top_yedek           | 7_yedek_4mik/7e_duzensiz_halka_4  | M=4 R<= 8cm cam=top    (par=15.0mm) | yapim=Düşük ( 2) | 3-10k: w=14.86° pslT= -3.79dB pslL= -6.49dB leakT= -3.70dB | 3-14k: w=11.71° pslT= -3.86dB pslL= -6.67dB
+  [3.4_M4_R8_yedek   ] 34_m4_r8_center_yedek        | 7_yedek_4mik/7e_duzensiz_halka_4  | M=4 R<= 8cm cam=center (par= 0.0mm) | yapim=Orta  ( 4) | 3-10k: w=14.84° pslT= -3.75dB pslL= -6.40dB leakT= -3.69dB | 3-14k: w=11.60° pslT= -3.87dB pslL= -6.70dB
+  [3.4_M4_R8_yedek   ] 34_m4_r7_center_yedek        | 7_yedek_4mik/7e_duzensiz_halka_4  | M=4 R<= 7cm cam=center (par= 0.0mm) | yapim=Düşük ( 2) | 3-10k: w=16.50° pslT= -3.91dB pslL= -6.81dB leakT= -3.68dB | 3-14k: w=13.11° pslT= -3.90dB pslL= -6.79dB
+
+--- min_spacing DUYARLILIK ANALİZİ (M=6, R=6..10 cm) ---
+  R<= 6cm cam=top    d_min>=15mm | n= 4816 | 3-10k best_pslT=-10.005dB (w=30.19°, 4_spiral          ) | 3-14k best_pslT= -7.795dB (w=23.43°, 4_spiral          )
+  R<= 6cm cam=top    d_min>=16mm | n= 4798 | 3-10k best_pslT=-10.005dB (w=30.19°, 4_spiral          ) | 3-14k best_pslT= -7.795dB (w=23.43°, 4_spiral          )
+  R<= 6cm cam=top    d_min>=18mm | n= 4600 | 3-10k best_pslT= -9.421dB (w=30.36°, 4_spiral          ) | 3-14k best_pslT= -7.618dB (w=24.59°, 4_spiral          )
+  R<= 6cm cam=top    d_min>=20mm | n= 4438 | 3-10k best_pslT= -9.071dB (w=25.86°, 4_spiral          ) | 3-14k best_pslT= -7.043dB (w=19.83°, 5_y_yildiz        )
+  R<= 6cm cam=top    d_min>=22mm | n= 4035 | 3-10k best_pslT= -9.071dB (w=25.86°, 4_spiral          ) | 3-14k best_pslT= -7.043dB (w=19.83°, 5_y_yildiz        )
+  R<= 6cm cam=center d_min>=15mm | n= 2801 | 3-10k best_pslT= -7.854dB (w=22.45°, 6_izgara          ) | 3-14k best_pslT= -6.521dB (w=18.43°, 3_cift_halka      )
+  R<= 6cm cam=center d_min>=16mm | n= 2791 | 3-10k best_pslT= -7.854dB (w=22.45°, 6_izgara          ) | 3-14k best_pslT= -6.521dB (w=18.43°, 3_cift_halka      )
+  R<= 6cm cam=center d_min>=18mm | n= 2685 | 3-10k best_pslT= -7.854dB (w=22.45°, 6_izgara          ) | 3-14k best_pslT= -6.521dB (w=18.43°, 3_cift_halka      )
+  R<= 6cm cam=center d_min>=20mm | n= 2571 | 3-10k best_pslT= -7.854dB (w=22.45°, 6_izgara          ) | 3-14k best_pslT= -6.521dB (w=18.43°, 3_cift_halka      )
+  R<= 6cm cam=center d_min>=22mm | n= 2352 | 3-10k best_pslT= -7.854dB (w=22.45°, 6_izgara          ) | 3-14k best_pslT= -6.521dB (w=18.43°, 3_cift_halka      )
+  R<= 7cm cam=top    d_min>=15mm | n= 4932 | 3-10k best_pslT=-10.655dB (w=25.84°, 4_spiral          ) | 3-14k best_pslT= -6.678dB (w=16.66°, 3_cift_halka      )
+  R<= 7cm cam=top    d_min>=16mm | n= 4896 | 3-10k best_pslT=-10.655dB (w=25.84°, 4_spiral          ) | 3-14k best_pslT= -6.678dB (w=16.66°, 3_cift_halka      )
+  R<= 7cm cam=top    d_min>=18mm | n= 4812 | 3-10k best_pslT=-10.655dB (w=25.84°, 4_spiral          ) | 3-14k best_pslT= -6.678dB (w=16.66°, 3_cift_halka      )
+  R<= 7cm cam=top    d_min>=20mm | n= 4727 | 3-10k best_pslT=-10.655dB (w=25.84°, 4_spiral          ) | 3-14k best_pslT= -6.678dB (w=16.66°, 3_cift_halka      )
+  R<= 7cm cam=top    d_min>=22mm | n= 4469 | 3-10k best_pslT= -7.658dB (w=22.76°, 4_spiral          ) | 3-14k best_pslT= -6.678dB (w=16.66°, 3_cift_halka      )
+  R<= 7cm cam=center d_min>=15mm | n= 3218 | 3-10k best_pslT= -7.483dB (w=20.86°, 5_y_yildiz        ) | 3-14k best_pslT= -6.678dB (w=16.66°, 3_cift_halka      )
+  R<= 7cm cam=center d_min>=16mm | n= 3190 | 3-10k best_pslT= -7.483dB (w=20.86°, 5_y_yildiz        ) | 3-14k best_pslT= -6.678dB (w=16.66°, 3_cift_halka      )
+  R<= 7cm cam=center d_min>=18mm | n= 3138 | 3-10k best_pslT= -7.483dB (w=20.86°, 5_y_yildiz        ) | 3-14k best_pslT= -6.678dB (w=16.66°, 3_cift_halka      )
+  R<= 7cm cam=center d_min>=20mm | n= 3089 | 3-10k best_pslT= -7.483dB (w=20.86°, 5_y_yildiz        ) | 3-14k best_pslT= -6.678dB (w=16.66°, 3_cift_halka      )
+  R<= 7cm cam=center d_min>=22mm | n= 2935 | 3-10k best_pslT= -7.483dB (w=20.86°, 5_y_yildiz        ) | 3-14k best_pslT= -6.678dB (w=16.66°, 3_cift_halka      )
+  R<= 8cm cam=top    d_min>=15mm | n= 5397 | 3-10k best_pslT= -7.148dB (w=19.76°, 5_y_yildiz        ) | 3-14k best_pslT= -6.757dB (w=14.62°, 3_cift_halka      )
+  R<= 8cm cam=top    d_min>=16mm | n= 5361 | 3-10k best_pslT= -7.148dB (w=19.76°, 5_y_yildiz        ) | 3-14k best_pslT= -6.757dB (w=14.62°, 3_cift_halka      )
+  R<= 8cm cam=top    d_min>=18mm | n= 5265 | 3-10k best_pslT= -7.148dB (w=19.76°, 5_y_yildiz        ) | 3-14k best_pslT= -6.757dB (w=14.62°, 3_cift_halka      )
+  R<= 8cm cam=top    d_min>=20mm | n= 5238 | 3-10k best_pslT= -7.148dB (w=19.76°, 5_y_yildiz        ) | 3-14k best_pslT= -6.757dB (w=14.62°, 3_cift_halka      )
+  R<= 8cm cam=top    d_min>=22mm | n= 5135 | 3-10k best_pslT= -7.148dB (w=19.76°, 5_y_yildiz        ) | 3-14k best_pslT= -6.757dB (w=14.62°, 3_cift_halka      )
+  R<= 8cm cam=center d_min>=15mm | n= 3772 | 3-10k best_pslT= -6.811dB (w=18.61°, 5_y_yildiz        ) | 3-14k best_pslT= -6.757dB (w=14.62°, 3_cift_halka      )
+  R<= 8cm cam=center d_min>=16mm | n= 3736 | 3-10k best_pslT= -6.811dB (w=18.61°, 5_y_yildiz        ) | 3-14k best_pslT= -6.757dB (w=14.62°, 3_cift_halka      )
+  R<= 8cm cam=center d_min>=18mm | n= 3648 | 3-10k best_pslT= -6.811dB (w=18.61°, 5_y_yildiz        ) | 3-14k best_pslT= -6.757dB (w=14.62°, 3_cift_halka      )
+  R<= 8cm cam=center d_min>=20mm | n= 3637 | 3-10k best_pslT= -6.811dB (w=18.61°, 5_y_yildiz        ) | 3-14k best_pslT= -6.757dB (w=14.62°, 3_cift_halka      )
+  R<= 8cm cam=center d_min>=22mm | n= 3582 | 3-10k best_pslT= -6.811dB (w=18.61°, 5_y_yildiz        ) | 3-14k best_pslT= -6.757dB (w=14.62°, 3_cift_halka      )
+  R<= 9cm cam=top    d_min>=15mm | n= 5327 | 3-10k best_pslT= -6.799dB (w=17.27°, 3_cift_halka      ) | 3-14k best_pslT= -6.565dB (w= 13.9°, 5_y_yildiz        )
+  R<= 9cm cam=top    d_min>=16mm | n= 5259 | 3-10k best_pslT= -6.799dB (w=17.27°, 3_cift_halka      ) | 3-14k best_pslT= -6.565dB (w= 13.9°, 5_y_yildiz        )
+  R<= 9cm cam=top    d_min>=18mm | n= 5151 | 3-10k best_pslT= -6.799dB (w=17.27°, 3_cift_halka      ) | 3-14k best_pslT= -6.565dB (w= 13.9°, 5_y_yildiz        )
+  R<= 9cm cam=top    d_min>=20mm | n= 5103 | 3-10k best_pslT= -6.799dB (w=17.27°, 3_cift_halka      ) | 3-14k best_pslT= -6.565dB (w= 13.9°, 5_y_yildiz        )
+  R<= 9cm cam=top    d_min>=22mm | n= 5030 | 3-10k best_pslT= -6.799dB (w=17.27°, 3_cift_halka      ) | 3-14k best_pslT= -6.565dB (w= 13.9°, 5_y_yildiz        )
+  R<= 9cm cam=center d_min>=15mm | n= 3941 | 3-10k best_pslT= -6.799dB (w=17.27°, 3_cift_halka      ) | 3-14k best_pslT= -6.565dB (w= 13.9°, 5_y_yildiz        )
+  R<= 9cm cam=center d_min>=16mm | n= 3885 | 3-10k best_pslT= -6.799dB (w=17.27°, 3_cift_halka      ) | 3-14k best_pslT= -6.565dB (w= 13.9°, 5_y_yildiz        )
+  R<= 9cm cam=center d_min>=18mm | n= 3789 | 3-10k best_pslT= -6.799dB (w=17.27°, 3_cift_halka      ) | 3-14k best_pslT= -6.565dB (w= 13.9°, 5_y_yildiz        )
+  R<= 9cm cam=center d_min>=20mm | n= 3757 | 3-10k best_pslT= -6.799dB (w=17.27°, 3_cift_halka      ) | 3-14k best_pslT= -6.565dB (w= 13.9°, 5_y_yildiz        )
+  R<= 9cm cam=center d_min>=22mm | n= 3700 | 3-10k best_pslT= -6.799dB (w=17.27°, 3_cift_halka      ) | 3-14k best_pslT= -6.565dB (w= 13.9°, 5_y_yildiz        )
+  R<=10cm cam=top    d_min>=15mm | n= 5825 | 3-10k best_pslT= -6.658dB (w=16.02°, 3_cift_halka      ) | 3-14k best_pslT= -6.272dB (w=11.45°, 5_y_yildiz        )
+  R<=10cm cam=top    d_min>=16mm | n= 5809 | 3-10k best_pslT= -6.658dB (w=16.02°, 3_cift_halka      ) | 3-14k best_pslT= -6.272dB (w=11.45°, 5_y_yildiz        )
+  R<=10cm cam=top    d_min>=18mm | n= 5701 | 3-10k best_pslT= -6.658dB (w=16.02°, 3_cift_halka      ) | 3-14k best_pslT= -6.272dB (w=11.45°, 5_y_yildiz        )
+  R<=10cm cam=top    d_min>=20mm | n= 5629 | 3-10k best_pslT= -6.658dB (w=16.02°, 3_cift_halka      ) | 3-14k best_pslT= -6.272dB (w=11.45°, 5_y_yildiz        )
+  R<=10cm cam=top    d_min>=22mm | n= 5560 | 3-10k best_pslT= -6.658dB (w=16.02°, 3_cift_halka      ) | 3-14k best_pslT= -6.272dB (w=11.45°, 5_y_yildiz        )
+  R<=10cm cam=center d_min>=15mm | n= 4411 | 3-10k best_pslT= -6.658dB (w=16.02°, 3_cift_halka      ) | 3-14k best_pslT= -6.272dB (w=11.45°, 5_y_yildiz        )
+  R<=10cm cam=center d_min>=16mm | n= 4395 | 3-10k best_pslT= -6.658dB (w=16.02°, 3_cift_halka      ) | 3-14k best_pslT= -6.272dB (w=11.45°, 5_y_yildiz        )
+  R<=10cm cam=center d_min>=18mm | n= 4319 | 3-10k best_pslT= -6.658dB (w=16.02°, 3_cift_halka      ) | 3-14k best_pslT= -6.272dB (w=11.45°, 5_y_yildiz        )
+  R<=10cm cam=center d_min>=20mm | n= 4255 | 3-10k best_pslT= -6.658dB (w=16.02°, 3_cift_halka      ) | 3-14k best_pslT= -6.272dB (w=11.45°, 5_y_yildiz        )
+  R<=10cm cam=center d_min>=22mm | n= 4194 | 3-10k best_pslT= -6.658dB (w=16.02°, 3_cift_halka      ) | 3-14k best_pslT= -6.272dB (w=11.45°, 5_y_yildiz        )
+
+--- 7. ARKA MİKROFON (z = -30 mm) EK KONTROLÜ ---
+  31_r10_top_en_iyi        (cam=top   , rear=[0, 0], valid=True) | 3-10k FBR true=+1.40dB (min +1.36), leg=+1.69dB, PSL -6.04->-5.44dB | 3-14k FBR true=+1.20dB, PSL -5.63->-5.36dB
+  32_r8_top_kompakt        (cam=top   , rear=[0, 0], valid=True) | 3-10k FBR true=+1.39dB (min +1.35), leg=+1.67dB, PSL -6.13->-5.60dB | 3-14k FBR true=+1.17dB, PSL -6.34->-5.82dB
+  32_r8_center_kompakt     (cam=center, rear=[0, -9], valid=True) | 3-10k FBR true=+1.39dB (min +1.35), leg=+1.67dB, PSL -5.80->-5.76dB | 3-14k FBR true=+1.17dB, PSL -5.84->-5.81dB

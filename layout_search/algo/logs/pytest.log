@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/sierra/Desktop/Codes/Robotistan/dsp/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/sierra/Desktop/Codes/Robotistan/dsp
+collecting ... collected 8 items
+
+layout_search/algo/test_algo.py::test_geometries_constraints PASSED      [ 12%]
+layout_search/algo/test_algo.py::test_psd_preservation_and_broken_csm_contrast PASSED [ 25%]
+layout_search/algo/test_algo.py::test_mathematical_identities PASSED     [ 37%]
+layout_search/algo/test_algo.py::test_single_source_accuracy_all_algos[stft_phat] PASSED [ 50%]
+layout_search/algo/test_algo.py::test_single_source_accuracy_all_algos[none] PASSED [ 62%]
+layout_search/algo/test_algo.py::test_single_source_no_directional_bias PASSED [ 75%]
+layout_search/algo/test_algo.py::test_psf_sharpening_and_clean_sc_sidelobe_suppression PASSED [ 87%]
+layout_search/algo/test_algo.py::test_runtime_sanity PASSED              [100%]
+
+============================== 8 passed in 5.12s ===============================

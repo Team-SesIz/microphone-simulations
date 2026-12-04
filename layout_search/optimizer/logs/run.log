@@ -1,0 +1,87 @@
+=== Tur 2 Çoklu-Algoritmalı Optimizasyon Başladı (quick=False, workers=6) ===
+REF pent10_perfboard      : 3-10(w=12.71°, pslT=-6.04 dB, pslL=-10.07, leakT=-5.43) | 3-14(w=9.68°, pslT=-5.63 dB)
+REF tur1_pareto_perfboard : 3-10(w=12.70°, pslT=-6.17 dB, pslL=-10.47, leakT=-5.45) | 3-14(w=9.59°, pslT=-5.69 dB)
+REF tri8_perfboard        : 3-10(w=16.35°, pslT=-3.86 dB, pslL=-6.68, leakT=-3.34) | 3-14(w=12.95°, pslT=-3.82 dB)
+REF pent6_perfboard       : 3-10(w=19.42°, pslT=-6.33 dB, pslL=-10.99, leakT=-4.23) | 3-14(w=15.78°, pslT=-6.48 dB)
+Önbellek yüklendi: /home/sierra/Desktop/Codes/Robotistan/dsp/layout_search/optimizer/logs/checkpoint.json (mevcut sınıflar atlanacak)
+
+--- FAZ A: 6-Mikrofon, 3–10 kHz (R = 6..10 cm + ara yarıçaplar), top & center ---
+  [R6.0cm_top    ] önbellekten atlandı
+  [R6.0cm_center ] 118.7s | raw=44 uniq=59 | min_w=17.82° | best_pslT=-7.15 dB (w=19.69°) | w16=YOK
+  [R6.5cm_top    ] 115.9s | raw=44 uniq=64 | min_w=16.78° | best_pslT=-7.50 dB (w=19.72°) | w16=YOK
+  [R6.5cm_center ]  76.5s | raw=44 uniq=63 | min_w=16.73° | best_pslT=-7.54 dB (w=19.86°) | w16=YOK
+  [R7.0cm_top    ]  71.4s | raw=44 uniq=62 | min_w=15.80° | best_pslT=-7.14 dB (w=18.95°) | w16_best(w=15.98°, pslT=-5.98, leakT=-5.41)
+  [R7.0cm_center ]  35.2s | raw=44 uniq=63 | min_w=15.81° | best_pslT=-7.40 dB (w=18.83°) | w16_best(w=15.95°, pslT=-5.93, leakT=-5.33)
+  [R7.5cm_top    ]  28.2s | raw=44 uniq=68 | min_w=15.05° | best_pslT=-7.00 dB (w=18.29°) | w16_best(w=15.79°, pslT=-6.07, leakT=-5.70)
+  [R7.5cm_center ]  21.9s | raw=44 uniq=63 | min_w=14.94° | best_pslT=-7.30 dB (w=19.85°) | w16_best(w=15.89°, pslT=-6.29, leakT=-5.74)
+  [R8.0cm_top    ]  32.4s | raw=66 uniq=87 | min_w=14.21° | best_pslT=-6.83 dB (w=16.48°) | w16_best(w=15.64°, pslT=-6.23, leakT=-6.21)
+  [R8.0cm_center ]  20.8s | raw=44 uniq=62 | min_w=14.18° | best_pslT=-6.54 dB (w=15.82°) | w16_best(w=15.64°, pslT=-6.21, leakT=-5.88)
+  [R9.0cm_top    ]  18.9s | raw=44 uniq=56 | min_w=13.18° | best_pslT=-7.12 dB (w=17.38°) | w16_best(w=14.91°, pslT=-6.24, leakT=-6.24)
+  [R9.0cm_center ]  16.3s | raw=44 uniq=59 | min_w=13.08° | best_pslT=-6.59 dB (w=16.69°) | w16_best(w=14.46°, pslT=-6.33, leakT=-5.76)
+  [R10.0cm_top   ]  24.0s | raw=66 uniq=79 | min_w=11.84° | best_pslT=-6.65 dB (w=16.20°) | w16_best(w=12.74°, pslT=-6.23, leakT=-5.80)
+  [R10.0cm_center]  19.0s | raw=44 uniq=58 | min_w=11.94° | best_pslT=-6.68 dB (w=16.07°) | w16_best(w=13.29°, pslT=-6.13, leakT=-5.88)
+
+--- FAZ B: R = 10 cm Tavan & Kesin Pareto Sondajı (top, center, none) ---
+  [R10_top   ]  28.7s | pure_pslT=-6.77 dB (w=15.86°, leakT=-3.85) | strict_dom=9 en iyi(w=12.65°, pslT=-6.21, leakT=-5.85)
+  [R10_center]  24.4s | pure_pslT=-6.79 dB (w=15.79°, leakT=-4.16) | strict_dom=3 en iyi(w=12.53°, pslT=-6.12, leakT=-5.74)
+  [R10_none  ]  19.2s | pure_pslT=-6.65 dB (w=15.71°, leakT=-3.90) | strict_dom=3 en iyi(w=12.57°, pslT=-6.15, leakT=-5.67)
+
+--- FAZ C: 6-Mikrofon, Yüksek Bant 3–14 kHz @ 32 kHz (R = 6, 7 cm) ---
+  [R6.0cm_top    ]  10.6s | min_w=14.27° | best_pslT=-6.74 dB (w=16.20°) | beat_pent10=0
+  [R6.0cm_center ]  10.9s | min_w=14.23° | best_pslT=-6.66 dB (w=15.01°) | beat_pent10=0
+  [R7.0cm_top    ]  11.8s | min_w=12.46° | best_pslT=-6.51 dB (w=14.00°) | beat_pent10=0
+  [R7.0cm_center ]   9.6s | min_w=12.46° | best_pslT=-6.63 dB (w=14.31°) | beat_pent10=0
+
+--- FAZ D: 4-Mikrofon Yedek Plan, 3–10 kHz (R = 6, 7, 8 cm, top & center) ---
+  [R6.0cm_top    ]   5.2s | min_w=17.86° | best_pslT=-4.14 dB (w=18.81°, leakT=-3.63) | beat_tri8=0
+  [R6.0cm_center ]   5.0s | min_w=17.90° | best_pslT=-4.30 dB (w=22.59°, leakT=-2.06) | beat_tri8=0
+  [R7.0cm_top    ]   5.6s | min_w=16.01° | best_pslT=-4.13 dB (w=17.97°, leakT=-3.64) | beat_tri8=11
+  [R7.0cm_center ]   4.9s | min_w=15.95° | best_pslT=-4.12 dB (w=17.63°, leakT=-3.65) | beat_tri8=12
+  [R8.0cm_top    ]   5.9s | min_w=14.19° | best_pslT=-4.15 dB (w=17.81°, leakT=-3.69) | beat_tri8=27
+  [R8.0cm_center ]   5.3s | min_w=14.21° | best_pslT=-4.07 dB (w=18.14°, leakT=-3.66) | beat_tri8=22
+
+--- FAZ E: min_spacing Duyarlılığı (15–22 mm, R = 6 & 7 cm, top & center) ---
+  [R6cm_top_sp15mm       ]  7.1s | best_pslT=-6.96 dB (w=19.22°) | min_w=17.91°
+  [R6cm_top_sp16mm       ]  6.8s | best_pslT=-6.91 dB (w=19.11°) | min_w=17.84°
+  [R6cm_top_sp18mm       ]  0.0s | best_pslT=-7.65 dB (w=19.98°) | min_w=17.77°
+  [R6cm_top_sp20mm       ]  6.8s | best_pslT=-7.02 dB (w=19.30°) | min_w=17.82°
+  [R6cm_top_sp22mm       ]  6.4s | best_pslT=-6.99 dB (w=18.86°) | min_w=17.81°
+  [R6cm_center_sp15mm    ]  6.6s | best_pslT=-6.93 dB (w=18.99°) | min_w=17.82°
+  [R6cm_center_sp16mm    ]  6.5s | best_pslT=-6.91 dB (w=19.22°) | min_w=17.85°
+  [R6cm_center_sp18mm    ]  0.0s | best_pslT=-7.15 dB (w=19.69°) | min_w=17.82°
+  [R6cm_center_sp20mm    ]  6.5s | best_pslT=-7.12 dB (w=20.04°) | min_w=17.90°
+  [R6cm_center_sp22mm    ]  6.5s | best_pslT=-6.88 dB (w=19.04°) | min_w=17.88°
+  [R7cm_top_sp15mm       ]  6.6s | best_pslT=-7.63 dB (w=19.37°) | min_w=15.88°
+  [R7cm_top_sp16mm       ]  6.7s | best_pslT=-7.49 dB (w=19.09°) | min_w=15.90°
+  [R7cm_top_sp18mm       ]  0.0s | best_pslT=-7.14 dB (w=18.95°) | min_w=15.80°
+  [R7cm_top_sp20mm       ]  7.0s | best_pslT=-6.58 dB (w=19.06°) | min_w=15.94°
+  [R7cm_top_sp22mm       ]  7.4s | best_pslT=-7.36 dB (w=18.48°) | min_w=15.89°
+  [R7cm_center_sp15mm    ]  6.7s | best_pslT=-7.07 dB (w=19.30°) | min_w=15.84°
+  [R7cm_center_sp16mm    ]  6.7s | best_pslT=-7.06 dB (w=19.03°) | min_w=15.88°
+  [R7cm_center_sp18mm    ]  0.0s | best_pslT=-7.40 dB (w=18.83°) | min_w=15.81°
+  [R7cm_center_sp20mm    ]  6.6s | best_pslT=-7.25 dB (w=19.01°) | min_w=15.87°
+  [R7cm_center_sp22mm    ]  6.1s | best_pslT=-6.84 dB (w=18.88°) | min_w=15.90°
+
+--- FAZ F: Doğrulanmış Aday JSON'larının Kaydı ve `verify_candidate_json` Kontrolü ---
+  [VERIFIED] opt_3_1_r10_top_strict_pareto        | 3-10(w=12.65°, pslT=-6.21, pslL=-10.61, leakT=-5.85) | 3-14(w=9.67°, pslT=-5.82)
+  [VERIFIED] opt_3_1_r10_top_best_psl             | 3-10(w=15.86°, pslT=-6.77, pslL=-12.82, leakT=-3.85) | 3-14(w=12.60°, pslT=-5.30)
+  [VERIFIED] opt_3_1_r10_center_strict_pareto     | 3-10(w=12.53°, pslT=-6.12, pslL=-10.31, leakT=-5.74) | 3-14(w=9.77°, pslT=-5.90)
+  [VERIFIED] opt_3_1_r10_center_best_psl          | 3-10(w=15.79°, pslT=-6.79, pslL=-9.83, leakT=-4.16) | 3-14(w=12.54°, pslT=-5.30)
+  [VERIFIED] opt_3_2_r7_top_w16                   | 3-10(w=15.98°, pslT=-5.98, pslL=-9.88, leakT=-5.41) | 3-14(w=12.62°, pslT=-5.44)
+  [VERIFIED] opt_3_2_r7_center_w16                | 3-10(w=15.95°, pslT=-5.93, pslL=-9.73, leakT=-5.33) | 3-14(w=12.52°, pslT=-5.30)
+  [VERIFIED] opt_3_2_r7p5_top_w16                 | 3-10(w=15.79°, pslT=-6.07, pslL=-10.17, leakT=-5.70) | 3-14(w=12.42°, pslT=-5.96)
+  [VERIFIED] opt_3_2_r7p5_center_w16              | 3-10(w=15.89°, pslT=-6.29, pslL=-10.87, leakT=-5.74) | 3-14(w=12.41°, pslT=-6.07)
+  [VERIFIED] opt_3_2_r8_top_w16                   | 3-10(w=15.64°, pslT=-6.23, pslL=-10.65, leakT=-6.21) | 3-14(w=12.27°, pslT=-6.29)
+  [VERIFIED] opt_3_2_r8_center_w16                | 3-10(w=15.64°, pslT=-6.21, pslL=-10.61, leakT=-5.88) | 3-14(w=12.31°, pslT=-5.84)
+  [VERIFIED] opt_3_3_r6_top_3_14_best_psl         | 3-10(w=20.08°, pslT=-6.68, pslL=-12.37, leakT=-3.73) | 3-14(w=16.20°, pslT=-6.74)
+  [VERIFIED] opt_3_3_r6_center_3_14_best_psl      | 3-10(w=18.61°, pslT=-6.24, pslL=-10.69, leakT=-4.58) | 3-14(w=15.01°, pslT=-6.66)
+  [VERIFIED] opt_3_3_r7_top_3_14_best_psl         | 3-10(w=17.52°, pslT=-6.39, pslL=-11.23, leakT=-5.23) | 3-14(w=14.00°, pslT=-6.51)
+  [VERIFIED] opt_3_3_r7_center_3_14_best_psl      | 3-10(w=17.95°, pslT=-6.35, pslL=-11.08, leakT=-4.73) | 3-14(w=14.31°, pslT=-6.63)
+  [VERIFIED] opt_3_4_m4_r6_top                    | 3-10(w=18.81°, pslT=-4.14, pslL=-7.43, leakT=-3.63) | 3-14(w=15.16°, pslT=-3.85)
+  [VERIFIED] opt_3_4_m4_r6_center                 | 3-10(w=22.59°, pslT=-4.30, pslL=-7.92, leakT=-2.06) | 3-14(w=18.31°, pslT=-4.14)
+  [VERIFIED] opt_3_4_m4_r7_top                    | 3-10(w=16.31°, pslT=-3.88, pslL=-6.73, leakT=-3.81) | 3-14(w=12.77°, pslT=-3.91)
+  [VERIFIED] opt_3_4_m4_r7_center                 | 3-10(w=16.31°, pslT=-3.87, pslL=-6.70, leakT=-3.78) | 3-14(w=12.84°, pslT=-3.89)
+  [VERIFIED] opt_3_4_m4_r8_top                    | 3-10(w=15.84°, pslT=-3.98, pslL=-6.99, leakT=-3.75) | 3-14(w=12.50°, pslT=-3.89)
+  [VERIFIED] opt_3_4_m4_r8_center                 | 3-10(w=16.17°, pslT=-3.96, pslL=-6.94, leakT=-3.73) | 3-14(w=12.74°, pslT=-3.86)
+
+Toplam süre: 854.7 s | 20 aday JSON doğrulandı.

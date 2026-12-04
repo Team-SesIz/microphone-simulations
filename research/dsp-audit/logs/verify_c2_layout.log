@@ -1,0 +1,55 @@
+========================================================================
+1. REFERANS VE KAYITLI YERLESIMLERIN YENIDEN DEGERLENDIRILMESI
+========================================================================
+  pent10 (circle exact)    | OL(32x24,24f): w=13.405° yl=-10.305 dB ort=-10.869 siz=-8.390 dB (J@13.4=-10.289)
+                           | HR(64x48,FFT): w=12.792° yl=-10.033 dB ort=-10.597 siz=-8.365 dB
+  pent10 (json)            | OL(32x24,24f): w=13.405° yl=-10.305 dB ort=-10.869 siz=-8.390 dB (J@13.4=-10.289)
+                           | HR(64x48,FFT): w=12.792° yl=-10.033 dB ort=-10.597 siz=-8.365 dB
+  pent12 (circle exact)    | OL(32x24,24f): w=11.392° yl=-8.406 dB ort=-10.029 siz=-8.036 dB (J@13.4=-8.406)
+                           | HR(64x48,FFT): w=10.775° yl=-8.371 dB ort=-9.792 siz=-8.233 dB
+  opt_r12_w110 (json)      | OL(32x24,24f): w=11.498° yl=-8.867 dB ort=-9.866 siz=-8.261 dB (J@13.4=-8.867)
+                           | HR(64x48,FFT): w=10.941° yl=-8.647 dB ort=-9.638 siz=-8.058 dB
+  opt_r12_w120 (json)      | OL(32x24,24f): w=12.344° yl=-8.087 dB ort=-8.845 siz=-7.867 dB (J@13.4=-8.021)
+                           | HR(64x48,FFT): w=11.919° yl=-7.910 dB ort=-8.749 siz=-7.690 dB
+
+========================================================================
+2. PSF AYRIKLASTIRMA DUYARLILIGI (pent10)
+========================================================================
+  32x24, 24f, sabit cell_deg2 (orijinal)         | w=13.405° yl=-10.305 dB ort=-10.869 siz=-8.390 dB
+  32x24, 24f, gercek kati aci                    | w=12.757° yl=-10.305 dB ort=-10.869 siz=-8.390 dB
+  32x24, gercek FFT binleri (75/59), sabit cell  | w=13.335° yl=-10.056 dB ort=-10.619 siz=-8.366 dB
+  48x36, gercek FFT binleri, gercek kati aci     | w=12.860° yl=-10.027 dB ort=-10.598 siz=-8.362 dB
+  64x48, gercek FFT binleri, gercek kati aci     | w=12.792° yl=-10.033 dB ort=-10.597 siz=-8.365 dB
+
+========================================================================
+3. BAGIMSIZ GLOBAL OPTIMIZASYON (R <= 10 cm, d >= 2 cm, w_max = 13.405°)
+========================================================================
+  Referans pent10: w=13.405°, yl=-10.305 dB, siz=-8.390 dB, J=-10.304
+
+  3a) Simulated Annealing (32 rastgele baslangic x 350 adim):
+      En iyi: w=13.671°, yl=-11.646 dB, ort=-11.935 dB, siz=-8.781 dB, J=-10.847
+      HR(64x48,FFT): w=12.871°, yl=-11.270 dB, ort=-11.619 dB, siz=-8.919 dB
+      Tum 32 baslangic J dagilimi: en iyi 5 = [-10.847, -10.733, -10.374, -10.353, -10.152], medyan=-9.559
+      Feasible? True, r_max=10.00 cm, d_min=8.37 cm
+      Konumlar (cm): [[9.9, -1.17], [1.86, 9.83], [1.14, -9.94], [-9.12, -4.11], [-1.75, 0.44], [-7.97, 6.03]]
+
+  3b) Differential Evolution (polar, maxiter=80, popsize=12, nfev=10692):
+      En iyi: w=13.472°, yl=-10.369 dB, ort=-10.617 dB, siz=-8.072 dB, J=-10.168
+      HR(64x48,FFT): w=12.861°, yl=-10.136 dB, ort=-10.556 dB, siz=-7.955 dB
+      Feasible? True, r_max=10.00 cm, d_min=5.16 cm
+      Konumlar (cm): [[-0.43, 7.78], [-9.04, 1.92], [-2.55, -9.12], [9.04, -0.91], [3.97, -9.18], [8.52, 4.23]]
+
+  3c) pent10 + perturbasyonlardan SA (19 baslangic):
+      En iyi: w=13.317°, yl=-10.477 dB, ort=-10.822 dB, siz=-8.008 dB, J=-10.477
+      HR(64x48,FFT): w=12.743°, yl=-10.015 dB, ort=-10.448 dB, siz=-7.824 dB
+      Konumlar (cm): [[-1.4, -8.84], [-0.75, 9.85], [-7.04, 4.01], [-8.5, -5.26], [4.84, -7.79], [8.49, 4.23]]
+
+  3d) Besgen+merkez yaricap taramasi (r = 8, 9, 9.5, 10, 11, 12 cm):
+      r= 8.0 cm | OL: w=16.38° yl=-10.28 dB siz= -5.79 dB | HR: w=15.56° yl=-10.03 dB siz= -5.92 dB
+      r= 9.0 cm | OL: w=15.09° yl=-10.26 dB siz= -7.51 dB | HR: w=14.09° yl=-10.03 dB siz= -7.75 dB
+      r= 9.5 cm | OL: w=14.24° yl=-10.38 dB siz= -8.36 dB | HR: w=13.43° yl=-10.02 dB siz= -8.37 dB
+      r=10.0 cm | OL: w=13.41° yl=-10.30 dB siz= -8.39 dB | HR: w=12.79° yl=-10.03 dB siz= -8.36 dB
+      r=11.0 cm | OL: w=12.32° yl= -8.43 dB siz= -8.38 dB | HR: w=11.73° yl= -8.47 dB siz= -8.36 dB
+      r=12.0 cm | OL: w=11.39° yl= -8.41 dB siz= -8.04 dB | HR: w=10.77° yl= -8.37 dB siz= -8.23 dB
+
+  Toplam sure: 668.8 s

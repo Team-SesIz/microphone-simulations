@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/sierra/Desktop/Codes/Robotistan/dsp/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/sierra/Desktop/Codes/Robotistan/dsp
+collecting ... collected 5 items
+
+layout_search/validate/test_validate.py::test_paired_wrapper_matches_harness_exact PASSED [ 20%]
+layout_search/validate/test_validate.py::test_scene_suite_3_14khz_32khz_supported PASSED [ 40%]
+layout_search/validate/test_validate.py::test_mcnemar_and_paired_bootstrap PASSED [ 60%]
+layout_search/validate/test_validate.py::test_all_phase1_candidates_verify PASSED [ 80%]
+layout_search/validate/test_validate.py::test_template_pdf_exact_a4_1to1 PASSED [100%]
+
+============================== 5 passed in 16.25s ==============================

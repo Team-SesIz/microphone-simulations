@@ -1,0 +1,4 @@
+  File "<string>", line 13
+    print(f"{mode:10s} {row[\"frame_ms\"]}ms nfft={row[\"nfft\"]:4d} {row[\"grid\"]:5s} med={row[\"median_ms\"]:.3f} mean={row[\"mean_ms\"]:.3f} std={row[\"std_ms\"]:.3f} p95={row[\"p95_ms\"]:.3f} bf_share={row[\"bf_share_pct\"]:.1f}%")
+                             ^
+SyntaxError: unexpected character after line continuation character

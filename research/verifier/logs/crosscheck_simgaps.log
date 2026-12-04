@@ -1,0 +1,165 @@
+C8 sample: {
+  "geometry": "pent10",
+  "aperture_cm": 19.0,
+  "sep_mode": "orig_az_12_20",
+  "weighting": "phat",
+  "k": 52,
+  "n": 200,
+  "hit_rate": 0.26,
+  "wilson_ci95": [
+    0.2041,
+    0.3249
+  ],
+  "per_seed_rates": [
+    0.325,
+    0.3,
+    0.2,
+    0.225,
+    0.25
+  ],
+  "mean_sep3d_deg": 18.33,
+  "by_sep3d_deg": {
+    "12-14": {
+      "k": 0,
+      "n": 15,
+      "rate": 0.0,
+      "wilson_ci95": [
+        0.0,
+        0.2039
+      ]
+    },
+    "14-16": {
+      "k": 1,
+      "n": 40,
+      "rate": 0.025,
+      "wilson_ci95": [
+        0.0044,
+        0.1288
+      ]
+    },
+    "16-18": {
+      "k": 9,
+      "n": 48,
+      "rate": 0.1875,
+      "wilson_ci95": [
+        0.1019,
+        0.3194
+      ]
+    },
+    "18-20": {
+      "k": 11,
+      "n": 41,
+      "rate": 0.2683,
+      "wilson_ci95": [
+        0.1569,
+        0.4193
+      ]
+    },
+    "20-35": {
+      "k": 31,
+      "n": 56,
+      "rate": 0.5536,
+      "wilson_ci95": [
+        0.4241,
+        0.6761
+      ]
+    }
+  }
+}
+C11 sample: {
+  "geometry": "tri8",
+  "aperture_cm": 13.9,
+  "band": "500-4000 Hz",
+  "env": "free",
+  "weighting": "phat",
+  "n": 100,
+  "error": {
+    "n": 100,
+    "median": 0.1039,
+    "median_ci95": [
+      0.08,
+      0.1141
+    ],
+    "p90": 0.2574,
+    "p90_ci95": [
+      0.1818,
+      0.3142
+    ],
+    "mean": 0.1186,
+    "mean_ci95": [
+      0.1007,
+      0.1383
+    ],
+    "iqr": [
+      0.0423,
+      0.1526
+    ],
+    "fail_gt5_rate": 0.0,
+    "fail_gt5_ci95": [
+      0.0,
+      0.037
+    ],
+    "fail_gt5_k": 0
+  },
+  "h_width_deg": {
+    "median": 37.0213,
+    "ci95": [
+      35.7447,
+      37.0213
+    ]
+  },
+  "v_width_deg": {
+    "median": 36.0,
+    "ci95": [
+      33.4286,
+      37.2857
+    ]
+  },
+  "eq_diam_3db_deg": {
+    "median": 36.6857,
+    "ci95": [
+      36.0247,
+      37.0118
+    ]
+  },
+  "h_fov_frac": {
+    "median": 0.617,
+    "ci95": [
+      0.5957,
+      0.617
+    ]
+  },
+  "v_fov_frac": {
+    "median": 0.8,
+    "ci95": [
+      0.7429,
+      0.8286
+    ]
+  },
+  "area_frac_3db": {
+    "median": 0.3727,
+    "ci95": [
+      0.3594,
+      0.3793
+    ]
+  },
+  "area_frac_disp4db": {
+    "median": 0.4745,
+    "ci95": [
+      0.4525,
+      0.4974
+    ]
+  }
+}
+
+=== Parallax analytical ===
+up 3cm d=0.5m: ang=3.43°, vfov=7.2%, px=34.8
+up 3cm d=1.0m: ang=1.72°, vfov=3.6%, px=17.4
+up 3cm d=2.0m: ang=0.86°, vfov=1.8%, px=8.7
+up 3cm d=3.0m: ang=0.57°, vfov=1.2%, px=5.8
+up 3cm d=5.0m: ang=0.34°, vfov=0.7%, px=3.5
+up 5cm d=0.5m: ang=5.71°, vfov=12.1%, px=57.9
+up 5cm d=1.0m: ang=2.86°, vfov=6.0%, px=29.0
+up 5cm d=2.0m: ang=1.43°, vfov=3.0%, px=14.5
+up 5cm d=3.0m: ang=0.95°, vfov=2.0%, px=9.7
+up 5cm d=5.0m: ang=0.57°, vfov=1.2%, px=5.8

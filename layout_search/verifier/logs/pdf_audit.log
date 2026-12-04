@@ -1,0 +1,27 @@
+============================================================================================================
+BAĞIMSIZ HAM PDF BAYT / AKIŞ (/MediaBox + CTM Vektör + /ToUnicode Metin) DENETİMİ (@verifier-2)
+============================================================================================================
+
+[PASS] opt_3_1_r10_center_strict_pareto_A4_1to1.pdf (aday: opt_3_1_r10_center_strict_pareto)
+  Kaynak JSON                 : layout_search/optimizer/candidates/opt_3_1_r10_center_strict_pareto.json
+  Ham /MediaBox (pt)          : [0.0, 0.0, 841.8898, 595.2756]  (hedef: [0, 0, 841.8898, 595.2756])
+  Ham /MediaBox (mm)          : [297.0, 210.0]  (hedef: 297.0000 × 210.0000 mm, ±0.1 mm)
+  PDF Vektör Izgara Adımı     : 2.54 mm (5852 delik noktası)
+  PDF Vektör 100mm Çubuklar   : yatay = 100.0 mm (10 parça), dikey = 100.0 mm (10 parça)
+  PDF Vektör Kamera Kutusu    : [30.0, 30.0] mm (JSON merkez farkı = 0.0 mm)
+  PDF Vektör Delik & Modüller : 6 artı + 6 adet Ø14mm daire (JSON konum farkı = 0.0 mm)
+  PDF Metin & I2S Doğrulaması : %100 ölçek uyarısı + (col,row)/mm tablosu + I2S [[0, 2], [1, 4], [3, 5]] TAM EŞLEŞTİ
+
+[PASS] opt_3_3_r7_top_3_14_sharp_A4_1to1.pdf (aday: opt_3_3_r7_top_3_14_sharp)
+  Kaynak JSON                 : layout_search/optimizer/candidates/opt_3_3_r7_top_3_14_sharp.json
+  Ham /MediaBox (pt)          : [0.0, 0.0, 841.8898, 595.2756]  (hedef: [0, 0, 841.8898, 595.2756])
+  Ham /MediaBox (mm)          : [297.0, 210.0]  (hedef: 297.0000 × 210.0000 mm, ±0.1 mm)
+  PDF Vektör Izgara Adımı     : 2.54 mm (3968 delik noktası)
+  PDF Vektör 100mm Çubuklar   : yatay = 100.0 mm (10 parça), dikey = 100.0 mm (10 parça)
+  PDF Vektör Kamera Kutusu    : [30.0, 30.0] mm (JSON merkez farkı = 0.0 mm)
+  PDF Vektör Delik & Modüller : 6 artı + 6 adet Ø14mm daire (JSON konum farkı = 0.0 mm)
+  PDF Metin & I2S Doğrulaması : %100 ölçek uyarısı + (col,row)/mm tablosu + I2S [[0, 2], [1, 4], [3, 5]] TAM EŞLEŞTİ
+
+============================================================================================================
+ÖZET: 2/2 A4 1:1 PDF ŞABLONU BAĞIMSIZ HAM AKIŞ DENETİMİNDEN GEÇTİ.
+============================================================================================================

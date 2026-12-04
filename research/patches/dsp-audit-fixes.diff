@@ -1,0 +1,52 @@
+--- a/acam/beamformer.py	2026-11-21 21:11:02.000000000 +0300
++++ b/acam/beamformer.py	2026-11-22 02:39:29.488477746 +0300
+@@ -121,14 +121,16 @@
+         r, c = np.unravel_index(np.argmax(heatmap), heatmap.shape)
+ 
+         def refine(a, b, cc):
+-            den = a - 2 * b + cc
+-            return 0.0 if den == 0 else 0.5 * (a - cc) / den
++            den = (float(a) - float(b)) + (float(cc) - float(b))
++            if den >= 0:
++                return 0.0
++            return float(np.clip(0.5 * (float(a) - float(cc)) / den, -0.5, 0.5))
+ 
+         dc = refine(heatmap[r, c - 1], heatmap[r, c], heatmap[r, c + 1]) if 0 < c < W - 1 else 0.0
+         dr = refine(heatmap[r - 1, c], heatmap[r, c], heatmap[r + 1, c]) if 0 < r < H - 1 else 0.0
+         g = self.cfg.grid
+-        tx = np.tan(np.radians(g.hfov_deg) / 2) * (-1 + 2 * (c + dc) / (W - 1))
+-        ty = np.tan(np.radians(g.vfov_deg) / 2) * (1 - 2 * (r + dr) / (H - 1))
++        tx = np.tan(np.radians(g.hfov_deg) / 2) * (-1 + 2 * (c + dc) / (W - 1)) if W > 1 else 0.0
++        ty = np.tan(np.radians(g.vfov_deg) / 2) * (1 - 2 * (r + dr) / (H - 1)) if H > 1 else 0.0
+         u = np.array([tx, ty, 1.0])
+         u /= np.linalg.norm(u)
+         return {"row": r + dr, "col": c + dc, "dir": u,
+--- a/experiments/optimize_layout.py	2026-11-21 21:52:32.000000000 +0300
++++ b/experiments/optimize_layout.py	2026-11-22 02:39:29.488544066 +0300
+@@ -119,9 +119,11 @@
+                 pos, m, J = cand, mc, Jc
+         if J < best_J:
+             best_pos, best_J, best_m = pos, J, m
+-    # merkezle (öteleme sonuçları değiştirmez, montaj kolaylığı için)
+-    best_pos = best_pos - np.r_[best_pos[:, :2].mean(0), 0]
+-    best_pos = project(best_pos, r_max) if not feasible(best_pos, r_max) else best_pos
++    # merkezle (yalnızca kısıtları bozmadan sığıyorsa; öteleme PSF ölçütünü değiştirmez)
++    centered = best_pos - np.r_[best_pos[:, :2].mean(0), 0]
++    if feasible(centered, r_max):
++        best_pos = centered
++    best_m = evaluate(best_pos)
+     return best_pos, best_m
+ 
+ 
+--- a/experiments/front_back.py	2026-11-21 21:59:36.000000000 +0300
++++ b/experiments/front_back.py	2026-11-22 02:39:29.489212832 +0300
+@@ -46,7 +46,8 @@
+             u = direction(rng.uniform(-20, 20), rng.uniform(-12, 12))
+             behind = i % 2 == 1
+             src = u * np.array([1, 1, -1]) if behind else u
+-            x = simulate_room(band_noise(N, FS, *BAND, rng), 2 * src, pos, FS, array_center=(3.0, 3.0, 1.2),
++            x = simulate_room(band_noise(N, FS, *BAND, rng), 2 * src, pos, FS,
++                              room_dim=(6.0, 6.0, 3.0), array_center=(3.0, 3.0, 1.2),
+                               imp=Impairments(snr_db=20, gain_mismatch_db=1, pos_error_m=0.001), rng=rng)
+             R = bf.csm(x)
+             pf, pb = bf.from_csm(R).max(), bfb.from_csm(R).max()

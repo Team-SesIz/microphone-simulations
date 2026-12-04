@@ -1,0 +1,145 @@
+{
+  "name": "tri8_perfboard — 4-mikrofonlu yedek plan referansı (R≤8 cm, 2 SAI hattı üst header, Yüksek 8/10 yapım)",
+  "candidate_id": "tri8_perfboard",
+  "role": "4-mikrofonlu yedek plan referansı (R≤8 cm, 2 SAI hattı üst header, Yüksek 8/10 yapım)",
+  "mics_m": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.07874,
+      0.0
+    ],
+    [
+      -0.06858,
+      -0.04064,
+      0.0
+    ],
+    [
+      0.06858,
+      -0.04064,
+      0.0
+    ]
+  ],
+  "holes_col_row": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      31
+    ],
+    [
+      -27,
+      -16
+    ],
+    [
+      27,
+      -16
+    ]
+  ],
+  "pitch_m": 0.00254,
+  "r_max_m": 0.08,
+  "expected_m": 4,
+  "camera_mode": "top",
+  "camera_center_m": [
+    0.0,
+    0.022
+  ],
+  "parallax_offset_mm": 22.0,
+  "board_xy_mm": [
+    167.16,
+    149.38
+  ],
+  "span_xy_mm": [
+    137.16,
+    119.38
+  ],
+  "r_max_actual_mm": 79.72,
+  "min_spacing_actual_mm": 78.74,
+  "i2s_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "i2s_best_partition_worst_pair_deg": 3.4622,
+  "yapim_kolayligi": {
+    "sinif": "Yüksek",
+    "puan": 8,
+    "alt_puanlar": {
+      "simetri": 2,
+      "hizalama": 3,
+      "halka_duzeni": 2,
+      "i2s_ciftleme": 1
+    },
+    "simetri_etiketleri": [
+      "X-ayna"
+    ],
+    "benzersiz_sutun": 3,
+    "benzersiz_satir": 3,
+    "halka_sayisi": 2,
+    "i2s_pairs_geom": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  "template_pdf": null,
+  "metrics": {
+    "psf": {
+      "bands": {
+        "band_3_10": {
+          "mainlobe_width_deg": 16.346855813887146,
+          "mainlobe_width_true_deg": 16.346855813887146,
+          "mainlobe_width_legacy_deg": 13.6501125377688,
+          "psl_worst_true_db": -3.8619808874208013,
+          "psl_mean_true_db": -4.011061423817437,
+          "psl_worst_legacy_db": -6.683372782577641,
+          "psl_mean_legacy_db": -7.20724972780386,
+          "fov_leak_worst_true_db": -3.340059920365414,
+          "fov_leak_mean_true_db": -3.549421993126456,
+          "fov_leak_worst_legacy_db": -5.457843818557498,
+          "fov_leak_mean_legacy_db": -5.942048682949994
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 12.94933480828334,
+          "mainlobe_width_true_deg": 12.94933480828334,
+          "mainlobe_width_legacy_deg": 10.537665895329837,
+          "psl_worst_true_db": -3.8166324468990647,
+          "psl_mean_true_db": -3.946326552743091,
+          "psl_worst_legacy_db": -6.568516643152279,
+          "psl_mean_legacy_db": -6.917272357535661,
+          "fov_leak_worst_true_db": -3.6400845090034606,
+          "fov_leak_mean_true_db": -3.7447654864202224,
+          "fov_leak_worst_legacy_db": -6.137855090563322,
+          "fov_leak_mean_legacy_db": -6.394065127039567
+        }
+      },
+      "summary": {
+        "mainlobe_width_true_mean_deg": 14.648095311085243,
+        "mainlobe_width_legacy_mean_deg": 12.093889216549318,
+        "psl_worst_true_db": -3.8166324468990647,
+        "psl_mean_true_db": -3.9786939882802637,
+        "psl_worst_legacy_db": -6.568516643152279,
+        "psl_mean_legacy_db": -7.0622610426697605,
+        "fov_leak_worst_true_db": -3.340059920365414,
+        "fov_leak_mean_true_db": -3.6470937397733394,
+        "fov_leak_worst_legacy_db": -5.457843818557498
+      }
+    }
+  }
+}

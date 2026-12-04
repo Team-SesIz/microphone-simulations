@@ -1,0 +1,169 @@
+{
+  "name": "opt_3_1_r10_center_strict_pareto — Birincil tam-boyut (R≤10 cm, 3–10 kHz, 0 mm sıfır paralaks, 3.1 kesin Pareto + S3 4,7×)",
+  "candidate_id": "opt_3_1_r10_center_strict_pareto",
+  "role": "Birincil tam-boyut (R≤10 cm, 3–10 kHz, 0 mm sıfır paralaks, 3.1 kesin Pareto + S3 4,7×)",
+  "mics_m": [
+    [
+      0.03302,
+      0.07366,
+      0.0
+    ],
+    [
+      -0.0254,
+      0.09144,
+      0.0
+    ],
+    [
+      -0.07366,
+      -0.05588,
+      0.0
+    ],
+    [
+      -0.07366,
+      0.0635,
+      0.0
+    ],
+    [
+      0.06096,
+      -0.07874,
+      0.0
+    ],
+    [
+      0.09398,
+      -0.01016,
+      0.0
+    ]
+  ],
+  "holes_col_row": [
+    [
+      13,
+      29
+    ],
+    [
+      -10,
+      36
+    ],
+    [
+      -29,
+      -22
+    ],
+    [
+      -29,
+      25
+    ],
+    [
+      24,
+      -31
+    ],
+    [
+      37,
+      -4
+    ]
+  ],
+  "pitch_m": 0.00254,
+  "r_max_m": 0.1,
+  "expected_m": 6,
+  "camera_mode": "center",
+  "camera_center_m": [
+    0.0,
+    0.0
+  ],
+  "parallax_offset_mm": 0.0,
+  "board_xy_mm": [
+    197.64,
+    200.18
+  ],
+  "span_xy_mm": [
+    167.64,
+    170.18
+  ],
+  "r_max_actual_mm": 99.58,
+  "min_spacing_actual_mm": 55.76,
+  "i2s_pairs": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      5
+    ]
+  ],
+  "i2s_best_partition_worst_pair_deg": 1.1373,
+  "yapim_kolayligi": {
+    "sinif": "Düşük",
+    "puan": 2,
+    "alt_puanlar": {
+      "simetri": 0,
+      "hizalama": 1,
+      "halka_duzeni": 1,
+      "i2s_ciftleme": 0
+    },
+    "simetri_etiketleri": [],
+    "benzersiz_sutun": 5,
+    "benzersiz_satir": 6,
+    "halka_sayisi": 3,
+    "i2s_pairs_geom": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  },
+  "template_pdf": "layout_search/templates/opt_3_1_r10_center_strict_pareto_A4_1to1.pdf",
+  "metrics": {
+    "psf": {
+      "bands": {
+        "band_3_10": {
+          "mainlobe_width_deg": 12.527327346346748,
+          "mainlobe_width_true_deg": 12.527327346346748,
+          "mainlobe_width_legacy_deg": 11.042728668769119,
+          "psl_worst_true_db": -6.1221949694352755,
+          "psl_mean_true_db": -6.12679806089133,
+          "psl_worst_legacy_db": -10.312205643636483,
+          "psl_mean_legacy_db": -10.326727963187228,
+          "fov_leak_worst_true_db": -5.740345261060744,
+          "fov_leak_mean_true_db": -5.922840615902806,
+          "fov_leak_worst_legacy_db": -9.208274430156498,
+          "fov_leak_mean_legacy_db": -9.726592044614442
+        },
+        "band_3_14": {
+          "mainlobe_width_deg": 9.76887426130555,
+          "mainlobe_width_true_deg": 9.76887426130555,
+          "mainlobe_width_legacy_deg": 8.361209982760831,
+          "psl_worst_true_db": -5.895805155647875,
+          "psl_mean_true_db": -6.080470164596301,
+          "psl_worst_legacy_db": -9.635884385020951,
+          "psl_mean_legacy_db": -10.200309265211395,
+          "fov_leak_worst_true_db": -5.759580316766039,
+          "fov_leak_mean_true_db": -6.052986403829284,
+          "fov_leak_worst_legacy_db": -9.259759096642942,
+          "fov_leak_mean_legacy_db": -10.127913977584646
+        }
+      },
+      "summary": {
+        "mainlobe_width_true_mean_deg": 11.14810080382615,
+        "mainlobe_width_legacy_mean_deg": 9.701969325764974,
+        "psl_worst_true_db": -5.895805155647875,
+        "psl_mean_true_db": -6.103634112743816,
+        "psl_worst_legacy_db": -9.635884385020951,
+        "psl_mean_legacy_db": -10.263518614199311,
+        "fov_leak_worst_true_db": -5.740345261060744,
+        "fov_leak_mean_true_db": -5.987913509866045,
+        "fov_leak_worst_legacy_db": -9.208274430156498
+      }
+    }
+  }
+}

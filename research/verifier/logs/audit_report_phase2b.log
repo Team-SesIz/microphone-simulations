@@ -1,0 +1,11 @@
+REPORT.md chars (len): 29405, bytes: 30874, lines: 258
+ALL_REQUIRED_SECTIONS_PRESENT
+Section 2. Donanım fizibilitesi (@hw-uno-q): subheadings OK ['Soru', 'Yöntem', 'Bulgular', 'Kaynaklar', 'Güven', 'Öneri']
+Section 3. Literatür (@lit-review): subheadings OK ['Soru', 'Yöntem', 'Bulgular', 'Kaynaklar', 'Güven', 'Öneri']
+Section 4. Kod denetimi (@dsp-audit): subheadings OK ['Soru', 'Yöntem', 'Bulgular', 'Kaynaklar', 'Güven', 'Öneri']
+Section 5. Modellenmemiş etkiler (@sim-gaps): subheadings OK ['Soru', 'Yöntem', 'Bulgular', 'Kaynaklar', 'Güven', 'Öneri']
+Section 6. Performans (@perf): subheadings OK ['Soru', 'Yöntem', 'Bulgular', 'Kaynaklar', 'Güven', 'Öneri']
+CSV_FORMAT_OK: {'C1': 'KISMEN', 'C2': 'KISMEN', 'C3': 'KISMEN', 'C4': 'DOGRULANDI', 'C5': 'KISMEN', 'C6': 'DOGRULANDI', 'C7': 'DOGRULANDI', 'C8': 'KISMEN', 'C9': 'KISMEN', 'C10': 'KISMEN', 'C11': 'KISMEN'}
+REPORT_CSV_STATUS_EXACT_MATCH
+Referenced concrete research/ files: 16, missing: []
+git status --short: '?? research/'

@@ -1,0 +1,54 @@
+=== 1. HAM SES VERİ HIZI (C9 DOĞRULAMA VE GENİŞLETME) ===
+Senaryo                                    | Kanal | Fs (kHz) |  Bit |   Mbit/s |     KB/s
+--------------------------------------------------------------------------------------------
+6 mik I2S (32-bit yuva, C9)                |     6 |     48.0 |   32 |    9.216 |   1125.0
+6 mik I2S (24-bit paketli)                 |     6 |     48.0 |   24 |    6.912 |    843.8
+6 mik I2S (16-bit paketli, C9)             |     6 |     48.0 |   16 |    4.608 |    562.5
+7 mik I2S/TDM (32-bit yuva)                |     7 |     48.0 |   32 |   10.752 |   1312.5
+7 mik I2S/TDM (24-bit paketli)             |     7 |     48.0 |   24 |    8.064 |    984.4
+7 mik I2S/TDM (16-bit paketli)             |     7 |     48.0 |   16 |    5.376 |    656.2
+8 mik TDM-8 (32-bit yuva, BCLK=12.288M)    |     8 |     48.0 |   32 |   12.288 |   1500.0
+8 mik TDM-8 (16-bit paketli)               |     8 |     48.0 |   16 |    6.144 |    750.0
+6 mik @ 32 kHz (24-bit paketli)            |     6 |     32.0 |   24 |    4.608 |    562.5
+6 mik @ 32 kHz (16-bit paketli)            |     6 |     32.0 |   16 |    3.072 |    375.0
+6 mik @ 24 kHz (16-bit paketli, Nyquist 12k) |     6 |     24.0 |   16 |    2.304 |    281.2
+6 mik @ 16 kHz (16-bit paketli, Nyquist 8k) |     6 |     16.0 |   16 |    1.536 |    187.5
+
+=== 2. I2S / TDM / PDM SAAT FREKANSLARI ===
+INMP441 I2S stereo (64×Fs @ 48 kHz):      BCLK = 3.072 MHz (datasheet maks: 3.200 MHz)
+INMP441 I2S stereo (maks fSCK=3.2 MHz):   Fs_max = 50.000 kHz
+INMP441 I2S stereo (min  fSCK=0.5 MHz):   Fs_min = 7.8125 kHz
+INMP441 grup gecikmesi (17.2/Fs @ 48k):   358.33 us (17.2 örnek)
+INMP441 grup gecikmesi (17.2/Fs @ 16k):   1075.00 us
+ICS-52000 TDM-8 (8×32×48 kHz):            SCK  = 12.288 MHz
+ICS-52000 TDM-6 (6×32×48 kHz):            SCK  = 9.216 MHz
+PDM (OSR=64 @ 48 kHz):                    CCK  = 3.072 MHz
+
+=== 3. MCU-LINUX BAĞLANTI BANT GENİŞLİĞİ KIYASLAMASI ===
+Bağlantı                                                         |  Mbit/s | 6×48k×32? | 6×48k×16?
+--------------------------------------------------------------------------------------------------
+Arduino Bridge RPC (varsayılan 115200 baud, %50 ek yük tahmini)  |   0.046 |     HAYIR |     HAYIR
+Raw UART 8N1 @ 115200 baud (teorik maks)                         |   0.092 |     HAYIR |     HAYIR
+Raw UART 8N1 @ 460800 baud (teorik maks)                         |   0.369 |     HAYIR |     HAYIR
+Raw UART 8N1 @ 921600 baud (teorik maks)                         |   0.737 |     HAYIR |     HAYIR
+Raw UART 8N1 @ 4 Mbaud (teorik maks)                             |   3.200 |     HAYIR |     HAYIR
+Raw SPI (/dev/spidev0.0) @ 10 MHz (%75 verim tahmini)            |   7.500 |     HAYIR |      EVET
+Raw SPI (/dev/spidev0.0) @ 16 MHz (%75 verim tahmini)            |  12.000 |      EVET |      EVET
+USB 2.0 High-Speed (480 Mbit/s, UAC2 izokron pratik)             | 192.000 |      EVET |      EVET
+
+=== 4. MCU'DA CSM HESAPLAYIP GÖNDERME BANT GENİŞLİĞİ (3–10 kHz, 10 FPS) ===
+CSM Senaryosu                                              |  Bin | Eleman |  B/kare |   kbit/s | Sıkıştırma (vs 9.2M)
+--------------------------------------------------------------------------------------------------------------------
+6 mik, nfft=512, 3–10 kHz, complex64, köşegen hariç        |   75 |     15 |    9000 |    720.0 |                12.8x
+6 mik, nfft=512, 3–10 kHz, complex64, köşegen dahil        |   75 |     21 |   12600 |   1008.0 |                 9.1x
+6 mik, nfft=256, 3–10 kHz, complex64, köşegen hariç        |   38 |     15 |    4560 |    364.8 |                25.3x
+6 mik, nfft=512, 3–10 kHz, int16-IQ (4 B), köşegen hariç   |   75 |     15 |    4500 |    360.0 |                25.6x
+7 mik, nfft=512, 3–10 kHz, complex64, köşegen hariç        |   75 |     21 |   12600 |   1008.0 |                 9.1x
+
+=== 5. STM32U585 (160 MHz Cortex-M33) CSM HESAP YÜKÜ TAHMİNİ ===
+STFT pencere/kare (100 ms, nfft=512, hop=256): 17
+Toplam 512-pt RFFT / 100 ms (6 kanal):         102
+Tahmini FFT çevrimi (@15k çevrim/FFT):         1,530,000
+Tahmini CSM biriktirme çevrimi:                382,500
+Toplam tahmini çevrim / 100 ms:                1,912,500 / 16,000,000 (%12.0 CPU)
+DMA ping-pong tampon SRAM (6×4800×int32×2):    225.0 KB / 786 KB SRAM (%28.6)
