@@ -119,9 +119,11 @@ def optimize(r_max, w_max, n_starts, n_iter, rng):
                 pos, m, J = cand, mc, Jc
         if J < best_J:
             best_pos, best_J, best_m = pos, J, m
-    # merkezle (öteleme sonuçları değiştirmez, montaj kolaylığı için)
-    best_pos = best_pos - np.r_[best_pos[:, :2].mean(0), 0]
-    best_pos = project(best_pos, r_max) if not feasible(best_pos, r_max) else best_pos
+    # merkezle (yalnızca kısıtları bozmadan sığıyorsa; öteleme PSF ölçütünü değiştirmez)
+    centered = best_pos - np.r_[best_pos[:, :2].mean(0), 0]
+    if feasible(centered, r_max):
+        best_pos = centered
+    best_m = evaluate(best_pos)
     return best_pos, best_m
 
 

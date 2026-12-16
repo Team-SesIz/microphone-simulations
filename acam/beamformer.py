@@ -121,14 +121,16 @@ class Beamformer:
         r, c = np.unravel_index(np.argmax(heatmap), heatmap.shape)
 
         def refine(a, b, cc):
-            den = a - 2 * b + cc
-            return 0.0 if den == 0 else 0.5 * (a - cc) / den
+            den = (float(a) - float(b)) + (float(cc) - float(b))
+            if den >= 0:
+                return 0.0
+            return float(np.clip(0.5 * (float(a) - float(cc)) / den, -0.5, 0.5))
 
         dc = refine(heatmap[r, c - 1], heatmap[r, c], heatmap[r, c + 1]) if 0 < c < W - 1 else 0.0
         dr = refine(heatmap[r - 1, c], heatmap[r, c], heatmap[r + 1, c]) if 0 < r < H - 1 else 0.0
         g = self.cfg.grid
-        tx = np.tan(np.radians(g.hfov_deg) / 2) * (-1 + 2 * (c + dc) / (W - 1))
-        ty = np.tan(np.radians(g.vfov_deg) / 2) * (1 - 2 * (r + dr) / (H - 1))
+        tx = np.tan(np.radians(g.hfov_deg) / 2) * (-1 + 2 * (c + dc) / (W - 1)) if W > 1 else 0.0
+        ty = np.tan(np.radians(g.vfov_deg) / 2) * (1 - 2 * (r + dr) / (H - 1)) if H > 1 else 0.0
         u = np.array([tx, ty, 1.0])
         u /= np.linalg.norm(u)
         return {"row": r + dr, "col": c + dc, "dir": u,

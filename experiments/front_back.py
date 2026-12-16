@@ -46,7 +46,8 @@ def main():
             u = direction(rng.uniform(-20, 20), rng.uniform(-12, 12))
             behind = i % 2 == 1
             src = u * np.array([1, 1, -1]) if behind else u
-            x = simulate_room(band_noise(N, FS, *BAND, rng), 2 * src, pos, FS, array_center=(3.0, 3.0, 1.2),
+            x = simulate_room(band_noise(N, FS, *BAND, rng), 2 * src, pos, FS,
+                              room_dim=(6.0, 6.0, 3.0), array_center=(3.0, 3.0, 1.2),
                               imp=Impairments(snr_db=20, gain_mismatch_db=1, pos_error_m=0.001), rng=rng)
             R = bf.csm(x)
             pf, pb = bf.from_csm(R).max(), bfb.from_csm(R).max()
